@@ -1,201 +1,118 @@
 {
  "version": 1,
- "date": "2026-11-28",
- "title": "Делфт · суббота, 28 ноября",
- "published": "2026-11-28T07:30:41.288834+01:00",
+ "date": "2026-11-29",
+ "title": "Делфт · воскресенье, 29 ноября",
+ "published": "2026-11-29T07:30:42.442196+01:00",
  "news": [
   {
-   "title": "Пожар в доме на Sumatrastraat в Vrijenban: эвакуированы два соседних дома",
-   "summary": "27 ноября около 14:00 в спальне загорелся дом, много дыма; никого не было дома, пострадавших нет. Два соседних дома эвакуировали. В следующем году Stedelink планирует снести 97 домов на этой улице.",
-   "url": "https://www.omroepdelft.nl/delft/vrijenban/woningbrand-aan-sumatrastraat-in-vrijenban/",
+   "title": "Человек упал в воду на Van Lodensteynstraat в Vrijenban",
+   "summary": "28 ноября около 17:15 человек оказался в воде на Van Lodensteynstraat. Его достали, оказали помощь и увезли в больницу; причина пока неизвестна.",
+   "url": "https://www.omroepdelft.nl/delft/vrijenban/persoon-te-water-van-lodensteynstraat/",
    "source": "Omroep Delft",
    "level": "must"
   },
   {
-   "title": "Пожар подземного мусорного контейнера на Caspar Fagelstraat в Hof van Delft",
-   "summary": "27 ноября пожарные потушили горевший контейнер для остаточных отходов, затопив его водой. Слышен был хлопок; причина пока неизвестна.",
-   "url": "https://www.omroepdelft.nl/delft/hof-van-delft/brandweer-blust-containerbrand-hof-van-delft/",
-   "source": "Omroep Delft",
-   "level": "must"
-  },
-  {
-   "title": "Госсекретарь Palmen приехала в Делфт обсудить урегулирование toeslagenaffaire",
-   "summary": "Более 500 делфтцев были несправедливо обвинены в мошенничестве. Все пострадавшие уже получили компенсацию, но некоторым положена доплата; wethouder Oppatja поможет сделать сайт MijnHerstel известнее в Делфте.",
-   "url": "https://www.omroepdelft.nl/politiek/staatssecretaris-die-toeslagenaffaire-moet-afhandelen-bezoekt-delft-jouw-verhaal-telt/",
-   "source": "Omroep Delft",
-   "level": "interesting"
-  },
-  {
-   "title": "В Делфте перестраивают пути под трамваи TINA, но в Гааге их сняли с линий из-за неполадок",
-   "summary": "HTM временно убрала новые трамваи TINA из расписания: проблемы с тормозами, дверями и ПО. В Делфте пути и остановки уже переделывают, трамваи должны начать ходить в 2027 году.",
-   "url": "https://www.omroepdelft.nl/verkeer/delft-wordt-verbouwd-voor-nieuwe-tina-trams-maar-die-staan-stil-door-storingen/",
-   "source": "Omroep Delft",
+   "title": "В Делфте могут изменить правила выступлений жителей на заседаниях комиссий",
+   "summary": "Жителям, выступающим на комиссиях совета, возможно придётся после выступления сразу занимать место на публичной трибуне. Обсуждается, сколько места останется жителям и оппозиции.",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111778/hoeveel-ruimte-krijgen-inwoners-en-oppositiepartijen-straks-n",
+   "source": "Delft op Zondag",
    "level": "interesting"
   }
  ],
  "maybe": [],
  "skipped": [
   {
-   "title": "Прокуратура требует 80 часов работ для полицейского, чья собака укусила студента",
-   "original": "OM eist 80 uur werkstraf voor agent die politiehond een student liet bijten",
-   "url": "https://delta.tudelft.nl/article/om-eist-80-uur-werkstraf-voor-agent-die-politiehond-een-student-liet-bijten",
-   "source": "Delta (TU Delft)",
-   "reason": "не в Делфте",
-   "flagged": false,
-   "category": "not_delft"
-  },
-  {
-   "title": "Green Friday в магазине My Little Green Dress на Nieuwstraat",
-   "original": "Geen Black Friday, maar Green Friday: Delftse ondernemer strijdt tegen fast fashion",
-   "url": "https://www.omroepdelft.nl/delft/binnenstad/geen-black-friday-maar-green-friday-delftse-ondernemer-strijdt-tegen-fast-fashion/",
-   "source": "Omroep Delft",
-   "reason": "реклама магазина",
-   "flagged": false,
-   "category": "pr"
-  },
-  {
-   "title": "Leiden Ranking и open access в TU Delft",
-   "original": "Geeft de Leiden Ranking een vertekend beeld van open access aan de TU?",
-   "url": "https://delta.tudelft.nl/article/geeft-de-leiden-ranking-een-vertekend-beeld-van-open-access-aan-de-tu",
-   "source": "Delta (TU Delft)",
-   "reason": "внутренняя жизнь TU Delft",
-   "flagged": false,
-   "category": "tu_internal"
-  },
-  {
-   "title": "Фабрика над Valkenburgse Meer угрожает windsurf-клубу Plankenkoorts",
-   "original": "Dieetpillenfabriek zet Delfts windsurfplezier op de tocht",
-   "url": "https://delta.tudelft.nl/article/dieetpillenfabriek-zet-delfts-windsurfplezier-op-de-tocht",
-   "source": "Delta (TU Delft)",
-   "reason": "не в Делфте, клуб",
-   "flagged": false,
-   "category": "not_delft"
-  },
-  {
-   "title": "Колонка «Waag te vragen»",
-   "original": "Waag te vragen",
-   "url": "https://delta.tudelft.nl/article/waag-te-vragen",
-   "source": "Delta (TU Delft)",
-   "reason": "колонка",
-   "flagged": false,
-   "category": "opinion"
-  },
-  {
-   "title": "Открытие Pop-up Art Delft в Uit De Kunst",
-   "original": "Открытие Pop-up Art Delft в Uit De Kunst",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111818/opening-pop-up-art-delft-in-uit-de-kunst",
-   "source": "",
-   "reason": "анонс: не хватило места",
+   "title": "Лекция об подземных цивилизациях в Op Hodenpijl",
+   "original": "Ondergrondse beschavingen bij Op Hodenpijl",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111820/ondergrondse-beschavingen-bij-op-hodenpijl",
+   "source": "Delft op Zondag",
+   "reason": "анонс мероприятия не в ближайшие дни",
    "flagged": false,
    "announce": true
+  },
+  {
+   "title": "Декабрьские службы в Schuilkerk Bagijnhof 21",
+   "original": "Schuilkerk Bagijnhof 21 Delft",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111817/schuilkerk-bagijnhof-21-delft",
+   "source": "Delft op Zondag",
+   "reason": "обычные церковные службы",
+   "flagged": false,
+   "category": "other"
+  },
+  {
+   "title": "Dubbel Delft 28/11",
+   "original": "Dubbel Delft 28/11",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111811/dubbel-delft-28-11",
+   "source": "Delft op Zondag",
+   "reason": "детский материал, очерк о Синтерклаасе",
+   "flagged": false,
+   "category": "feature"
+  },
+  {
+   "title": "Delft Light Run — Silent Disco Run по центру и Delftse Hout",
+   "original": "Delft Light Run: een unieke Silent Disco Run door de binnenstad en Delftse Hout",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111815/delft-light-run-een-unieke-silent-disco-run-door-de-binnensta",
+   "source": "Delft op Zondag",
+   "reason": "анонс мероприятия не в ближайшие дни",
+   "flagged": false,
+   "announce": true
+  },
+  {
+   "title": "Viggo и Wiebe едут в Гамбию преподавать",
+   "original": "Hemd van het Lijf: Viggo & Wiebe",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111791/hemd-van-het-lijf-viggo-wiebe",
+   "source": "Delft op Zondag",
+   "reason": "интервью, портрет",
+   "flagged": false,
+   "category": "feature"
+  },
+  {
+   "title": "Ariston '80 успешно начал сезон",
+   "original": "Thomas van Baar en Ariston ‘80 scoren er lustig op los",
+   "url": "https://www.delftopzondag.nl/nieuws/sport/111807/thomas-van-baar-en-ariston-80-scoren-er-lustig-op-los",
+   "source": "Delft op Zondag",
+   "reason": "новости спортивного клуба",
+   "flagged": false,
+   "category": "club"
+  },
+  {
+   "title": "Дом на продажу от ZO makelaars",
+   "original": "Huis te koop wordt deze week aangeboden door ZO makelaars",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111819/huis-te-koop-wordt-deze-week-aangeboden-door-zo-makelaars",
+   "source": "Delft op Zondag",
+   "reason": "реклама",
+   "flagged": false,
+   "category": "ad"
+  },
+  {
+   "title": "Delvenaar in Beeld: Ankie (75)",
+   "original": "Delvenaar in Beeld: Ankie (75)",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111810/delvenaar-in-beeld-ankie-75-",
+   "source": "Delft op Zondag",
+   "reason": "портрет жителя",
+   "flagged": false,
+   "category": "feature"
+  },
+  {
+   "title": "Nota Archeologie 2026–2036: археология в Делфте",
+   "original": "‘Archeologie is veel meer dan potjes en scherven’",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111777/archeologie-is-veel-meer-dan-potjes-en-scherven",
+   "source": "Delft op Zondag",
+   "reason": "интервью/разъяснение, нет решения для жителей",
+   "flagged": false,
+   "category": "feature"
+  },
+  {
+   "title": "Fortuna победила Dalto",
+   "original": "Fortuna blijft foutloos na nipte overwinning op laagvlieger Dalto",
+   "url": "https://www.delftopzondag.nl/nieuws/sport/111806/fortuna-blijft-foutloos-na-nipte-overwinning-op-laagvlieger-dalto",
+   "source": "Delft op Zondag",
+   "reason": "спортивный клуб",
+   "flagged": false,
+   "category": "club"
   }
  ],
  "skipped_events": [
-  {
-   "title": "Gratis kinderkleding",
-   "url": "https://www.delftopzondag.nl/agenda/2026/11/28/gratis-kinderkleding-111666",
-   "source": "Delft op Zondag",
-   "reason": "детское",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Kinto speelt Sinterklaas en de pinnige Piet",
-   "url": "https://www.delftopzondag.nl/agenda/2026/11/28/kinto-speelt-sinterklaas-en-de-pinnige-piet-111476",
-   "source": "Delft op Zondag",
-   "reason": "детское",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Robots programmeren in Minecraft",
-   "url": "https://www.delftopzondag.nl/agenda/2026/11/28/robots-programmeren-in-minecraft-111665",
-   "source": "Delft op Zondag",
-   "reason": "детское",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Workshop Oesters & Delfts Blauw in Delft",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1084995592/workshop-delfts-blauwe-oesters-maken-1",
-   "source": "In Delft",
-   "reason": "рядовой платный мастер-класс",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Workshop Glasschilderen – Lood en Spelen Delft",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1263638517/workshop-glasschilderen-in-delft-glass-painting-workshop",
-   "source": "In Delft",
-   "reason": "рядовой платный мастер-класс",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Keramiek Schilderen bij GLAZE ATELJEE",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1553018502/glaze-ateljee",
-   "source": "In Delft",
-   "reason": "рядовой платный мастер-класс",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Workshop Glas in Lood – Maak je Eigen Kunstwerk",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2008841541/workshop-glas-in-lood-12",
-   "source": "In Delft",
-   "reason": "рядовой платный мастер-класс",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Techniekstudio TU Delft Science Centre",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2411119769/techniekstudio-delft-programmeren-van-robots",
-   "source": "In Delft",
-   "reason": "детское",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Tennessee Bob",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2924163325/tennessee-bob",
-   "source": "In Delft",
-   "reason": "дубликат",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Workshop Gedroogde Bloemen en Planten in Delft",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3227410654/creatief-met-gedroogde-planten-en-bloemen",
-   "source": "In Delft",
-   "reason": "рядовой платный мастер-класс",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Workshop Papieren Bloemen – Kerstster Maken Delft",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/4081963078/poinsettia-van-crepepapier",
-   "source": "In Delft",
-   "reason": "рядовой платный мастер-класс",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Techniekstudio: Denken als Robots",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/785751308/techniekstudio-denken-als-robots-1",
-   "source": "In Delft",
-   "reason": "детское",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "CoderDojo in Open November",
-   "url": "https://uitdelft.com/event/coderdojo-in-open-november/",
-   "source": "Uit Delft",
-   "reason": "детское",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Digitale Huiskamer",
-   "url": "https://uitdelft.com/event/digitale-huiskamer-2/",
-   "source": "Uit Delft",
-   "reason": "регулярная консультация",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Punk Bandnight",
-   "url": "https://uitdelft.com/event/punk-bandnight/",
-   "source": "Uit Delft",
-   "reason": "местные группы, студенческий клуб",
-   "date": "2026-11-28"
-  },
   {
    "title": "Kinto speelt Sinterklaas en de pinnige Piet",
    "url": "https://www.delftopzondag.nl/agenda/2026/11/29/kinto-speelt-sinterklaas-en-de-pinnige-piet-111477",
@@ -204,10 +121,24 @@
    "date": "2026-11-29"
   },
   {
-   "title": "Blues Concert | Ron Walter & Wouter Kiers Trio",
-   "url": "https://uitdelft.com/event/blues-concert-ron-walter-wouter-kiers-trio/",
-   "source": "Uit Delft",
-   "reason": "дубликат",
+   "title": "Apennoten - Een kist vol Sintliedjes (3+)",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3181580679/apennoten-een-kist-vol-sintliedjes-3",
+   "source": "In Delft",
+   "reason": "детское",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Sinterklaas op de Boerderij – 29 november 2026",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/672667633/sinterklaas",
+   "source": "In Delft",
+   "reason": "детское",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Sinterklaasfeest voor iedereen",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/903932744/sinterklaasfeest-voor-iedereen",
+   "source": "In Delft",
+   "reason": "детское, семейное",
    "date": "2026-11-29"
   },
   {
@@ -242,56 +173,49 @@
    "title": "Informatiepunt Digitale Overheid (IDO)",
    "url": "https://uitdelft.com/event/informatiepunt-digitale-overheid-ido/",
    "source": "Uit Delft",
-   "reason": "регулярная консультация",
+   "reason": "рутина",
    "date": "2026-11-30"
   },
   {
    "title": "Birra Moretti Session | hosted by Groover",
    "url": "https://uitdelft.com/event/birra-moretti-session-hosted-by-groover-3/",
    "source": "Uit Delft",
-   "reason": "бар, сессия местных групп",
+   "reason": "бар, местная группа",
    "date": "2026-12-01"
   },
   {
    "title": "Creatief Atelier",
    "url": "https://uitdelft.com/event/creatief-atelier/",
    "source": "Uit Delft",
-   "reason": "регулярный кружок",
+   "reason": "рутина",
    "date": "2026-12-01"
   },
   {
    "title": "Digitaal Oefenen",
    "url": "https://uitdelft.com/event/digitaal-oefenen/",
    "source": "Uit Delft",
-   "reason": "регулярные занятия",
+   "reason": "рутина",
    "date": "2026-12-01"
   },
   {
    "title": "IDO + Taalhuis",
    "url": "https://uitdelft.com/event/ido-taalhuis/",
    "source": "Uit Delft",
-   "reason": "регулярная консультация",
+   "reason": "рутина",
    "date": "2026-12-01"
   },
   {
    "title": "Informatiepunt Digitale Overheid (IDO)",
    "url": "https://uitdelft.com/event/informatiepunt-digitale-overheid-ido-2/",
    "source": "Uit Delft",
-   "reason": "регулярная консультация",
+   "reason": "рутина",
    "date": "2026-12-01"
   },
   {
    "title": "Jamsession @ Bebop",
    "url": "https://uitdelft.com/event/jamsession-bebop/",
    "source": "Uit Delft",
-   "reason": "джем-сессия в баре",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Japanese Home Cooking Workshop in Delft – December 1",
-   "url": "https://uitdelft.com/event/japanese-home-cooking-workshop-in-delft-december-1/",
-   "source": "Uit Delft",
-   "reason": "рядовой мастер-класс",
+   "reason": "джем в баре",
    "date": "2026-12-01"
   },
   {
@@ -300,79 +224,68 @@
    "source": "Uit Delft",
    "reason": "детское",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Open Stage",
+   "url": "https://uitdelft.com/event/open-stage/",
+   "source": "Uit Delft",
+   "reason": "open mic в отеле",
+   "date": "2026-12-02"
   }
  ],
  "events": [
   {
-   "title": "Демонстрация живописи старых мастеров с Anar Rasulov",
-   "when": "до 1 февр.",
-   "where": "Vermeer Centrum Delft",
-   "price": "",
-   "summary": "Художник показывает, как писали старые мастера.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/934054046/schilderen-als-vermeer-anar-rasulov",
-   "date": "2026-10-22"
-  },
-  {
-   "title": "Liefs uit Delft: делфтские истории в музыке",
-   "when": "сб 28 нояб, 13:00",
-   "where": "Delft",
-   "price": "бесплатно",
-   "summary": "David Heijmans исполняет новые песни по историям из Buitenhof, Voorhof и Tanthof.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/429948050/liefs-uit-delft-1",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Мастер-класс Kinusaiga: живопись тканью",
-   "when": "сб 28 нояб, 14:00",
-   "where": "Delft",
-   "price": "€47,50",
-   "summary": "Японское искусство Kinusaiga: картина из ткани по мотивам «Девушки с жемчужной серёжкой» Вермеера.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1041941685/workshop-kinusaiga-3",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Синтерклаас-песни: «O kom er eens zingen!»",
-   "when": "сб 28 нояб, 16:00",
-   "where": "schuilkerk, Bagijnhof",
-   "price": "бесплатно",
-   "summary": "Совместное пение песен Синтерклааса для детей и взрослых в уютной церкви.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3091247693/sinterklaas-inloopkoor",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Tennessee Bob: country и Americana",
-   "when": "сб 28 нояб, 20:30",
-   "where": "Hal015",
-   "price": "€0–17,50",
-   "summary": "Делфтская группа играет country, folk, blues и gospel; фронтмен Bob Reinders.",
-   "url": "https://uitdelft.com/event/tennessee-bob/",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Bebop Unplugged: блюзовый концерт Ron Walter & Wouter Kiers Trio",
-   "when": "вс 29 нояб, 15:30",
-   "where": "Jazzcafé Bebop",
-   "price": "",
-   "summary": "Воскресный блюзовый концерт трио в джаз-кафе.",
-   "url": "https://uitdelft.com/event/bebop-unplugged-ron-walter-wouter-kiers-trio/",
+   "title": "Экскурсия за кулисы фабрики Royal Delft",
+   "when": "вс 29 нояб, 10:00 и 11:30",
+   "where": "Royal Delft",
+   "price": "€10",
+   "summary": "Экскурсия по исторической фабрике с доступом в закрытые для публики места; последний день серии.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2657059043/behind-the-scenes-fabriekstour-royal-delft",
    "date": "2026-11-29"
   },
   {
-   "title": "Delft Verlicht: поиск пропавших огоньков",
-   "when": "1 дек – 3 янв, ежедневно 10:00–16:30",
-   "where": "центр Делфта",
+   "title": "Мастерская: рисуем птиц акриловой гуашью (на английском)",
+   "when": "вс 29 нояб, 12:30",
+   "where": "",
+   "price": "€50",
+   "summary": "Англоязычная мастерская по живописи акриловой гуашью: смешение цветов и построение картины.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2740334647/painting-birds",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Обмен одеждой и «крутыми вещами» в Pionierskwartier",
+   "when": "вс 29 нояб, 13:00",
+   "where": "Pionierskwartier",
+   "price": "бесплатно",
+   "summary": "Обмен одеждой и творческими вещами, игры и неформальная атмосфера.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3819449397/kledingruil-coole-dingen-tiny-houses",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Блюзовый концерт: Ron Walter & Wouter Kiers Trio",
+   "when": "вс 29 нояб, 15:30",
+   "where": "Jazzcafé Bebop",
    "price": "",
-   "summary": "Квест по центру города в рамках Delft Verlicht: найти девять фиолетовых огоньков, собрать стикеры и выпить горячего шоколада.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2377395682/lichtjesroute-binnenstad-delft",
+   "summary": "Дневной блюзовый концерт трио в джаз-кафе.",
+   "url": "https://uitdelft.com/event/blues-concert-ron-walter-wouter-kiers-trio/",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Мастерская японской домашней кухни",
+   "when": "вт 1 дек",
+   "where": "Markt 73A",
+   "price": "",
+   "summary": "Кулинарный мастер-класс по японской домашней кухне.",
+   "url": "https://uitdelft.com/event/japanese-home-cooking-workshop-in-delft-december-1/",
    "date": "2026-12-01"
   },
   {
-   "title": "Harrekidee — Plien en Bianca",
-   "when": "вт 1 дек, 20:00",
-   "where": "Theater de Veste",
-   "price": "€33",
-   "summary": "Вечерний спектакль в Theater de Veste.",
-   "url": "https://uitdelft.com/event/harrekidee-plien-en-bianca-2/",
+   "title": "Четыре рождественских ярмарки в Делфте",
+   "when": "декабрь",
+   "where": "Делфт",
+   "price": "",
+   "summary": "В декабре в Делфте пройдут четыре рождественские ярмарки с глинтвейном и киосками.",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111782/beleef-de-kerstsfeer-op-vier-bijzondere-kerstmarkten-",
    "date": "2026-12-01"
   }
  ]
