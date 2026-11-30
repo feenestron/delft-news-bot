@@ -20,6 +20,7 @@
   "https://uitdelft.com/event/bebop-unplugged-smooch/": "2026-10-23T08:21:25.876579+02:00",
   "https://uitdelft.com/event/birra-moretti-jamsessie-2/": "2026-11-09T07:30:47.026482+01:00",
   "https://uitdelft.com/event/birra-moretti-jamsessie/": "2026-10-26T07:30:39.024948+01:00",
+  "https://uitdelft.com/event/birra-moretti-session-hosted-by-groover-3/": "2026-11-30T07:30:45.451122+01:00",
   "https://uitdelft.com/event/birra-moretti-session-hosted-by-panos-gourdoupis-quartet/": "2026-11-15T07:30:42.361713+01:00",
   "https://uitdelft.com/event/birra-moretti-session/": "2026-11-23T07:30:41.605643+01:00",
   "https://uitdelft.com/event/blue-autumn-jamboree/": "2026-11-06T07:30:46.773786+01:00",
@@ -40,7 +41,9 @@
   "https://uitdelft.com/event/dansen-met-de-dood-tresonanz-2/": "2026-11-17T07:30:47.988070+01:00",
   "https://uitdelft.com/event/dansen-met-de-dood-tresonanz-3/": "2026-11-20T07:30:42.801778+01:00",
   "https://uitdelft.com/event/dansen-met-de-dood-tresonanz/": "2026-11-16T07:30:43.598701+01:00",
+  "https://uitdelft.com/event/de-bijbel-hoezo-vrijzinnig-delft/": "2026-11-30T07:30:45.451122+01:00",
   "https://uitdelft.com/event/de-vak-jazz-jam/": "2026-11-26T07:30:46.548395+01:00",
+  "https://uitdelft.com/event/delftse-horeca-pubquiz/": "2026-11-30T07:30:45.451122+01:00",
   "https://uitdelft.com/event/delftse-korenmiddag-vijfde-editie/": "2026-11-14T07:30:44.612182+01:00",
   "https://uitdelft.com/event/donnie-darko-25th-anniversary/": "2026-11-19T07:30:44.110092+01:00",
   "https://uitdelft.com/event/dorine-wiersma-gaandeweg/": "2026-10-26T07:30:39.024948+01:00",
@@ -166,6 +169,7 @@
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1131229424/lumen-x-tu-delft-the-robots-are-coming-terminator-2": "2026-11-11T07:30:49.801678+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1149923829/tresonanz-dansen-met-de-dood": "2026-11-19T07:30:44.110092+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1189326347/jazzconcert-in-de-woudtse-kerk": "2026-11-14T07:30:44.612182+01:00",
+  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1217863437/npo-radio-2-top-2000-stembus": "2026-11-30T07:30:45.451122+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/12275155/wat-bezielt-jou-een-muzikale-reis-door-de-seizoenen-van-het-leven": "2026-11-27T07:30:47.090275+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1236353388/micha-wertheim-micha-wertheim-voor-iedereen": "2026-11-02T07:30:46.043320+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1255288111/lezing-over-elise-van-calcar": "2026-11-22T07:30:43.475761+01:00",
@@ -248,6 +252,7 @@
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3553766753/u2-tribute-by-bonavox": "2026-11-14T07:30:44.612182+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3560270948/gravity-other-myths-the-mirror": "2026-11-12T07:30:41.519802+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3569346936/the-awkward-in-de-lutherse-kerk": "2026-11-05T07:30:46.040780+01:00",
+  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3570586697/plien-en-bianca-harrekidee": "2026-11-30T07:30:45.451122+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3591880440/sabrina-starke-weather-the-storm": "2026-11-13T07:30:45.307031+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3596399514/filmhuis-lumen-presents-docu-salon-met-whispers-in-may-inleiding": "2026-11-26T07:30:46.548395+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3621115087/pieter-derks-ja-leuk": "2026-10-30T07:30:40.841940+01:00",
@@ -300,24 +305,6 @@
   "Gemeente Delft"
  ],
  "event_cache": {
-  "https://www.delftopzondag.nl/agenda/2026/11/21/slotconcert-van-mooie-orgelreeks-111606": {
-   "date_text": "otconcert van mooie orgelreeks zaterdag 21 november 2026 15:00 tot 16:00 Het laatste concert komt in zicht! Op zaterdag 21 november om 1",
-   "end": null,
-   "fetched": "2026-11-20T07:30:42.801778+01:00",
-   "start": "2026-11-21",
-   "text": "Het laatste concert komt in zicht! Op zaterdag 21 november om 15:00 kan iedereen in de Dorpskerk van Nootdorp weer meegenieten van een uurtje bijzondere orgelmuziek.",
-   "title": "Slotconcert van mooie orgelreeks",
-   "venue": ""
-  },
-  "https://www.delftopzondag.nl/agenda/2026/11/22/kinto-speelt-sinterklaas-en-de-pinnige-piet-111475": {
-   "date_text": "t Sinterklaas en de pinnige Piet zondag 22 november 2026 14:00 tot 16:00 Net op het moment dat Sinterklaas zijn onmisbare Grote Boek nod",
-   "end": null,
-   "fetched": "2026-11-19T07:30:44.110092+01:00",
-   "start": "2026-11-22",
-   "text": "Net op het moment dat Sinterklaas zijn onmisbare Grote Boek nodig heeft, blijkt het spoorloos verdwenen! Niemand weet waar het is gebleven. Terwijl Sinterklaas de pieten vriendelijk aanspoort om wat..",
-   "title": "Kinto speelt Sinterklaas en de pinnige Piet",
-   "venue": ""
-  },
   "https://www.delftopzondag.nl/agenda/2026/11/28/gratis-kinderkleding-111666": {
    "date_text": "Gratis kinderkleding zaterdag 28 november 2026 11:00 tot 16:00 In het energiehuis Delft organiseren wij samen met Leuke Boel e",
    "end": null,
@@ -390,24 +377,6 @@
    "title": "Workshop Oesters & Delfts Blauw in Delft",
    "venue": ""
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/112364349/schrijfworkshop-plot-verhaalopbouw": {
-   "date_text": "n is ook los te volgen. Wanneer Vrijdag 20 november 2026 09.30 - 12.00 uur Prijzen € 20,00 In de buurt Kaartelementen overslaan Deel dez",
-   "end": null,
-   "fetched": "2026-11-20T07:30:42.801778+01:00",
-   "start": "2026-11-20",
-   "text": "Ontdek hoe je een verhaal opbouwt met gebeurtenissen, spanning, volgorde en een climax tijdens deze schrijfworkshop van Gean Ockels.",
-   "title": "Schrijfworkshop Plot & verhaalopbouw",
-   "venue": ""
-  },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1149923829/tresonanz-dansen-met-de-dood": {
-   "date_text": "egeleidt. Lees minder Wanneer Donderdag 19 november 2026 om 20.15 uur Vrijdag 20 november 2026 om 20.15 uur Zaterdag 21 november 2026 om",
-   "end": null,
-   "fetched": "2026-11-19T07:30:44.110092+01:00",
-   "start": "2026-11-19",
-   "text": "TreSonanz - Dansen met de dood t/m 21 november Contact Theater de Veste Theater de Veste Asvest 1 2611 PK Delft Plan je route naar TreSonanz - Dansen met de dood Route Plan je route naar TreSonanz - Dansen met de dood Bel Bel: 015 - 212 13 12 TreSonanz - Dansen met de dood Website Bezoek de website van TreSonanz - Dansen met de dood Koop tickets TreSonanz neemt je mee in een onvergetelijke totaalervaring met ‘Dansen met de Dood’. Tijdens deze bijzondere reeks avonden verandert de Nieuwe Kerk in ",
-   "title": "TreSonanz - Dansen met de dood",
-   "venue": "Theater de Veste"
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1192142235/nijntje-speurtocht": {
    "date_text": "samen ontdekken! Wanneer Dagelijks t/m 31 december 2026 10.00 - 17.00 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
    "end": null,
@@ -417,14 +386,14 @@
    "title": "Speurtocht voor kinderen in het museum in Delft",
    "venue": ""
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1215507291/dubbel-cabaretprogramma-maaike-dirkje-hop-en-farida-laan": {
-   "date_text": "het toneel. Lees minder Wanneer Vrijdag 20 november 2026 20.30 - 22.00 uur In de buurt Kaartelementen overslaan Deel deze pagina Deel de",
+  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1217863437/npo-radio-2-top-2000-stembus": {
+   "date_text": "ikale favorieten horen! Wanneer Maandag 30 november 2026 13.00 - 18.00 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
    "end": null,
-   "fetched": "2026-11-20T07:30:42.801778+01:00",
-   "start": "2026-11-20",
-   "text": "Maaike Dirkje Hop - Erkenning, de Musical Winnaar van zowel de jury- als publieksprijs van Cameretten Festival 2025, bejubeld door NRC, de Volkskrant, Trouwen Theaterkrant. Maaike Dirkje Hop is de nieuwe cabaretsensatie: “een onvermoeibare orkaan,…",
-   "title": "Dubbel cabaretprogramma: Maaike Dirkje Hop en Farida Laan",
-   "venue": "Hal015"
+   "fetched": "2026-11-30T07:30:45.451122+01:00",
+   "start": "2026-11-30",
+   "text": "De NPO Radio 2 Top 2000 Stembus komt op 30 november naar Delft! Ontmoet Annemieke Schollaardt en Ruud de Wild en stem op jouw favoriete muziek.",
+   "title": "NPO Radio 2 Top 2000 Stembus Delft 2026",
+   "venue": ""
   },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/12275155/wat-bezielt-jou-een-muzikale-reis-door-de-seizoenen-van-het-leven": {
    "date_text": "ke verhalen inspireren. Wanneer Vrijdag 27 november 2026 20.00 - 22.00 uur Prijzen € 30,00 In de buurt Kaartelementen overslaan Deel dez",
@@ -460,15 +429,6 @@
    "start": "2026-11-28",
    "text": "Ontdek glasschilderen bij Lood en Spelen in Delft! Maak met metHitomi een kleurrijk glaskunstwerk tijdens een ontspannen creatieve workshop.",
    "title": "Workshop Glasschilderen – Lood en Spelen Delft",
-   "venue": ""
-  },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1342621026/latin-in-the-city-9": {
-   "date_text": "savond in hartje Delft! Wanneer Vrijdag 20 november 2026 20.00 - 00.00 uur Vrijdag 18 december 2026 20.00 - 00.00 uur Prijzen € 8,50 (to",
-   "end": null,
-   "fetched": "2026-11-20T07:30:42.801778+01:00",
-   "start": "2026-11-20",
-   "text": "Dans mee bij Cultuurlab Delft op salsa, bachata, merengue en kizomba. Een gezellige Latin dansavond voor beginners en gevorderden.",
-   "title": "Latin Dance Night – Salsa en Bachata in Delft",
    "venue": ""
   },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1345327937/dansavond-stijldansen": {
@@ -534,15 +494,6 @@
    "title": "Mariavespers Monteverdi – Muziek en Dans | Personare",
    "venue": ""
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1504741705/bomans": {
-   "date_text": "oncerten. Lees minder Wanneer Donderdag 19 november 2026 14.30 - 16.00 uur In de buurt Kaartelementen overslaan Deel deze pagina Deel de",
-   "end": null,
-   "fetched": "2026-11-19T07:30:44.110092+01:00",
-   "start": "2026-11-19",
-   "text": "**“Humor is overwonnen droefheid”, aldus Godfried Bomans, die mede door zijn populaire televisieoptredens binnen de literaire wereld niet altijd naar waarde werd geschat. Zo zei Carmiggelt: “Bomans is een groot schrijver, maar je mag het…",
-   "title": "Bomans",
-   "venue": "Hal015"
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1506979226/techniekstudio-experimenteren-met-kunst": {
    "date_text": "sciencecentre@tudelft.nl Wanneer Zondag 22 november 2026 14.00 - 16.00 uur Zaterdag 5 december 2026 14.00 - 16.00 uur Zondag 6 december",
    "end": null,
@@ -570,15 +521,6 @@
    "title": "Keramiek Schilderen bij GLAZE ATELJEE",
    "venue": ""
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1569800372/sara-kroos-prikkelarme-kermis-1": {
-   "date_text": "ve liedjes. Lees minder Wanneer Vrijdag 20 november 2026 20.15 - 22.05 uur Prijzen Regulier € 29,50 In de buurt Kaartelementen overslaan",
-   "end": null,
-   "fetched": "2026-11-20T07:30:42.801778+01:00",
-   "start": "2026-11-20",
-   "text": "Sara Kroos - Prikkelarme Kermis vrijdag 20 november Contact Theater de Veste Theater de Veste Asvest 1 2611 PK Delft Plan je route naar Sara Kroos - Prikkelarme Kermis Route Plan je route naar Sara Kroos - Prikkelarme Kermis Bel Bel: 015 - 212 13 12 Sara Kroos - Prikkelarme Kermis Website Bezoek de website van Sara Kroos - Prikkelarme Kermis Koop tickets Sara is terug! Na vier jaar afwezigheid staat ze vanavond weer te popelen in de coulissen. Wegens groot succes speelt Sara haar vrolijke comeba",
-   "title": "Sara Kroos - Prikkelarme Kermis",
-   "venue": "Theater de Veste"
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1749050163/kaleidos-partners-ragnarok-kaleidos-event-for-students": {
    "date_text": "e moments. Lees minder Wanneer Zaterdag 21 november 2026 om 20.15 uur In de buurt Kaartelementen overslaan Deel deze pagina Deel deze pa",
    "end": null,
@@ -597,15 +539,6 @@
    "title": "In het Spoor van Willem van Oranje",
    "venue": "Nieuwe Kerk"
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1756269290/porseleinschilderen-basis-workshop": {
-   "date_text": "eatief aan de slag wil. Wanneer Vrijdag 20 november 2026 13.30 - 16.00 uur Prijzen € 55,00 In de buurt Kaartelementen overslaan Deel dez",
-   "end": null,
-   "fetched": "2026-11-20T07:30:42.801778+01:00",
-   "start": "2026-11-20",
-   "text": "Leer de stiptechniek en maak je eigen ontwerp op keramiek tijdens een creatieve basisworkshop van DotsDesign bij Harmsen & Harmsen.",
-   "title": "Workshop stippen op keramiek in Delft",
-   "venue": ""
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1789040262/workshop-bakken-met-vermeer": {
    "date_text": "",
    "end": null,
@@ -622,15 +555,6 @@
    "start": "2024-03-12",
    "text": "Matje, kleedje, pannetje is een ligconcert waar je, met een betoverend handpanspel, kan ontspannen. Tijdens dit concert hoef je niks anders te doen dan liggen en ontspannen! Klanken ontvangen, wegdromen en ontspannen.",
    "title": "Matje, Kleedje, Pannetje ligconcert in Delft",
-   "venue": ""
-  },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1903897143/theaterlezen": {
-   "date_text": "@dok.info Lees minder Wanneer Donderdag 19 november 2026 Donderdag 3 december 2026 Donderdag 17 december 2026 Prijzen Gratis In de buurt",
-   "end": null,
-   "fetched": "2026-11-19T07:30:44.110092+01:00",
-   "start": "2026-11-19",
-   "text": "Samen met theaterdocent Merel Stegeman duik je elke week in mooie, grappige en inspirerende theaterstukken. Lijkt het je leuk om je te verdiepen in theaterteksten en anderen daarbij te ontmoeten? Dan hopen we je te zien bij DOK Tanthof. De koffie staat klaar en de teksten liggen te wachten.",
-   "title": "Theaterlezen",
    "venue": ""
   },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1906086426/willem-van-oranje-all-in-arrangement-bij-ludique": {
@@ -678,15 +602,6 @@
    "title": "Podcast Het Delft van Vermeer",
    "venue": ""
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2093799332/robots-in-business-the-robots-are-here": {
-   "date_text": "toekomst vormgeven. Wanneer: donderdag 19 november 2026, 13.00–19.00 uur Waar: RoboHouse, Molengraaffsingel 29, Delft Meer informatie e",
-   "end": null,
-   "fetched": "2026-11-19T07:30:44.110092+01:00",
-   "start": "2026-11-19",
-   "text": "Robots zijn niet langer alleen iets van de toekomst. Op donderdag 19 november 2026 ontdek je bij RoboHouse op de TU Delft Campus hoe robotica nu al wordt toegepast in het bedrijfsleven en welke ontwikkelingen eraan komen.",
-   "title": "Robots in Business: The Robots Are Here",
-   "venue": ""
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2107916490/oog-in-oog-met-willem-van-oranje-rondleiding-kerken": {
    "date_text": "",
    "end": null,
@@ -704,15 +619,6 @@
    "text": "Voor echte zoetekauwen: Winkeltje Kouwenhoven - het leukste en oudste winkeltje van de stad - maakt deel uit van Museum Prinsenhof Delft. Je vindt hier Oudhollandse snoepjes.",
    "title": "Bezoek het lekkerste winkeltje van Delft",
    "venue": "Winkeltje Kouwenhoven"
-  },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2179204718/willem-van-oranje-beleef-proefpakket": {
-   "date_text": "",
-   "end": null,
-   "fetched": "2026-11-19T07:30:44.110092+01:00",
-   "start": "2026-01-21",
-   "text": "Kom in de Oranje sferen met een heerlijk beleef- & proefpakket, de perfecte manier om je voor te bereiden op de musical Willem van Oranje. Proost op Oranje met twee flesjes Princebier, een bijpassend glas en Willem van Oranje Princebierkaas.",
-   "title": "Willem van Oranje beleef- & proefpakket",
-   "venue": "Stadsbrouwerij De Koperen Kat"
   },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2257175159/willem-van-oranje-schilderworkshop": {
    "date_text": "",
@@ -794,6 +700,15 @@
    "text": "Iedereen is deze inloopochtend welkom in Het Stationshuis voor een kop koffie of thee. Marjet Roerink staat als gastvrouw voor je klaar om samen verhalen uit te wisselen, te filosoferen en naar elkaar te luisteren in het gesprek dat ontstaat.",
    "title": "Verhalenbalie",
    "venue": ""
+  },
+  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2585554381/onbeperkt-tafelen-voor-een-vaste-prijs-bij-heinde": {
+   "date_text": "",
+   "end": null,
+   "fetched": "2026-11-30T07:30:45.451122+01:00",
+   "start": "2026-02-09",
+   "text": "Het ideale concept voor wie gezellig wil eten voordat ze naar Willem van Oranje – De Musical gaan, of juist lekker lang wil blijven tafelen. Geen tijdsdruk, geen haast, alleen onbezorgd genieten! Bestel onbeperkt heerlijke gerechtjes én drankjes voor een vaste prijs.",
+   "title": "Onbeperkt tafelen voor een vaste prijs bij Heinde",
+   "venue": "Heinde Delft"
   },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2618900154/start-jouw-bullet-journal-voor-2027": {
    "date_text": "uurlijk ook. Lees minder Wanneer Zondag 22 november 2026 13.00 - 15.00 uur Prijzen € 45,00 In de buurt Kaartelementen overslaan Deel dez",
@@ -1002,15 +917,6 @@
    "title": "Techniekstudio: Maken met Plastics",
    "venue": ""
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3270884133/open-stage-x-delft-jazz": {
-   "date_text": "is welkom. Lees minder Wanneer Vrijdag 20 november 2026 20.00 - 22.00 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
-   "end": null,
-   "fetched": "2026-11-20T07:30:42.801778+01:00",
-   "start": "2026-11-20",
-   "text": "Ontdek Open Stage x Delft Jazz! Geniet van verrassende livemuziek, muzikale ontmoetingen en een open podium onder begeleiding van Bram Stoeken.",
-   "title": "Open Stage x Delft Jazz – Livemuziek in Delft",
-   "venue": ""
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3325431448/kom-in-de-willem-van-oranje-mood-bij-moodz": {
    "date_text": "",
    "end": null,
@@ -1056,15 +962,6 @@
    "title": "StationtoStation | The Serious Moonlight Tour",
    "venue": "Hal015"
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3524859554/blauw-comedy-lab-2": {
-   "date_text": "mma willen ontdekken. Wanneer Donderdag 19 november 2026 20.00 - 22.30 uur Prijzen € 20,00 In de buurt Kaartelementen overslaan Deel dez",
-   "end": null,
-   "fetched": "2026-11-19T07:30:44.110092+01:00",
-   "start": "2026-11-19",
-   "text": "Lach mee tijdens Blauw Comedy Lab met vier comedians op één avond, waaronder Tim Hartog en Tobi Kooiman.",
-   "title": "Blauw Comedy Lab met Tim Hartog en Tobi Kooiman",
-   "venue": ""
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3567227197/dagelijkse-instapwandeling-gilde-delft": {
    "date_text": "er Centrum Delft. Wanneer Dagelijks t/m 30 november 2026 14.00 - 15.30 uur Prijzen € 7,50 In de buurt Kaartelementen overslaan Deel deze",
    "end": null,
@@ -1073,6 +970,15 @@
    "text": "Iedere dag start er om 14.00 uur bij het Vermeer Centrum Delft een instapwandeling. Een enthousiaste gids van Gilde Delft neemt u in ± 1,5 uur mee door de historische binnenstad en vertelt over de geschiedenis van Delft en bekende inwoners zoals o.a. Willem van Oranje en Johannes Vermeer.",
    "title": "Dagelijkse instapwandeling Gilde Delft",
    "venue": "Vermeer Centrum Delft"
+  },
+  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3570586697/plien-en-bianca-harrekidee": {
+   "date_text": "Lees minder Wanneer Uitverkocht Maandag 30 november 2026 20.15 - 21.55 uur Uitverkocht Dinsdag 1 december 2026 20.15 - 21.55 uur Prijzen",
+   "end": null,
+   "fetched": "2026-11-30T07:30:45.451122+01:00",
+   "start": "2026-11-30",
+   "text": "Plien en Bianca - Harrekidee Uitverkocht t/m 1 december Contact Theater de Veste Theater de Veste Asvest 1 2611 PK Delft Plan je route naar Plien en Bianca - Harrekidee Route Plan je route naar Plien en Bianca - Harrekidee Bel Bel: 015 - 212 13 12 Plien en Bianca - Harrekidee Website Bezoek de website van Plien en Bianca - Harrekidee Koop tickets Let op! Deze activiteit is uitverkocht. Na het overweldigende succes van vorig jaar keert het sublieme cabaretduo Plien & Bianca terug met hun programm",
+   "title": "Plien en Bianca - Harrekidee",
+   "venue": "Theater de Veste"
   },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3596399514/filmhuis-lumen-presents-docu-salon-met-whispers-in-may-inleiding": {
    "date_text": "culturele tradities. Wanneer Donderdag 26 november 2026 om 19.00 uur Prijzen € 12,70 In de buurt Kaartelementen overslaan Deel deze pag",
@@ -1110,15 +1016,6 @@
    "title": "Expositie Nathalie Kropmans",
    "venue": ""
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3783682864/workshop-glasmozaiek": {
-   "date_text": "",
-   "end": null,
-   "fetched": "2026-11-20T07:30:42.801778+01:00",
-   "start": "2026-02-25",
-   "text": "Tijdens deze ontspannen workshop ga je aan de slag met jouw eigen windlicht of glasschilderij! We werken met kleine glasstukjes. Toch heb je geen ervaring met glaswerk nodig! De enthousiaste begeleiding leert je graag over het gebruik van een mozaïektang en andere nuttige materialen.",
-   "title": "Workshop Glasmozaïek",
-   "venue": ""
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3819449397/kledingruil-coole-dingen-tiny-houses": {
    "date_text": "snaperingen. Lees minder Wanneer Zondag 29 november 2026 13.00 - 17.00 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
    "end": null,
@@ -1146,15 +1043,6 @@
    "title": "Uniek dineren in Delft met Willem van Oranje",
    "venue": "LEF"
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3913079984/jazz-on-sunday-brunch-bij-van-der-valk-hotel-delft-a4": {
-   "date_text": "der één dak. Lees minder Wanneer Zondag 22 november 2026 12.00 - 14.30 uur Vrijdag 20 november 2026 12.00 - 14.30 uur Prijzen € 54,50 In",
-   "end": null,
-   "fetched": "2026-11-20T07:30:42.801778+01:00",
-   "start": "2026-11-22",
-   "text": "Geniet van een uitgebreide brunch met live jazz van Naomi Tournier en Julian on Sax tijdens Jazz on Sunday in Delft.",
-   "title": "Jazz on Sunday Brunch in Delft",
-   "venue": ""
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3988006861/johannes-run-club-1": {
    "date_text": "",
    "end": null,
@@ -1171,15 +1059,6 @@
    "start": "2026-01-14",
    "text": "Elke dinsdagavond repeteert zangkoor Nootgeval onder leiding van dirigent Leonie Bolleboom in Stunt. Het koor zingt een afwisselend repertoire van pop, soul, jazz, Arabisch, kleinkunst en alles wat de leden van het koor leuk vinden om te zingen en te leren.",
    "title": "Zangkoor Nootgeval",
-   "venue": ""
-  },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/4069505649/met-de-boswachter-door-het-abtswoudse-bos": {
-   "date_text": "heel ander perspectief! Wanneer Vrijdag 20 november 2026 13.30 - 15.30 uur Prijzen € 15,50 In de buurt Kaartelementen overslaan Deel dez",
-   "end": null,
-   "fetched": "2026-11-20T07:30:42.801778+01:00",
-   "start": "2026-11-20",
-   "text": "Ga mee met boswachters Jeroen en Evelien en ontdek hoe bossen in Midden-Delfland worden beheerd. Leer over biodiversiteit en toekomstbestendig bos.",
-   "title": "Op pad met de boswachter – Bosbeheer Midden-Delfland",
    "venue": ""
   },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/4081963078/poinsettia-van-crepepapier": {
@@ -1218,15 +1097,6 @@
    "title": "Cinema Delfia | WOODSTOCK",
    "venue": "Hal015"
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/621090619/de-tafel-van-delft-zijn-we-klaar-voor-de-robots": {
-   "date_text": "e bevragen. Lees minder Wanneer Vrijdag 20 november 2026 16.30 - 17.30 uur In de buurt Kaartelementen overslaan Deel deze pagina Deel de",
-   "end": null,
-   "fetched": "2026-11-20T07:30:42.801778+01:00",
-   "start": "2026-11-20",
-   "text": "Zijn we klaar voor robots? Ontdek tijdens De Tafel van Delft de kansen en dilemma's van robotica en de invloed op ons dagelijks leven.",
-   "title": "De Tafel van Delft | Zijn we klaar voor robots?",
-   "venue": "OPEN"
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/650354627/adem-en-ontspanning": {
    "date_text": "l van rust. Lees minder Wanneer Vrijdag 27 november 2026 19.30 - 20.30 uur Prijzen € 17,50 In de buurt Kaartelementen overslaan Deel dez",
    "end": null,
@@ -1245,13 +1115,13 @@
    "title": "Sinterklaas op de Boerderij – 29 november 2026",
    "venue": ""
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/749951760/expositie-constructivisme-concreet-iii": {
-   "date_text": "Elke donderdag, vrijdag en zaterdag t/m 12 december 2026 12.00 - 17.00 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
+  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/687845340/expositie-stadsdoeners-doen-het-gewoon": {
+   "date_text": "verbonden Delft. Wanneer Dagelijks t/m 18 december 2026 08.30 - 17.00 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
    "end": null,
-   "fetched": "2026-11-19T07:30:44.110092+01:00",
-   "start": "2026-12-12",
-   "text": "Ontdek abstracte en geometrische kunst van Bob Bonies, Ewerdt Hilgeman, André van Lier, Tineke Porck en Matthijs van Zessen in Delft.",
-   "title": "Vorm, Kleur en Ruimte – Kunsttentoonstelling Delft",
+   "fetched": "2026-11-30T07:30:45.451122+01:00",
+   "start": "2026-12-18",
+   "text": "Ontdek de expositie Stadsdoeners in Delft. Laat je inspireren door verhalen van betrokken Delftenaren die zich inzetten voor hun stad.",
+   "title": "Stadsdoeners – Expositie over bijzondere Delftenaren",
    "venue": ""
   },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/785751308/techniekstudio-denken-als-robots-1": {
@@ -1263,23 +1133,14 @@
    "title": "Techniekstudio: Denken als Robots",
    "venue": "TU Delft Science Centre"
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/798702129/filmhuis-lumen-presents-deutsches-kino-good-bye-lenin": {
-   "date_text": "s Engels ondertiteld. Wanneer Donderdag 19 november 2026 om 20.40 uur Prijzen € 12,70 In de buurt Kaartelementen overslaan Deel deze pag",
+  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/798124997/golgotha-een-expositie-van-arie-schippers": {
+   "date_text": "kken. Lees minder Wanneer Dagelijks t/m 16 januari 2027 10.00 - 17.00 uur Prijzen € 9,45 In de buurt Kaartelementen overslaan Deel deze",
    "end": null,
-   "fetched": "2026-11-19T07:30:44.110092+01:00",
-   "start": "2026-11-19",
-   "text": "Bekijk Good Bye, Lenin! bij Filmhuis Lumen: een bitterzoete tragikomedie over familie, idealen en het verdwijnen van de DDR. Engels ondertiteld.",
-   "title": "Deutsches Kino: Good Bye, Lenin! bij Lumen Delft",
+   "fetched": "2026-11-30T07:30:45.451122+01:00",
+   "start": "2027-01-16",
+   "text": "Ontdek Golgotha van Arie Schippers in Delft. Bewonder zes schilderijen en tekeningen in de Oude Kerk en vier andere werken bij kunstpodium 38CC.",
+   "title": "Golgotha van Arie Schippers – Tentoonstelling Delft",
    "venue": ""
-  },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/864895331/bureau-vergezicht-i-theater-rotterdam-een-groter-verhaal": {
-   "date_text": "tatement. Lees minder Wanneer Donderdag 19 november 2026 20.15 - 21.25 uur Prijzen Regulier € 27,50 CJP (Cultureel Jongeren Paspoort) €",
-   "end": null,
-   "fetched": "2026-11-19T07:30:44.110092+01:00",
-   "start": "2026-11-19",
-   "text": "Accepteer cookies om deze content te zien. Stel je cookie voorkeuren in Bureau Vergezicht I Theater Rotterdam - Een groter verhaal donderdag 19 november Contact Theater de Veste Theater de Veste Asvest 1 2611 PK Delft Plan je route naar Bureau Vergezicht I Theater Rotterdam - Een groter verhaal Route Plan je route naar Bureau Vergezicht I Theater Rotterdam - Een groter verhaal Bel Bel: 015 - 212 13 12 Bureau Vergezicht I Theater Rotterdam - Een groter verhaal Website Bezoek de website van Bureau",
-   "title": "Bureau Vergezicht I Theater Rotterdam - Een groter verhaal",
-   "venue": "Theater de Veste"
   },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/883087852/de-avonden-van-de-v": {
    "date_text": "muziek en goede vibes. Wanneer Zaterdag 21 november 2026 21.30 - 00.00 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
@@ -1289,15 +1150,6 @@
    "text": "Geniet van Monfrere: een Delftse band met een aanstekelijke mix van reggae, pop en Afrobeat tijdens De avonden van de V.",
    "title": "Monfrere live bij De avonden van de V in Delft",
    "venue": ""
-  },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/887757655/vintage-vinyl-deejay": {
-   "date_text": "er Wanneer Elke vrijdag en zaterdag t/m 31 maart 2027 19.00 - 00.00 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
-   "end": null,
-   "fetched": "2026-11-20T07:30:42.801778+01:00",
-   "start": "2027-03-31",
-   "text": "Elke vrijdag en zaterdag live vintage vinyl in Delfts Brouwhuis! Zaterdag 4 oktober de eerste vinyl DJ van 19.00-00.00 uur. Kom je gezellig langs?",
-   "title": "Vintage Vinyl Deejay In Delft",
-   "venue": "Delfts Brouwhuis"
   },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/903932744/sinterklaasfeest-voor-iedereen": {
    "date_text": "d7e9ef6f897/ Lees minder Wanneer Zondag 29 november 2026 13.00 - 00.00 uur In de buurt Kaartelementen overslaan Deel deze pagina Deel de",
@@ -1612,12 +1464,18 @@
    "events": 6,
    "message_id": 56,
    "news": 2
+  },
+  {
+   "date": "2026-11-30",
+   "events": 5,
+   "message_id": 57,
+   "news": 2
   }
  ],
  "known_chats": {
   "-1004340208501": "Delft News group (supergroup)"
  },
- "last_post_date": "2026-11-29",
+ "last_post_date": "2026-11-30",
  "seen": {
   "https://delta.tudelft.nl/article/13-vidibeurzen-naar-delftse-onderzoekers": "2026-10-23T08:21:25.876579+02:00",
   "https://delta.tudelft.nl/article/6-vragen-over-het-php-lek-aan-tu-cybersecurity-onderzoeker-harm-griffioen": "2026-10-22T12:48:07.748509+02:00",
@@ -1911,13 +1769,26 @@
   "https://www.delftopzondag.nl/nieuws/algemeen/111705/het-verborgen-huis-van-madame-de-berry": "2026-11-22T07:30:43.475761+01:00",
   "https://www.delftopzondag.nl/nieuws/algemeen/111706/nova-sonantia-vertolkt-magische-barokmuziek": "2026-11-22T07:30:43.475761+01:00",
   "https://www.delftopzondag.nl/nieuws/algemeen/111707/bewoners-debussyflat-voelen-zich-onveilig": "2026-11-22T07:30:43.475761+01:00",
+  "https://www.delftopzondag.nl/nieuws/algemeen/111775/-mooie-klussen-fijne-klanten-een-goed-jaar-": "2026-11-30T07:30:45.451122+01:00",
+  "https://www.delftopzondag.nl/nieuws/algemeen/111776/-mensen-willen-graag-iets-moois-aan-de-wand-": "2026-11-30T07:30:45.451122+01:00",
   "https://www.delftopzondag.nl/nieuws/algemeen/111777/archeologie-is-veel-meer-dan-potjes-en-scherven": "2026-11-29T07:30:42.442196+01:00",
   "https://www.delftopzondag.nl/nieuws/algemeen/111778/hoeveel-ruimte-krijgen-inwoners-en-oppositiepartijen-straks-n": "2026-11-29T07:30:42.442196+01:00",
+  "https://www.delftopzondag.nl/nieuws/algemeen/111780/delftse-masterscripties-bekroond-met-landelijke-wetenschapspr": "2026-11-30T07:30:45.451122+01:00",
+  "https://www.delftopzondag.nl/nieuws/algemeen/111781/officiele-opening-vernieuwde-papaver-met-wethouder-van-vliet": "2026-11-30T07:30:45.451122+01:00",
   "https://www.delftopzondag.nl/nieuws/algemeen/111782/beleef-de-kerstsfeer-op-vier-bijzondere-kerstmarkten-": "2026-11-29T07:30:42.442196+01:00",
+  "https://www.delftopzondag.nl/nieuws/algemeen/111783/edelsmid-annelies-schroder-al-36-jaar-onverminderde-passie": "2026-11-30T07:30:45.451122+01:00",
+  "https://www.delftopzondag.nl/nieuws/algemeen/111784/delft-blue-christmas-in-de-nieuwe-kerk": "2026-11-30T07:30:45.451122+01:00",
+  "https://www.delftopzondag.nl/nieuws/algemeen/111785/braakballen-pluizen-met-natuurlijk-delfland": "2026-11-30T07:30:45.451122+01:00",
+  "https://www.delftopzondag.nl/nieuws/algemeen/111787/adventsconcert-in-de-maria-van-jessekerk-te-delft": "2026-11-30T07:30:45.451122+01:00",
+  "https://www.delftopzondag.nl/nieuws/algemeen/111788/wereldmuziek-zonder-grenzen-in-hal015": "2026-11-30T07:30:45.451122+01:00",
+  "https://www.delftopzondag.nl/nieuws/algemeen/111789/even-snel-je-telefoon-checken-voor-je-het-weet-ben-je-een-uur": "2026-11-30T07:30:45.451122+01:00",
+  "https://www.delftopzondag.nl/nieuws/algemeen/111790/kerst-in-het-atelier-van-edelsmid-froukje-idsardi": "2026-11-30T07:30:45.451122+01:00",
   "https://www.delftopzondag.nl/nieuws/algemeen/111791/hemd-van-het-lijf-viggo-wiebe": "2026-11-29T07:30:42.442196+01:00",
+  "https://www.delftopzondag.nl/nieuws/algemeen/111794/ton-koopman-dirigeert-jonge-europese-musici-in-de-nieuwe-kerk": "2026-11-30T07:30:45.451122+01:00",
   "https://www.delftopzondag.nl/nieuws/algemeen/111810/delvenaar-in-beeld-ankie-75-": "2026-11-29T07:30:42.442196+01:00",
   "https://www.delftopzondag.nl/nieuws/algemeen/111811/dubbel-delft-28-11": "2026-11-29T07:30:42.442196+01:00",
   "https://www.delftopzondag.nl/nieuws/algemeen/111815/delft-light-run-een-unieke-silent-disco-run-door-de-binnensta": "2026-11-29T07:30:42.442196+01:00",
+  "https://www.delftopzondag.nl/nieuws/algemeen/111815/delft-light-run-een-unieke-silent-disco-run-door-de-binnenstad-en-delftse-hout": "2026-11-30T07:30:45.451122+01:00",
   "https://www.delftopzondag.nl/nieuws/algemeen/111817/schuilkerk-bagijnhof-21-delft": "2026-11-29T07:30:42.442196+01:00",
   "https://www.delftopzondag.nl/nieuws/algemeen/111818/opening-pop-up-art-delft-in-uit-de-kunst": "2026-11-28T07:30:41.288834+01:00",
   "https://www.delftopzondag.nl/nieuws/algemeen/111819/huis-te-koop-wordt-deze-week-aangeboden-door-zo-makelaars": "2026-11-29T07:30:42.442196+01:00",
@@ -1942,6 +1813,7 @@
   "https://www.delftopzondag.nl/nieuws/sport/111696/wippolder-verliest-ook-derby-van-den-hoorn-en-zakt-verder-weg": "2026-11-21T07:30:41.738136+01:00",
   "https://www.delftopzondag.nl/nieuws/sport/111806/fortuna-blijft-foutloos-na-nipte-overwinning-op-laagvlieger-dalto": "2026-11-29T07:30:42.442196+01:00",
   "https://www.delftopzondag.nl/nieuws/sport/111807/thomas-van-baar-en-ariston-80-scoren-er-lustig-op-los": "2026-11-29T07:30:42.442196+01:00",
+  "https://www.delftopzondag.nl/nieuws/sport/111821/john-van-zweden-legt-taken-als-voorzitter-van-dhc-neer": "2026-11-30T07:30:45.451122+01:00",
   "https://www.delftopzondag.nl/nieuws/wonen/111447/kopers-kunnen-ademhalen-huurders-minder": "2026-10-26T07:30:39.024948+01:00",
   "https://www.delftopzondag.nl/nieuws/wonen/111567/huis-te-koop-wordt-deze-week-aangeboden-door-hof-van-delft-makelaardij": "2026-11-09T07:30:47.026482+01:00",
   "https://www.delftopzondag.nl/nieuws/wonen/111694/huis-te-koop-wordt-deze-week-aangeboden-door-van-silfhout-hogetoorn-makelaars": "2026-11-26T07:30:46.548395+01:00",
@@ -1956,6 +1828,7 @@
   "https://www.omroepdelft.nl/delft/binnenstad/brand-in-delftse-binnenstad-trekt-veel-bekijks-verdrietig-om-te-zien/": "2026-10-23T08:21:25.876579+02:00",
   "https://www.omroepdelft.nl/delft/binnenstad/burgemeester-pechtold-cameras-in-krom-en-peperstraat-mogen-blijven-maar-niet-hele-week-nodig/": "2026-11-25T07:30:44.805451+01:00",
   "https://www.omroepdelft.nl/delft/binnenstad/crowdfunding-microtheater-delft-afgerond-daar-zijn-we-ongelooflijk-trots-op/": "2026-10-22T12:48:07.748509+02:00",
+  "https://www.omroepdelft.nl/delft/binnenstad/de-top-2000-stembus-komt-naar-delft/": "2026-11-30T07:30:45.451122+01:00",
   "https://www.omroepdelft.nl/delft/binnenstad/defend-delft-protesteert-opnieuw-tegen-azc-delft-solidair-organiseert-tegenactie/": "2026-10-25T07:30:40.841071+01:00",
   "https://www.omroepdelft.nl/delft/binnenstad/delfts-filmfestival-trekt-recordaantal-van-bijna-5-000-bezoekers/": "2026-11-04T07:30:41.096386+01:00",
   "https://www.omroepdelft.nl/delft/binnenstad/delftse-horeca-luidt-de-noodklok-regeldruk-lange-procedures-en-slechte-communicatie-met-gemeente/": "2026-11-11T07:30:49.801678+01:00",
@@ -2082,6 +1955,7 @@
   "https://www.omroepdelft.nl/delft/voorhof/4205-cobras-in-schuur-delftenaar-24-krijgt-taakstraf-en-voorwaardelijke-celstraf/": "2026-10-31T07:30:41.484397+01:00",
   "https://www.omroepdelft.nl/delft/voorhof/blunder-met-brieven-over-betaald-parkeren-bewoners-indische-buurt-krijgen-info-over-voorhof-en-andersom/": "2026-10-28T07:30:42.560930+01:00",
   "https://www.omroepdelft.nl/delft/voorhof/brand-bij-kledingwinkel-in-de-hoven-passage-veel-rook-en-wateroverlast/": "2026-11-08T07:30:45.399664+01:00",
+  "https://www.omroepdelft.nl/delft/voorhof/felle-balkonbrand-aart-van-der-leeuwlaan/": "2026-11-30T07:30:45.451122+01:00",
   "https://www.omroepdelft.nl/delft/voorhof/lichaam-vermiste-roy-41-gevonden-in-water-voorhof/": "2026-11-25T07:30:44.805451+01:00",
   "https://www.omroepdelft.nl/delft/voorhof/onherkenbare-politieauto-botst-tegen-verkeerslicht-in-voorhof/": "2026-11-20T07:30:42.801778+01:00",
   "https://www.omroepdelft.nl/delft/voorhof/overleden-persoon-aangetroffen-in-water-bij-fabrieksstraat/": "2026-11-25T07:30:44.805451+01:00",

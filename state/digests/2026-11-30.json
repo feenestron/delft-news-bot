@@ -1,0 +1,234 @@
+{
+ "version": 1,
+ "date": "2026-11-30",
+ "title": "Делфт · понедельник, 30 ноября",
+ "published": "2026-11-30T07:30:45.451122+01:00",
+ "news": [
+  {
+   "title": "Пожар на балконе 14-го этажа на Aart van der Leeuwlaan в Voorhof",
+   "summary": "29 ноября загорелся балкон квартиры на 14-м этаже, пятнадцать соседей временно покинули дома. Возможная причина — не до конца потухшая коробка с фейерверком; причину выясняют.",
+   "url": "https://www.omroepdelft.nl/delft/voorhof/felle-balkonbrand-aart-van-der-leeuwlaan/",
+   "source": "Omroep Delft",
+   "level": "must"
+  },
+  {
+   "title": "Урна для голосования за Top 2000 приедет на Markt",
+   "summary": "С 30 ноября можно голосовать за Top 2000 NPO Radio 2; в Делфте на Markt будет физическая урна. Онлайн голосовать можно до 7 декабря.",
+   "url": "https://www.omroepdelft.nl/delft/binnenstad/de-top-2000-stembus-komt-naar-delft/",
+   "source": "Omroep Delft",
+   "level": "interesting"
+  }
+ ],
+ "maybe": [],
+ "skipped": [
+  {
+   "title": "Заключительный концерт Ton Koopman Academy в Nieuwe Kerk",
+   "original": "Ton Koopman dirigeert jonge Europese musici in de Nieuwe Kerk",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111794/ton-koopman-dirigeert-jonge-europese-musici-in-de-nieuwe-kerk",
+   "source": "Delft op Zondag",
+   "reason": "анонс мероприятия не в ближайшие дни",
+   "flagged": false,
+   "announce": true
+  },
+  {
+   "title": "Erik van Bilsen подводит итоги года",
+   "original": "“Mooie klussen, fijne klanten, een goed jaar”",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111775/-mooie-klussen-fijne-klanten-een-goed-jaar-",
+   "source": "Delft op Zondag",
+   "reason": "портрет мастера",
+   "flagged": false,
+   "category": "feature"
+  },
+  {
+   "title": "Мастер по рамам Ferdi Welmer из Lijst 37",
+   "original": "“Mensen willen graag iets moois aan de wand”",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111776/-mensen-willen-graag-iets-moois-aan-de-wand-",
+   "source": "Delft op Zondag",
+   "reason": "портрет, реклама",
+   "flagged": false,
+   "category": "pr"
+  },
+  {
+   "title": "Как меньше сидеть в телефоне",
+   "original": "Even snel je telefoon checken? Voor je het weet ben je een uur verder!",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111789/even-snel-je-telefoon-checken-voor-je-het-weet-ben-je-een-uur",
+   "source": "Delft op Zondag",
+   "reason": "колонка",
+   "flagged": false,
+   "category": "opinion"
+  },
+  {
+   "title": "Рождественский open house в мастерской золотых дел мастера Froukje Idsardi",
+   "original": "Kerst in het atelier van edelsmid Froukje Idsardi",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111790/kerst-in-het-atelier-van-edelsmid-froukje-idsardi",
+   "source": "Delft op Zondag",
+   "reason": "пиар мастерской",
+   "flagged": false,
+   "category": "pr"
+  },
+  {
+   "title": "Мировая музыка без границ в HAL015",
+   "original": "Wereldmuziek zonder grenzen in HAL015",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111788/wereldmuziek-zonder-grenzen-in-hal015",
+   "source": "Delft op Zondag",
+   "reason": "анонс мероприятия не в ближайшие дни",
+   "flagged": false,
+   "announce": true
+  },
+  {
+   "title": "Адвентский концерт в Maria van Jessekerk",
+   "original": "Adventsconcert in de Maria van Jessekerk te Delft",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111787/adventsconcert-in-de-maria-van-jessekerk-te-delft",
+   "source": "Delft op Zondag",
+   "reason": "анонс мероприятия не в ближайшие дни",
+   "flagged": false,
+   "announce": true
+  },
+  {
+   "title": "Разбор погадок с Natuurlijk Delfland",
+   "original": "Braakballen pluizen met Natuurlijk Delfland",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111785/braakballen-pluizen-met-natuurlijk-delfland",
+   "source": "Delft op Zondag",
+   "reason": "анонс мероприятия не в ближайшие дни",
+   "flagged": false,
+   "announce": true
+  },
+  {
+   "title": "Delft Blue Christmas в Nieuwe Kerk",
+   "original": "Delft Blue Christmas in de Nieuwe Kerk",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111784/delft-blue-christmas-in-de-nieuwe-kerk",
+   "source": "Delft op Zondag",
+   "reason": "анонс мероприятия не в ближайшие дни",
+   "flagged": false,
+   "announce": true
+  },
+  {
+   "title": "Золотых дел мастер Annelies Schröder: 36 лет страсти",
+   "original": "Edelsmid Annelies Schröder: al 36 jaar onverminderde passie",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111783/edelsmid-annelies-schroder-al-36-jaar-onverminderde-passie",
+   "source": "Delft op Zondag",
+   "reason": "портрет, реклама",
+   "flagged": false,
+   "category": "feature"
+  }
+ ],
+ "skipped_events": [
+  {
+   "title": "Dagelijkse instapwandeling Gilde Delft",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3567227197/dagelijkse-instapwandeling-gilde-delft",
+   "source": "In Delft",
+   "reason": "регулярная прогулка",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Informatiepunt Digitale Overheid (IDO)",
+   "url": "https://uitdelft.com/event/informatiepunt-digitale-overheid-ido/",
+   "source": "Uit Delft",
+   "reason": "рутинная консультация",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Creatief Atelier",
+   "url": "https://uitdelft.com/event/creatief-atelier/",
+   "source": "Uit Delft",
+   "reason": "мастерская для района",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Digitaal Oefenen",
+   "url": "https://uitdelft.com/event/digitaal-oefenen/",
+   "source": "Uit Delft",
+   "reason": "регулярные занятия",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "IDO + Taalhuis",
+   "url": "https://uitdelft.com/event/ido-taalhuis/",
+   "source": "Uit Delft",
+   "reason": "рутинная консультация",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Informatiepunt Digitale Overheid (IDO)",
+   "url": "https://uitdelft.com/event/informatiepunt-digitale-overheid-ido-2/",
+   "source": "Uit Delft",
+   "reason": "рутинная консультация",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Jamsession @ Bebop",
+   "url": "https://uitdelft.com/event/jamsession-bebop/",
+   "source": "Uit Delft",
+   "reason": "бар, джем-сейшен",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Peutervoorlezen+",
+   "url": "https://uitdelft.com/event/peutervoorlezen-2/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Open Stage",
+   "url": "https://uitdelft.com/event/open-stage/",
+   "source": "Uit Delft",
+   "reason": "open stage в отеле",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Rena’s monthly blues session (semi-acoustic)",
+   "url": "https://uitdelft.com/event/renas-monthly-blues-session-semi-acoustic/",
+   "source": "Uit Delft",
+   "reason": "бар, местная группа",
+   "date": "2026-12-03"
+  }
+ ],
+ "events": [
+  {
+   "title": "Урна Top 2000 NPO Radio 2 на Markt",
+   "when": "пн 30 нояб, 13:00",
+   "where": "Delft (Markt)",
+   "price": "бесплатно",
+   "summary": "Голосование за Top 2000 и встреча с ведущими Annemieke Schollaardt и Ruud de Wild.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1217863437/npo-radio-2-top-2000-stembus",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Паб-квиз Delftse Horeca",
+   "when": "пн 30 нояб, 20:00",
+   "where": "Delfts Brouwhuis",
+   "price": "",
+   "summary": "Паб-квиз в пивоварне Delfts Brouwhuis.",
+   "url": "https://uitdelft.com/event/delftse-horeca-pubquiz/",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Plien en Bianca — Harrekidee",
+   "when": "пн 30 нояб, 20:15",
+   "where": "Theater de Veste",
+   "price": "",
+   "summary": "Театральное шоу в Theater de Veste; билеты на 30 ноября и 1 декабря распроданы.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3570586697/plien-en-bianca-harrekidee",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Birra Moretti Session",
+   "when": "вт 1 дек, 20:30",
+   "where": "Jazzcafé Bebop",
+   "price": "бесплатно",
+   "summary": "Живая музыкальная сессия в джаз-кафе Bebop.",
+   "url": "https://uitdelft.com/event/birra-moretti-session-hosted-by-groover-3/",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "De Bijbel, hoezo? — Vrijzinnig Delft",
+   "when": "чт 3 дек, 14:30",
+   "where": "Motiv, Voorstraat 60",
+   "price": "",
+   "summary": "Встреча-беседа о Библии от Vrijzinnig Delft.",
+   "url": "https://uitdelft.com/event/de-bijbel-hoezo-vrijzinnig-delft/",
+   "date": "2026-12-03"
+  }
+ ]
+}
