@@ -1,246 +1,154 @@
 {
  "version": 1,
- "date": "2026-12-06",
- "title": "Делфт · воскресенье, 6 декабря",
- "published": "2026-12-06T07:30:39.509753+01:00",
- "news": [
-  {
-   "title": "С 1 февраля 2027 в Voorhof-Zuidoost введут платную парковку",
-   "summary": "Гемеенте хочет брать плату за парковку на улицах Voorhof-Zuidoost с 1 февраля 2027, чтобы снизить нагрузку на парковочные места. Жители опасаются социальных последствий.",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111832/bewoners-vrezen-sociale-gevolgen-van-invoering-betaald-parkeren-voorhof-oost",
-   "source": "Delft op Zondag",
-   "level": "must"
-  }
- ],
+ "date": "2026-12-07",
+ "title": "Делфт · понедельник, 7 декабря",
+ "published": "2026-12-07T07:30:45.431086+01:00",
+ "news": [],
  "maybe": [],
  "skipped": [
   {
-   "title": "Hudito проводит клинику для вратарей",
-   "original": "Hudito organiseert keepersclinic",
-   "url": "https://www.delftopzondag.nl/nieuws/sport/111835/hudito-organiseert-keepersclinic",
+   "title": "Розыгрыш билетов на рождественский цирк Circus Bolalou",
+   "original": "Win gratis kaarten voor het Kerstcircus van Circus Bolalou!",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111881/win-gratis-kaarten-voor-het-kerstcircus-van-circus-bolalou-",
    "source": "Delft op Zondag",
-   "reason": "спортивный клуб, детское",
+   "reason": "розыгрыш, Zoetermeer",
+   "flagged": false,
+   "category": "ad"
+  },
+  {
+   "title": "Rotary Santa Run на Burgwal",
+   "original": "Het is weer bijna tijd voor de jaarlijkse Rotary Santa Run!",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111843/het-is-weer-bijna-tijd-voor-de-jaarlijkse-rotary-santa-run-",
+   "source": "Delft op Zondag",
+   "reason": "анонс мероприятия не в ближайшие дни",
+   "flagged": false,
+   "announce": true
+  },
+  {
+   "title": "Зимние футбольные дни NIRO для детей 4–16 лет",
+   "original": "Kom jij ook naar de winter voetbaldagen van NIRO?",
+   "url": "https://www.delftopzondag.nl/nieuws/sport/111827/kom-jij-ook-naar-de-winter-voetbaldagen-van-niro-",
+   "source": "Delft op Zondag",
+   "reason": "детское, спортивный клуб",
    "flagged": false,
    "category": "club"
   },
   {
-   "title": "Badoux Klimaattechniek чистит воздуховоды",
-   "original": "Badoux Klimaattechniek reinigt uw luchtkanalen",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111882/badoux-klimaattechniek-reinigt-uw-luchtkanalen",
-   "source": "Delft op Zondag",
-   "reason": "реклама",
-   "flagged": false,
-   "category": "ad"
-  },
-  {
-   "title": "Обучение на природе в детском саду Les Enfants",
-   "original": "Spelenderwijs leren in de natuur bij Les Enfants",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111870/spelenderwijs-leren-in-de-natuur-bij-les-enfants",
-   "source": "Delft op Zondag",
-   "reason": "реклама",
-   "flagged": false,
-   "category": "ad"
-  },
-  {
-   "title": "Fuego Brandpreventie: система пожаротушения i-Sprink",
-   "original": "Fuego Brandpreventie: onze innovatie, uw veiligheid!",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111865/fuego-brandpreventie-onze-innovatie-uw-veiligheid-",
-   "source": "Delft op Zondag",
-   "reason": "реклама",
-   "flagged": false,
-   "category": "ad"
-  },
-  {
-   "title": "Zorgeloosbeveiligd: охрана объектов",
-   "original": "Zorgeloosbeveiligd: uw locatie in no-time beveiligd!",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111862/zorgeloosbeveiligd-uw-locatie-in-no-time-beveiligd-",
-   "source": "Delft op Zondag",
-   "reason": "реклама",
-   "flagged": false,
-   "category": "ad"
-  },
-  {
-   "title": "Sleutelspecialist Delft на Choorstraat 53",
-   "original": "Uw huis altijd goed op slot!",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111863/uw-huis-altijd-goed-op-slot-",
-   "source": "Delft op Zondag",
-   "reason": "реклама",
-   "flagged": false,
-   "category": "ad"
-  },
-  {
-   "title": "Пожарные сигнализации: нужно ли вам это",
-   "original": "Brandmeldinstallatie…heeft u ermee te maken?",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111860/brandmeldinstallatie-heeft-u-ermee-te-maken-",
-   "source": "Delft op Zondag",
-   "reason": "реклама",
-   "flagged": false,
-   "category": "ad"
-  },
-  {
-   "title": "Nieuw Kamerkoor Delft: «The Sound of Movie» — концерт с музыкой из кино",
-   "original": "Het Nieuw Kamerkoor Delft zingt: ‘The Sound of Movie’",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111873/het-nieuw-kamerkoor-delft-zingt-the-sound-of-movie",
-   "source": "Delft op Zondag",
-   "reason": "анонс мероприятия не в ближайшие дни",
-   "flagged": false,
-   "announce": true
-  },
-  {
-   "title": "Оценка старых книг в WestCord Hotel",
-   "original": "Taxatiemiddag in het WestCord Hotel in Delft",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111872/taxatiemiddag-in-het-westcord-hotel-in-delft",
-   "source": "Delft op Zondag",
-   "reason": "анонс мероприятия не в ближайшие дни",
-   "flagged": false,
-   "announce": true
-  },
-  {
-   "title": "Обеденный концерт виолончельного трио в OPEN",
-   "original": "Lunchpauzeconcert met bijzonder cellotrio in OPEN",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111871/lunchpauzeconcert-met-bijzonder-cellotrio-in-open",
-   "source": "Delft op Zondag",
-   "reason": "анонс мероприятия не в ближайшие дни",
-   "flagged": false,
-   "announce": true
-  },
-  {
-   "title": "Rastaplas in the City: King Sillah & Heartwash (регги)",
-   "original": "Rastaplas in the City: King Sillah & Heartwash",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111869/rastaplas-in-the-city-king-sillah-heartwash",
-   "source": "Delft op Zondag",
-   "reason": "анонс мероприятия не в ближайшие дни",
-   "flagged": false,
-   "announce": true
-  },
-  {
-   "title": "Агенда: Santa Run, Delftse Kerst и кинамузыка",
-   "original": "Agenda: Santa Run, de Delftse Kerst en filmmuziek",
-   "url": "https://www.omroepdelft.nl/agenda/agenda-santa-run-de-delftse-kerst-en-filmmuziek/",
+   "title": "Afval & Café: молодёжь собирает мусор и идёт в кафе",
+   "original": "Afval prikken en daarna een drankje: Afval & Café brengt Delftse jongeren samen",
+   "url": "https://www.omroepdelft.nl/delft/delftse-hout/afval-prikken-en-daarna-een-drankje-afval-cafe-brengt-delftse-jongeren-samen/",
    "source": "Omroep Delft",
-   "reason": "обзор анонсов, не новость",
+   "reason": "очерк об инициативе",
+   "flagged": false,
+   "category": "feature"
+  },
+  {
+   "title": "Keukenstudio Paul: кухня начинается с разговора",
+   "original": "Een keuken die bij je past begint met een goed gesprek",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111855/een-keuken-die-bij-je-past-begint-met-een-goed-gesprek",
+   "source": "Delft op Zondag",
+   "reason": "реклама, Nootdorp",
+   "flagged": false,
+   "category": "ad"
+  },
+  {
+   "title": "Рождественская акция Speelgoedbank Delft",
+   "original": "Kerstactie Stichting Speelgoedbank Delft",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111838/kerstactie-stichting-speelgoedbank-delft",
+   "source": "Delft op Zondag",
+   "reason": "благотворительная акция",
    "flagged": false,
    "category": "other"
+  },
+  {
+   "title": "Розыгрыш билетов на Ladies Night в Kinepolis",
+   "original": "Win kaarten voor de Kinepolis Chateau Moordland Ladies Night!",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111836/win-kaarten-voor-de-kinepolis-chateau-moordland-ladies-night-",
+   "source": "Delft op Zondag",
+   "reason": "розыгрыш, Zoetermeer",
+   "flagged": false,
+   "category": "ad"
+  },
+  {
+   "title": "Delftse Kerst: инициативы против одиночества",
+   "original": "De Delftse Kerst: geen enkele Delftenaar viert kerst alleen",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111834/de-delftse-kerst-geen-enkele-delftenaar-viert-kerst-alleen",
+   "source": "Delft op Zondag",
+   "reason": "пиар организации",
+   "flagged": false,
+   "category": "pr"
+  },
+  {
+   "title": "Hospice Delft переехал во временное здание",
+   "original": "Delfts hospice verhuist naar tijdelijke locatie",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111833/delfts-hospice-verhuist-naar-tijdelijke-locatie",
+   "source": "Delft op Zondag",
+   "reason": "уже публиковалось",
+   "flagged": false,
+   "category": "already_published"
+  },
+  {
+   "title": "Встреча P-AL в Reinier de Graaf Gasthuis 14 января",
+   "original": "Landelijke Poly-Artrose Lotgenoten Vereniging inloopmiddag in het Reinier de Graaf Gasthuis",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111854/landelijke-poly-artrose-lotgenoten-vereniging-inloopmiddag-in",
+   "source": "Delft op Zondag",
+   "reason": "вне периода, встреча ассоциации",
+   "flagged": false,
+   "category": "club"
+  },
+  {
+   "title": "Рождественская акция пожеланий Vrienden van Reinier",
+   "original": "De kerstwensactie is terug: laat een persoonlijke kerstwens achter!",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111851/de-kerstwensactie-is-terug-laat-een-persoonlijke-kerstwens-ac",
+   "source": "Delft op Zondag",
+   "reason": "благотворительная акция",
+   "flagged": false,
+   "category": "other"
+  },
+  {
+   "title": "«Жемчужина Делфта»: новый район на месте железной дороги",
+   "original": "Delfts pareltje",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111857/delfts-pareltje",
+   "source": "Delft op Zondag",
+   "reason": "колонка",
+   "flagged": false,
+   "category": "opinion"
   }
  ],
  "skipped_events": [
   {
-   "title": "The Barn Boys – Swingende Seventies op zondagmiddag",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1433396148/sunday-sounds-58",
-   "source": "In Delft",
-   "reason": "бар, местная группа",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Feelgood filmmiddag in DOK Tanthof Delft",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/79063538/film-bij-cultuurhuis",
-   "source": "In Delft",
-   "reason": "регулярное кино-мероприятие",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Bebop Unplugged: The Blue Boys",
-   "url": "https://uitdelft.com/event/bebop-unplugged-the-blue-boys/",
-   "source": "Uit Delft",
-   "reason": "бар, местная группа",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Black Limousine op Zondag in De Waag",
-   "url": "https://uitdelft.com/event/black-limousine-op-zondag-in-de-waag/",
-   "source": "Uit Delft",
-   "reason": "бар, местная группа",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "China Crisis in Zoetermeer",
-   "url": "https://uitdelft.com/event/china-crisis-in-zoetermeer/",
-   "source": "Uit Delft",
-   "reason": "не в Делфте",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "De Koperen Kat",
-   "url": "https://uitdelft.com/event/de-koperen-kat/",
-   "source": "Uit Delft",
-   "reason": "пивоварня, рутина",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Filmmiddag bij Tanthof",
-   "url": "https://uitdelft.com/event/filmmiddag-bij-tanthof/",
-   "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Live Muziek met Firebird",
-   "url": "https://uitdelft.com/event/live-muziek-met-firebird/",
-   "source": "Uit Delft",
-   "reason": "бар, местная группа",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Sunday Sounds- Barn Boys",
-   "url": "https://uitdelft.com/event/sunday-sounds-barn-boys/",
-   "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Unplugged: The Blue Boys",
-   "url": "https://uitdelft.com/event/unplugged-the-blue-boys/",
-   "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Workshop: Branding en Netwerken voor Muzikanten",
-   "url": "https://uitdelft.com/event/workshop-branding-en-netwerken-voor-muzikanten/",
-   "source": "Uit Delft",
-   "reason": "профессиональный воркшоп, не в Делфте",
-   "date": "2026-12-06"
-  },
-  {
    "title": "Digitale Huiskamer",
    "url": "https://uitdelft.com/event/digitale-huiskamer/",
    "source": "Uit Delft",
-   "reason": "регулярная консультация",
+   "reason": "рутина, консультация",
    "date": "2026-12-07"
   },
   {
    "title": "ICT-Kring Delft: het ondernemersverhaal van Jelle Roozenburg",
    "url": "https://uitdelft.com/event/ict-kring-delft-het-ondernemersverhaal-van-jelle-roozenburg/",
    "source": "Uit Delft",
-   "reason": "деловая встреча клуба",
+   "reason": "профессиональный клуб, мало сведений",
    "date": "2026-12-07"
   },
   {
    "title": "Informatiepunt Digitale Overheid (IDO)",
    "url": "https://uitdelft.com/event/informatiepunt-digitale-overheid-ido-2/",
    "source": "Uit Delft",
-   "reason": "регулярная консультация",
+   "reason": "рутина, консультация",
    "date": "2026-12-07"
-  },
-  {
-   "title": "8 december | lichtjesavond | kerken in de stad",
-   "url": "https://uitdelft.com/event/8-december-lichtjesavond-kerken-in-de-stad/",
-   "source": "Uit Delft",
-   "reason": "дубликат Lichtjesavond",
-   "date": "2026-12-08"
   },
   {
    "title": "Birra Moretti Jamsession",
    "url": "https://uitdelft.com/event/birra-moretti-session-2/",
    "source": "Uit Delft",
-   "reason": "джем-сейшн в баре",
+   "reason": "бар, джем-сейшн",
    "date": "2026-12-08"
   },
   {
    "title": "Birra Moretti Session | hosted by Gudrun Blok Quartet",
    "url": "https://uitdelft.com/event/birra-moretti-session-hosted-by-gudrun-blok-quartet/",
    "source": "Uit Delft",
-   "reason": "джем-сейшн в баре",
+   "reason": "бар, местная группа",
    "date": "2026-12-08"
   },
   {
@@ -254,35 +162,28 @@
    "title": "Digitaal Oefenen",
    "url": "https://uitdelft.com/event/digitaal-oefenen/",
    "source": "Uit Delft",
-   "reason": "регулярное занятие",
+   "reason": "рутина",
    "date": "2026-12-08"
   },
   {
    "title": "Digitale Huiskamer",
    "url": "https://uitdelft.com/event/digitale-huiskamer-2/",
    "source": "Uit Delft",
-   "reason": "регулярная консультация",
+   "reason": "рутина",
    "date": "2026-12-08"
   },
   {
    "title": "IDO + Taalhuis",
    "url": "https://uitdelft.com/event/ido-taalhuis/",
    "source": "Uit Delft",
-   "reason": "регулярная консультация",
+   "reason": "рутина",
    "date": "2026-12-08"
   },
   {
    "title": "Jamsession @ Bebop",
    "url": "https://uitdelft.com/event/jamsession-bebop-2/",
    "source": "Uit Delft",
-   "reason": "дубликат, джем-сейшн в баре",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Lichtjesavond Delft",
-   "url": "https://uitdelft.com/event/lichtjesavond-delft/",
-   "source": "Uit Delft",
-   "reason": "дубликат Lichtjesavond",
+   "reason": "бар, дубликат",
    "date": "2026-12-08"
   },
   {
@@ -293,92 +194,99 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Chanoeka voor iedereen | Gasthuisplaats",
-   "url": "https://uitdelft.com/event/chanoeka-voor-iedereen-gasthuisplaats/",
-   "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-09"
-  },
-  {
    "title": "Lichtjesavond Dorpsstraat Nootdorp",
    "url": "https://uitdelft.com/event/lichtjesavond-dorpsstraat-nootdorp/",
    "source": "Uit Delft",
-   "reason": "не в Делфте",
+   "reason": "не в Делфте (Nootdorp)",
    "date": "2026-12-09"
+  },
+  {
+   "title": "dreamstate sound journey - Theta Session",
+   "url": "https://www.delftopzondag.nl/agenda/2026/12/10/dreamstate-sound-journey-theta-session-111168",
+   "source": "Delft op Zondag",
+   "reason": "дубликат",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Relax & Reflect – End-of-year networking drinks",
+   "url": "https://uitdelft.com/event/relax-reflect-end-of-year-networking-drinks/",
+   "source": "Uit Delft",
+   "reason": "дубликат",
+   "date": "2026-12-10"
   }
  ],
  "events": [
   {
-   "title": "Liefs uit Delft — David Heijmans Live",
-   "when": "вс 6 дек, 14:30",
-   "where": "Stunt",
-   "price": "бесплатно",
-   "summary": "Музыка и кабаре: личные истории из Buitenhof, Voorhof и Tanthof.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2158570792/liefs-uit-delft-2",
-   "date": "2026-12-06"
+   "title": "Рождественский High Tea в Brasserie1653",
+   "when": "до 10 янв., ежедневно 12:00–16:00",
+   "where": "Brasserie1653, Royal Delft",
+   "price": "€39,50",
+   "summary": "Праздничный чай со сконами, закусками, petit fours и разными сортами чая.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/776995314/kerst-high-tea",
+   "date": "2026-12-07"
   },
   {
-   "title": "A Winter's Tale — рождественский концерт Camerata Delft",
-   "when": "вс 6 дек, 15:00",
-   "where": "Schuilkerk",
-   "price": "€23,50",
-   "summary": "Барочная музыка, истории, театр и известные рождественские carols.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3429282318/a-winter-s-tale",
-   "date": "2026-12-06"
+   "title": "Geert Mak — театральная лекция о нашем turbulent времени",
+   "when": "пн 7 дек, 20:15",
+   "where": "Theater de Veste",
+   "price": "€24,50",
+   "summary": "Лекция известного писателя Geert Mak о турбулентной современности.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/987542885/geert-mak-theatercollege-over-onze-turbulente-tijd",
+   "date": "2026-12-07"
   },
   {
-   "title": "Адвентский концерт в Maria van Jessekerk",
-   "when": "вс 6 дек, 15:00",
-   "where": "Maria van Jessekerk",
-   "price": "€10",
-   "summary": "Григорианские песнопения и органная музыка Petra Veenswijk.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1366005345/adventsconcert-op-6-december-in-de-maria-van-jessekerk-te-delft",
-   "date": "2026-12-06"
+   "title": "Lichtjesavond: церкви города",
+   "when": "вт 8 дек",
+   "where": "Kerken in de stad",
+   "price": "",
+   "summary": "В рамках Lichtjesavond открыты церкви города.",
+   "url": "https://uitdelft.com/event/8-december-lichtjesavond-kerken-in-de-stad/",
+   "date": "2026-12-08"
   },
   {
-   "title": "Киртан: пение мантр",
-   "when": "вс 6 дек, 16:30",
-   "where": "Stiltegoed",
-   "price": "€22",
-   "summary": "Совместное пение мантр с гитарой и перкуссией, опыт не нужен.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3323360989/kirtan-mantra-s-zingen",
-   "date": "2026-12-06"
+   "title": "Танец и живая музыка на Lichtjesavond в Stadskantoor",
+   "when": "вт 8 дек",
+   "where": "Stadskantoor, Delft",
+   "price": "",
+   "summary": "Delft Fringe Festival и Museum Prinsenhof покажут камерное представление с танцем и живой музыкой.",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111853/een-warm-weerzien-van-dans-en-muziek-op-lichtjesavond",
+   "date": "2026-12-08"
   },
   {
-   "title": "Hagios Zingen — пение в Lutherse Kerk",
+   "title": "Lichtjesavond Delft",
    "when": "вт 8 дек, 16:00",
-   "where": "Lutherse Kerk, Noordeinde 4",
+   "where": "Café de Oude Jan / Brouwplein",
    "price": "",
-   "summary": "Певческая встреча в Lutherse Kerk.",
-   "url": "https://uitdelft.com/event/8-december-hagios-zingen-lutherse-kerk/",
+   "summary": "Городской праздник огней в центре Делфта; ёлку на Markt зажгут несколько раз за вечер.",
+   "url": "https://uitdelft.com/event/lichtjesavond-delft/",
    "date": "2026-12-08"
   },
   {
-   "title": "Lichtjesavond — вечер огней",
-   "when": "вт 8 дек, 18:45",
-   "where": "Oude Kerk / Nieuwe Kerk",
-   "price": "",
-   "summary": "Традиционный предрождественский вечер огней в центре Делфта; на Markt зажгут рождественскую ёлку.",
-   "url": "https://uitdelft.com/event/8-december-lichtjesavond/",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Открытое празднование Хануки",
+   "title": "Chanoeka для всех на Gasthuisplaats",
    "when": "ср 9 дек",
    "where": "Gasthuisplaats",
    "price": "",
-   "summary": "Публичное празднование Хануки для всех желающих.",
-   "url": "https://uitdelft.com/event/openbare-chanoeka-viering/",
+   "summary": "Общегородской праздник Хануки на площади.",
+   "url": "https://uitdelft.com/event/chanoeka-voor-iedereen-gasthuisplaats/",
    "date": "2026-12-09"
   },
   {
-   "title": "Café Habibi — De Niemanders",
-   "when": "ср 9 дек, 20:15",
-   "where": "Theater de Veste, Vesteplein 1",
+   "title": "Relax & Reflect — предновогодний нетворкинг",
+   "when": "чт 10 дек",
+   "where": "Hotel Arsenaal Delft by WestCord",
    "price": "",
-   "summary": "Театральный спектакль в Theater de Veste.",
-   "url": "https://uitdelft.com/event/cafe-habibi-de-niemanders/",
-   "date": "2026-12-09"
+   "summary": "Нетворкинг-встреча с напитками в конце года.",
+   "url": "https://uitdelft.com/event/relax-reflect-end-of-year-networking-drinks-2/",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Dreamstate sound journey — Theta Session",
+   "when": "чт 10 дек, 19:30",
+   "where": "Julianalaan, Delft",
+   "price": "€55",
+   "summary": "Сеанс глубокой релаксации с живой электронной музыкой и церемониальными элементами.",
+   "url": "https://uitdelft.com/event/dreamstate-sound-journey-theta-session-3/",
+   "date": "2026-12-10"
   }
  ]
 }
