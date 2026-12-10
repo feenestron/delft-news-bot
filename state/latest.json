@@ -1,106 +1,234 @@
 {
  "version": 1,
- "date": "2026-12-09",
- "title": "Делфт · среда, 9 декабря",
- "published": "2026-12-09T07:30:45.953314+01:00",
+ "date": "2026-12-10",
+ "title": "Делфт · четверг, 10 декабря",
+ "published": "2026-12-10T07:30:42.466378+01:00",
  "news": [
   {
-   "title": "Сбор за вывоз мусора в Делфте вырастет на 9,8% в следующем году",
-   "summary": "Хотя домохозяйства выбрасывают на 40 кг остаточных отходов меньше, чем десять лет назад, afvalstoffenheffing растёт из-за налога государства на сжигание. Wethouder Van Vliet ищет способы смягчить рост, в том числе тариф «больше мусора — больше плата».",
-   "url": "https://www.omroepdelft.nl/delft/in-10-jaar-tijd-40-kilo-minder-restafval-per-huishouden-in-delft/",
+   "title": "Работы на Papsouwselaan задерживаются, трамвай 1 вернётся к 18 декабря",
+   "summary": "Из-за ноябрьских морозов ремонт трамвайных путей отстаёт; HTM добавила вечерние смены. Целевая дата возвращения трамвая 1 — 18 декабря, до этого ходит автобус 50, при необходимости его продлят.",
+   "url": "https://www.omroepdelft.nl/delft/voorhof/vertraging-werkzaamheden-papsouwselaan-maar-streefdatum-blijft-18-december/",
    "source": "Omroep Delft",
    "level": "must"
-  },
-  {
-   "title": "Подозреваемый в нападениях на женщин в Delftse Hout раскаивается в суде",
-   "summary": "20-летний Wilson J. обвиняется в нападениях на пять женщин в Delftse Hout, признал вину. В январе его направят на обследование в Pieter Baancentrum, следующее заседание в начале марта.",
-   "url": "https://www.omroepdelft.nl/delft/ik-wilde-de-dames-enkel-bang-maken-verdachte-van-aanrandingen-delftse-hout-heeft-spijt/",
-   "source": "Omroep Delft",
-   "level": "interesting"
   }
  ],
  "maybe": [],
  "skipped": [
   {
-   "title": "Делфт сияет на Lichtjesavond",
-   "original": "Delft straalt tijdens Lichtjesavond",
-   "url": "https://www.omroepdelft.nl/delft/binnenstad/delft-straalt-tijdens-lichtjesavond/",
+   "title": "Как делфтцы относятся к использованию ИИ",
+   "original": "Hoe kijken Delftenaren naar AI-gebruik: ‘Ik ben meer van het zelf opzoeken’",
+   "url": "https://www.omroepdelft.nl/delft/hoe-kijken-delftenaren-naar-ai-gebruik-ik-ben-meer-van-het-zelf-opzoeken/",
    "source": "Omroep Delft",
-   "reason": "программа уже публиковалась, репортаж с события",
-   "flagged": false,
-   "category": "already_published"
-  },
-  {
-   "title": "15-летний делфтец участвовал в вооружённом ограблении магазина в Роттердаме",
-   "original": "Delftse tiener (15) die gewapende overval pleegde op Rotterdamse supermarkt werd via Snapchat geronseld",
-   "url": "https://www.omroepdelft.nl/delft/delftse-tiener-15-werd-via-snapchat-geronseld-voor-gewapende-overval-op-rotterdamse-supermarkt/",
-   "source": "Omroep Delft",
-   "reason": "происшествие не в Делфте",
-   "flagged": false,
-   "category": "not_delft"
-  },
-  {
-   "title": "Новые трамваи TINA снова вышли на линию 2 в Гааге",
-   "original": "Gloednieuwe trams gaan weer rijden in Den Haag na uitval door storingen",
-   "url": "https://www.omroepdelft.nl/regio/gloednieuwe-trams-gaan-weer-rijden-in-den-haag-na-uitval-door-storingen/",
-   "source": "Omroep Delft",
-   "reason": "происходит в Гааге",
-   "flagged": true,
-   "category": "not_delft"
-  },
-  {
-   "title": "Исполнитель главной роли в мюзикле Willem van Oranje уходит",
-   "original": "Willem van Oranje krijgt nieuw gezicht: hoofdrolspeler Delftse musical stopt",
-   "url": "https://www.omroepdelft.nl/delft/ruiven/willem-van-oranje-krijgt-nieuw-gezicht-hoofdrolspeler-delftse-musical-stopt/",
-   "source": "Omroep Delft",
-   "reason": "новость шоу-бизнеса, не влияет на жителей",
-   "flagged": false,
-   "category": "other"
-  },
-  {
-   "title": "Студенты с образованными родителями раньше съезжают из дома",
-   "original": "Studenten met hoogopgeleide ouders gaan sneller uit huis",
-   "url": "https://delta.tudelft.nl/article/studenten-met-hoogopgeleide-ouders-gaan-sneller-uit-huis",
-   "source": "Delta (TU Delft)",
-   "reason": "национальная статистика, не Делфт",
-   "flagged": false,
-   "category": "tu_internal"
-  },
-  {
-   "title": "ChristenUnie: в велопарковке у вокзала много сломанных стоек",
-   "original": "Stationsstalling vol kapotte fietsenrekken: ChristenUnie trekt aan de bel",
-   "url": "https://www.omroepdelft.nl/delft/binnenstad/stationsstalling-vol-kapotte-fietsenrekken-christenunie-trekt-aan-de-bel/",
-   "source": "Omroep Delft",
-   "reason": "заявление партии, решения нет",
-   "flagged": false,
-   "category": "politics"
-  },
-  {
-   "title": "Старые мосты на грани обрушения: что происходит",
-   "original": "Bejaarde bruggen staan op instorten? Dit is er aan de hand en zo houden we ze overeind",
-   "url": "https://delta.tudelft.nl/article/bejaarde-bruggen-staan-op-instorten-dit-is-er-aan-de-hand-en-zo-houden-we-ze-overeind",
-   "source": "Delta (TU Delft)",
-   "reason": "аналитический материал",
+   "reason": "очерк, мнения жителей",
    "flagged": false,
    "category": "feature"
   },
   {
-   "title": "Мир, в котором доминирует ИИ",
-   "original": "AI-gedomineerde wereld",
-   "url": "https://delta.tudelft.nl/article/ai-gedomineerde-wereld",
-   "source": "Delta (TU Delft)",
-   "reason": "колонка",
+   "title": "Muziek Salon в Voorhof объединяет людей 55+",
+   "original": "Muziek Salon in Voorhof brengt 55-plussers samen: ‘Muziek kent geen grenzen’",
+   "url": "https://www.omroepdelft.nl/delft/voorhof/muziek-salon-in-voorhof-brengt-55-plussers-samen-muziek-kent-geen-grenzen/",
+   "source": "Omroep Delft",
+   "reason": "очерк о проекте",
    "flagged": false,
-   "category": "opinion"
+   "category": "feature"
+  },
+  {
+   "title": "TU Delft признала слабые места в охране здоровья и безопасности сотрудников",
+   "original": "Gezondheid en (sociale) veiligheid: TU Delft constateert zwaktes in eigen aanpak",
+   "url": "https://www.omroepdelft.nl/delft/tu-campus/gezondheid-en-sociale-veiligheid-tu-delft-constateert-zwaktes-in-de-eigen-aanpak/",
+   "source": "Omroep Delft",
+   "reason": "внутренняя жизнь TU Delft",
+   "flagged": true,
+   "category": "tu_internal"
+  },
+  {
+   "title": "Недовольство платной парковкой в Voorhof-Oost",
+   "original": "Onvrede in Voorhof-Oost over betaald parkeren: ‘Kijk niet alleen naar parkeerplekken, maar ook naar mensen’",
+   "url": "https://www.omroepdelft.nl/delft/voorhof/onvrede-in-voorhof-oost-over-betaald-parkeren-kijk-niet-alleen-naar-parkeerplekken-maar-ook-naar-mensen/",
+   "source": "Omroep Delft",
+   "reason": "уже публиковали, нового решения нет",
+   "flagged": false,
+   "category": "already_published"
+  },
+  {
+   "title": "NWO хочет больше учитывать оригинальность из-за заявок с ИИ",
+   "original": "Extra beursaanvragen door AI? NWO wil meer focussen op originaliteit",
+   "url": "https://delta.tudelft.nl/article/extra-beursaanvragen-door-ai-nwo-wil-meer-focussen-op-originaliteit",
+   "source": "Delta (TU Delft)",
+   "reason": "наука, не про Делфт",
+   "flagged": false,
+   "category": "tu_internal"
+  },
+  {
+   "title": "Студент из Газы в Маастрихте снова допущен к лекциям",
+   "original": "Gazaanse student van Universiteit Maastricht mag weer naar college",
+   "url": "https://delta.tudelft.nl/article/gazaanse-student-van-universiteit-maastricht-mag-weer-naar-college",
+   "source": "Delta (TU Delft)",
+   "reason": "не в Делфте",
+   "flagged": false,
+   "category": "not_delft"
+  },
+  {
+   "title": "TU признала слабые места в охране здоровья и безопасности",
+   "original": "Gezondheid en (sociale) veiligheid: TU constateert zwaktes in de eigen aanpak",
+   "url": "https://delta.tudelft.nl/article/gezondheid-en-sociale-veiligheid-tu-constateert-zwaktes-in-de-eigen-aanpak",
+   "source": "Delta (TU Delft)",
+   "reason": "дубликат, внутренняя жизнь TU",
+   "flagged": true,
+   "category": "duplicate"
+  },
+  {
+   "title": "Фотоотчёт о Lichtjesavond 2026",
+   "original": "Door de lens van Koos: Lichtjesavond 2026",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111885/door-de-lens-van-koos-lichtjesavond-2026",
+   "source": "Delft op Zondag",
+   "reason": "фоторепортаж",
+   "flagged": false,
+   "category": "feature"
+  },
+  {
+   "title": "Рождественская акция Speelgoedbank Delft у HEMA на Paradijspoort",
+   "original": "Рождественская акция Speelgoedbank Delft у HEMA на Paradijspoort",
+   "url": "https://www.omroepdelft.nl/delft/binnenstad/speelgoedbank-delft-organiseert-kerstactie-we-hopen-vijf-a-zesduizend-kinderen-blij-te-maken/",
+   "source": "",
+   "reason": "анонс: не хватило места",
+   "flagged": false,
+   "announce": true
   }
  ],
  "skipped_events": [
   {
-   "title": "Lichtjesavond Dorpsstraat Nootdorp",
-   "url": "https://uitdelft.com/event/lichtjesavond-dorpsstraat-nootdorp/",
+   "title": "Movies that Matter On Tour: Muganga",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1740073199/filmhuis-lumen-x-movies-that-matter-on-tour-muganga-nagesprek-english-subtitles",
+   "source": "In Delft",
+   "reason": "дубликат",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Oud & Nieuwbuffet 2026 – WestCord Hotel Delft",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2057403791/clay-christmas",
+   "source": "In Delft",
+   "reason": "ужин в отеле, коммерческое",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "OPEN x Groot Spraak – Kunst, Poëzie en Spoken Word",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3477570267/groot-spraak-opening-expositie",
+   "source": "In Delft",
+   "reason": "дубликат",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Behemoth",
+   "url": "https://uitdelft.com/event/behemoth/",
    "source": "Uit Delft",
-   "reason": "не в Делфте (Nootdorp)",
-   "date": "2026-12-09"
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Club Kid",
+   "url": "https://uitdelft.com/event/club-kid/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Digitale Huiskamer",
+   "url": "https://uitdelft.com/event/digitale-huiskamer/",
+   "source": "Uit Delft",
+   "reason": "регулярная консультация",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Fatherland",
+   "url": "https://uitdelft.com/event/fatherland/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Fjord",
+   "url": "https://uitdelft.com/event/fjord/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Killer of Sheep (digitale restauratie)",
+   "url": "https://uitdelft.com/event/killer-of-sheep-digitale-restauratie/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Minotaur",
+   "url": "https://uitdelft.com/event/minotaur/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Peutervoorlezen+",
+   "url": "https://uitdelft.com/event/peutervoorlezen/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Samen Lezen",
+   "url": "https://uitdelft.com/event/samen-lezen/",
+   "source": "Uit Delft",
+   "reason": "регулярный кружок",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+   "url": "https://uitdelft.com/event/spreekuur-jongeren-informatie-punt-jip/",
+   "source": "Uit Delft",
+   "reason": "регулярная консультация",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Stilte Uurtje",
+   "url": "https://uitdelft.com/event/stilte-uurtje/",
+   "source": "Uit Delft",
+   "reason": "регулярное занятие",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Taalhuis",
+   "url": "https://uitdelft.com/event/taalhuis/",
+   "source": "Uit Delft",
+   "reason": "регулярное занятие",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "The Debut",
+   "url": "https://uitdelft.com/event/the-debut/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "The Diary of a Chambermaid",
+   "url": "https://uitdelft.com/event/the-diary-of-a-chambermaid/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Victorian Psycho",
+   "url": "https://uitdelft.com/event/victorian-psycho/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Violette",
+   "url": "https://uitdelft.com/event/violette/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-10"
   },
   {
    "title": "Don Drop Bingo",
@@ -117,10 +245,24 @@
    "date": "2026-12-11"
   },
   {
+   "title": "Informatiepunt Digitale Overheid (IDO)",
+   "url": "https://uitdelft.com/event/informatiepunt-digitale-overheid-ido/",
+   "source": "Uit Delft",
+   "reason": "регулярная консультация",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "ORDR! – ‘Somersaults’ + Will O’the Whisperer (gratis)",
+   "url": "https://uitdelft.com/event/ordr-somersaults-will-othe-whisperer-gratis/",
+   "source": "Uit Delft",
+   "reason": "местные группы, кафе",
+   "date": "2026-12-11"
+  },
+  {
    "title": "Original Teens Christmas Gala 2026",
    "url": "https://uitdelft.com/event/original-teens-christmas-gala-2026/",
    "source": "Uit Delft",
-   "reason": "подростковое мероприятие",
+   "reason": "молодёжное церковное мероприятие",
    "date": "2026-12-11"
   },
   {
@@ -131,10 +273,17 @@
    "date": "2026-12-11"
   },
   {
+   "title": "Puzzelen bij DOK",
+   "url": "https://uitdelft.com/event/puzzelen-bij-dok/",
+   "source": "Uit Delft",
+   "reason": "регулярный кружок",
+   "date": "2026-12-11"
+  },
+  {
    "title": "Royal Beats Delft – Winter Edition",
    "url": "https://uitdelft.com/event/royal-beats-delft-winter-edition-2/",
    "source": "Uit Delft",
-   "reason": "DJ-вечер",
+   "reason": "вечеринка в баре",
    "date": "2026-12-11"
   },
   {
@@ -142,6 +291,20 @@
    "url": "https://uitdelft.com/event/royal-beats-delft-winter-edition/",
    "source": "Uit Delft",
    "reason": "дубликат",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Taalhuis",
+   "url": "https://uitdelft.com/event/taalhuis-2/",
+   "source": "Uit Delft",
+   "reason": "регулярное занятие",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "The Book Was Better: Sunrise on the Reaping 🎬📚",
+   "url": "https://uitdelft.com/event/the-book-was-better-sunrise-on-the-reaping-%f0%9f%8e%ac%f0%9f%93%9a/",
+   "source": "Uit Delft",
+   "reason": "молодёжный кружок",
    "date": "2026-12-11"
   },
   {
@@ -159,52 +322,38 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Christmas Concert",
-   "url": "https://uitdelft.com/event/christmas-concert/",
-   "source": "Uit Delft",
-   "reason": "мало сведений, дубликат-тип церковного концерта",
-   "date": "2026-12-12"
-  },
-  {
    "title": "Cultuurlab Live- Rastaplas in the City – Roots Garden & The Resetters",
    "url": "https://uitdelft.com/event/cultuurlab-live-rastaplas-in-the-city-roots-garden-the-resetters/",
    "source": "Uit Delft",
-   "reason": "дубликат",
+   "reason": "клуб, местные группы",
    "date": "2026-12-12"
   },
   {
    "title": "For Absent Friends plays FAF & Genesis",
    "url": "https://uitdelft.com/event/for-absent-friends-plays-faf-genesis/",
    "source": "Uit Delft",
-   "reason": "кавер-группа в клубе",
+   "reason": "бар, кавер-группа",
    "date": "2026-12-12"
   },
   {
-   "title": "Kerstconcert Delft 2026",
-   "url": "https://uitdelft.com/event/kerstconcert-delft-2026/",
+   "title": "Free Bhangra Workshop – Delft | 12 December 2026",
+   "url": "https://uitdelft.com/event/free-bhangra-workshop-delft-12-december-2026/",
    "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Kinderkerstconcert Delft 2026",
-   "url": "https://uitdelft.com/event/kinderkerstconcert-delft-2026/",
-   "source": "Uit Delft",
-   "reason": "детское",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Metal Café",
-   "url": "https://uitdelft.com/event/metal-cafe/",
-   "source": "Uit Delft",
-   "reason": "дубликат, местные группы",
+   "reason": "мелкая мастерская",
    "date": "2026-12-12"
   },
   {
    "title": "Metalcafé #89 // TerraDown + SCAR + Acid Attack",
    "url": "https://uitdelft.com/event/metalcafe-89-terradown-scar-acid-attack/",
    "source": "Uit Delft",
-   "reason": "дубликат, местные группы",
+   "reason": "бар, местные группы",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Swing in Delft – Social and Workshop December 12th",
+   "url": "https://uitdelft.com/event/swing-in-delft-social-and-workshop-december-12th/",
+   "source": "Uit Delft",
+   "reason": "танцевальный кружок",
    "date": "2026-12-12"
   },
   {
@@ -215,17 +364,10 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Workshop Create a Tasty Gingerbread House",
-   "url": "https://uitdelft.com/event/workshop-create-a-tasty-gingerbread-house/",
-   "source": "Uit Delft",
-   "reason": "мастер-класс",
-   "date": "2026-12-12"
-  },
-  {
    "title": "Workshop: Step Into the Spotlight – Acting & Improvisation",
    "url": "https://uitdelft.com/event/workshop-step-into-the-spotlight-acting-improvisation/",
    "source": "Uit Delft",
-   "reason": "мастер-класс",
+   "reason": "мелкая мастерская",
    "date": "2026-12-12"
   },
   {
@@ -236,11 +378,18 @@
    "date": "2026-12-11"
   },
   {
-   "title": "ORDR! – ‘Somersaults’ + Will O’the Whisperer (gratis)",
-   "url": "https://uitdelft.com/event/ordr-somersaults-will-othe-whisperer-gratis/",
+   "title": "Vorm, Kleur en Ruimte – Kunsttentoonstelling Delft",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/749951760/expositie-constructivisme-concreet-iii",
+   "source": "In Delft",
+   "reason": "не хватило места в выпуске",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Christmas Concert",
+   "url": "https://uitdelft.com/event/christmas-concert/",
    "source": "Uit Delft",
    "reason": "не хватило места в выпуске",
-   "date": "2026-12-11"
+   "date": "2026-12-12"
   },
   {
    "title": "expositie DWALEN",
@@ -250,92 +399,85 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Kerstconcert",
-   "url": "https://uitdelft.com/event/kerstconcert/",
-   "source": "Uit Delft",
+   "title": "Groen in de winter",
+   "url": "https://www.delftopzondag.nl/agenda/2026/12/13/groen-in-de-winter-111822",
+   "source": "Delft op Zondag",
    "reason": "не хватило места в выпуске",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Rastaplas in the City – Roots Garden & The Resetters",
-   "url": "https://uitdelft.com/event/rastaplas-in-the-city-roots-garden-the-resetters/",
-   "source": "Uit Delft",
-   "reason": "не хватило места в выпуске",
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   }
  ],
  "events": [
   {
-   "title": "Прогулка с гидом по Bieslandse Bos",
-   "when": "ср 9 дек, 14:00",
-   "where": "Bieslandse Bos",
+   "title": "Историческая прогулка по Abtswoudse Bos",
+   "when": "чт 10 дек, 12:00",
+   "where": "Abtswoudse Bos",
    "price": "€10",
-   "summary": "Экскурсия с гидом Staatsbosbeheer по болотистому ландшафту и истории местности.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2420953435/tijdreis-excursie-door-het-krekengebied-1",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Ханука в Делфте: еврейский праздник огней",
-   "when": "ср 9 дек, 16:00",
-   "where": "Gasthuisplaats",
-   "price": "",
-   "summary": "Церемония зажжения свечей, традиционная еврейская музыка и угощения.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1480221287/openbare-chanoeka-viering-1",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Boek & Film: Violette",
-   "when": "ср 9 дек, 20:00",
-   "where": "Filmhuis Lumen",
-   "price": "€15,50",
-   "summary": "Экранизация книги со вступительным словом Gerlinda Heywegen.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3364192246/filmhuis-lumen-presents-boek-film-violette",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "De Niemanders — Café Habibi",
-   "when": "ср 9 дек, 20:15",
-   "where": "Theater de Veste",
-   "price": "€27,50",
-   "summary": "Театральный вечер De Niemanders в Theater de Veste.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/600278052/de-niemanders-cafe-habibi",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Relax & Reflect: итоговый нетворкинг года",
-   "when": "чт 10 дек",
-   "where": "Hotel Arsenaal Delft by WestCord",
-   "price": "",
-   "summary": "Предновогодний нетворкинг с напитками в отеле.",
-   "url": "https://uitdelft.com/event/relax-reflect-end-of-year-networking-drinks/",
+   "summary": "Прогулка со Staatsbosbeheer: римские следы, польдерный ландшафт и природа.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/478272349/tijdreis-excursie-door-het-abtswoudse-bos-1",
    "date": "2026-12-10"
   },
   {
-   "title": "Рождественский рынок на Bikolaan",
-   "when": "сб 12 дек",
-   "where": "Bikolaan",
+   "title": "Рождественская прогулка по центру Делфта",
+   "when": "чт 10 – сб 12 дек, 16:00",
+   "where": "центр Делфта",
    "price": "",
-   "summary": "Районный рождественский рынок.",
-   "url": "https://uitdelft.com/event/kerstmarkt-bikolaan/",
-   "date": "2026-12-12"
+   "summary": "Прогулка по центру с рождественскими историями, местными магазинами и зимними лакомствами.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/355964790/de-delftse-kerstwandeling-1",
+   "date": "2026-12-10"
   },
   {
-   "title": "Мюзикл Willem van Oranje",
-   "when": "сб 12 дек, 13:30",
-   "where": "Prinsentheater",
-   "price": "€45",
-   "summary": "Дневной показ делфтского мюзикла о Вильгельме Оранском.",
-   "url": "https://uitdelft.com/event/willem-van-oranje-de-musical-9/",
-   "date": "2026-12-12"
+   "title": "Persona (Focus on Ingmar Bergman)",
+   "when": "чт 10 дек, 18:45",
+   "where": "Filmhuis Lumen",
+   "price": "",
+   "summary": "Спецпоказ фильма Бергмана в рамках цикла Focus on Ingmar Bergman.",
+   "url": "https://uitdelft.com/event/persona-focus-on-ingmar-bergman/",
+   "date": "2026-12-10"
   },
   {
-   "title": "Wereldkerst: рождественский концерт Koninklijke Harmoniekapel Delft",
-   "when": "сб 12 дек, 19:30",
-   "where": "Nieuwe Kerk",
-   "price": "",
-   "summary": "Три оркестра в музыкальном путешествии по миру с Gregor Bak.",
-   "url": "https://www.delftopzondag.nl/agenda/2026/12/12/een-wereldkerst-in-delft-een-feestelijke-muzikale-reis-met-gregor-bak--111714",
-   "date": "2026-12-12"
+   "title": "Theta Session: путешествие с звуком и дыханием",
+   "when": "чт 10 дек, 19:30",
+   "where": "",
+   "price": "€55",
+   "summary": "Сеанс расслабления с дыханием, голосом, электронными звуками и церемониальными инструментами.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1304422710/dream-state-sound-journey-theta-session",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Открытие выставки Groot Spraak: искусство, поэзия, spoken word",
+   "when": "чт 10 дек, 20:00",
+   "where": "Open Delft",
+   "price": "бесплатно",
+   "summary": "Выставка, объединяющая изобразительное искусство и литературу; на открытии — поэзия и spoken word.",
+   "url": "https://uitdelft.com/event/groot-spraak-opening-expositie/",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Theater Oostpool — The Drama",
+   "when": "чт 10 дек, 20:15",
+   "where": "Theater de Veste",
+   "price": "€25",
+   "summary": "Спектакль театра Oostpool в Theater de Veste.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1943352737/theater-oostpool-the-drama",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Movies that Matter: Muganga (с обсуждением)",
+   "when": "чт 10 дек, 20:35",
+   "where": "Filmhuis Lumen",
+   "price": "€12,70",
+   "summary": "Фестивальный спецпоказ фильма о Denis Mukwege и помощи жертвам сексуального насилия в Конго, с английскими субтитрами и обсуждением.",
+   "url": "https://uitdelft.com/event/movies-that-matter-muganga-english-subtitles-nagesprek/",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Мастерская рождественских композиций",
+   "when": "пт 11 дек, 10:00",
+   "where": "Wipmolen, Prof. Krausstraat 71b",
+   "price": "€7,50",
+   "summary": "Мастерская по изготовлению рождественских композиций.",
+   "url": "https://uitdelft.com/event/11-december-kerststukjes-maken-wipmolen/",
+   "date": "2026-12-11"
   }
  ]
 }
