@@ -42,6 +42,7 @@
   "https://uitdelft.com/event/candle-designing-workshop/": "2026-11-10T07:30:43.264112+01:00",
   "https://uitdelft.com/event/chanoeka-voor-iedereen-gasthuisplaats/": "2026-12-07T07:30:45.431086+01:00",
   "https://uitdelft.com/event/christmas-concert-2/": "2026-12-02T07:30:41.901789+01:00",
+  "https://uitdelft.com/event/christmas-concert/": "2026-12-11T07:30:47.583577+01:00",
   "https://uitdelft.com/event/cinema-delfia-snatch/": "2026-10-27T07:30:43.075202+01:00",
   "https://uitdelft.com/event/club-kid-openingsfilm-deff-delft-film-fest/": "2026-10-29T07:30:44.573452+01:00",
   "https://uitdelft.com/event/comedy-night-met-berend-koen/": "2026-11-17T07:30:47.988070+01:00",
@@ -91,6 +92,8 @@
   "https://uitdelft.com/event/japanese-home-cooking-workshop-in-delft-december-1/": "2026-11-29T07:30:42.442196+01:00",
   "https://uitdelft.com/event/jeroen-van-veen-in-delft-2/": "2026-11-12T07:30:41.519802+01:00",
   "https://uitdelft.com/event/jeroen-van-veen-in-delft/": "2026-11-11T07:30:49.801678+01:00",
+  "https://uitdelft.com/event/kerstconcert-delft-2026/": "2026-12-11T07:30:47.583577+01:00",
+  "https://uitdelft.com/event/kerstconcert/": "2026-12-11T07:30:47.583577+01:00",
   "https://uitdelft.com/event/kerstmarkt-bikolaan/": "2026-12-09T07:30:45.953314+01:00",
   "https://uitdelft.com/event/kirtan-mantras-zingen/": "2026-12-04T06:18:50.073951+01:00",
   "https://uitdelft.com/event/latin-in-the-city-2/": "2026-11-18T07:30:44.460473+01:00",
@@ -119,6 +122,7 @@
   "https://uitdelft.com/event/ohm-festival/": "2026-11-25T07:30:44.805451+01:00",
   "https://uitdelft.com/event/ohm-herfst-festival/": "2026-11-27T07:30:47.090275+01:00",
   "https://uitdelft.com/event/openbare-chanoeka-viering/": "2026-12-06T07:30:39.509753+01:00",
+  "https://uitdelft.com/event/ordr-somersaults-will-othe-whisperer-gratis/": "2026-12-11T07:30:47.583577+01:00",
   "https://uitdelft.com/event/paint-and-meditate/": "2026-11-18T07:30:44.460473+01:00",
   "https://uitdelft.com/event/per-sempre-giovane-op-zondag-in-de-waag/": "2026-10-23T17:59:38.570018+02:00",
   "https://uitdelft.com/event/persona-focus-on-ingmar-bergman/": "2026-12-10T07:30:42.466378+01:00",
@@ -133,6 +137,7 @@
   "https://uitdelft.com/event/prikkelarme-kermis-sara-kroos/": "2026-11-19T07:30:44.110092+01:00",
   "https://uitdelft.com/event/pubquiz-cultuurlab/": "2026-11-26T07:30:46.548395+01:00",
   "https://uitdelft.com/event/r-i-p-bits-pieces-jan-boiten-jan-van-eerd-hans-dagelet-en-laurens-de-boer/": "2026-11-16T07:30:43.598701+01:00",
+  "https://uitdelft.com/event/rastaplas-in-the-city-roots-garden-the-resetters/": "2026-12-11T07:30:47.583577+01:00",
   "https://uitdelft.com/event/recomposed-by-max-richter-vivaldi-the-four-seasons-5-december-2026/": "2026-12-02T07:30:41.901789+01:00",
   "https://uitdelft.com/event/recomposed-by-max-richter-vivaldi-the-four-seasons/": "2026-12-03T07:30:44.571175+01:00",
   "https://uitdelft.com/event/relax-reflect-end-of-year-networking-drinks-2/": "2026-12-07T07:30:45.431086+01:00",
@@ -140,6 +145,7 @@
   "https://uitdelft.com/event/renas-monthly-blues-session-semi-acoustic/": "2026-12-01T07:30:50.711135+01:00",
   "https://uitdelft.com/event/requiem-van-faure-maria-van-jessekerk/": "2026-10-30T07:30:40.841940+01:00",
   "https://uitdelft.com/event/roboexotica-festival/": "2026-11-04T07:30:41.096386+01:00",
+  "https://uitdelft.com/event/rotary-santa-run/": "2026-12-11T07:30:47.583577+01:00",
   "https://uitdelft.com/event/ruis-ambient-noise-lounge-ojv/": "2026-10-22T12:48:07.748509+02:00",
   "https://uitdelft.com/event/sabrina-starke-weather-the-storm/": "2026-11-10T07:30:43.264112+01:00",
   "https://uitdelft.com/event/sint-in-de-stad/": "2026-11-25T07:30:44.805451+01:00",
@@ -279,6 +285,7 @@
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2814320704/theatercollege-boekestijn-de-wijk-eindejaars-26": "2026-11-03T07:30:43.513635+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2848464189/wijnen-voor-de-feestdagen-vive-la-france": "2026-11-13T07:30:45.307031+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2881859078/jump-olympics-delft": "2026-10-23T08:21:25.876579+02:00",
+  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2903403757/sjaak-bral-sjaak-bral": "2026-12-11T07:30:47.583577+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2966629500/pop-musical-koor-delft-blue-vocals-pop-jazzkoor": "2026-11-11T07:30:49.801678+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3044560141/science-day-tu-delft-beleef-de-wereld-van-wetenschap-en-techniek": "2026-10-22T12:48:07.748509+02:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3063049099/filmhuis-lumen-presents-deutsches-kino-der-held-vom-bahnhof-friedrichstrasse-english-subtitles": "2026-10-22T12:48:07.748509+02:00",
@@ -352,6 +359,7 @@
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/702184902/planteninkt-maken-1": "2026-11-04T07:30:41.096386+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/714502178/patrick-laureij-kintsugi": "2026-11-06T07:30:46.773786+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/744338121/wastewater-color-transforming-sewage-into-art": "2026-11-09T07:30:47.026482+01:00",
+  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/749951760/expositie-constructivisme-concreet-iii": "2026-12-11T07:30:47.583577+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/765450494/concert-delfts-symphonie-orkest-de-roep-van-de-hoorn": "2026-11-07T07:30:44.339680+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/773524624/gerard-alderliefste-friends-vivre": "2026-10-28T07:30:42.560930+01:00",
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/776995314/kerst-high-tea": "2026-12-07T07:30:45.431086+01:00",
@@ -462,15 +470,6 @@
    "start": "2026-12-08",
    "text": "Geniet van sfeervolle kerstoptredens op de Binnenwatersloot in Delft. Ontdek verschillende koren, brassbands en ensembles in de historische binnenstad.",
    "title": "Kerstmuziek Binnenwatersloot – Koren & Muziek Delft",
-   "venue": ""
-  },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1217863437/npo-radio-2-top-2000-stembus": {
-   "date_text": "ikale favorieten horen! Wanneer Maandag 30 november 2026 13.00 - 18.00 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
-   "end": null,
-   "fetched": "2026-11-30T07:30:45.451122+01:00",
-   "start": "2026-11-30",
-   "text": "De NPO Radio 2 Top 2000 Stembus komt op 30 november naar Delft! Ontmoet Annemieke Schollaardt en Ruud de Wild en stem op jouw favoriete muziek.",
-   "title": "NPO Radio 2 Top 2000 Stembus Delft 2026",
    "venue": ""
   },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1251212738/lichtjesavond-op-de-markt": {
@@ -851,15 +850,6 @@
    "title": "Verhalenbalie",
    "venue": ""
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2585554381/onbeperkt-tafelen-voor-een-vaste-prijs-bij-heinde": {
-   "date_text": "",
-   "end": null,
-   "fetched": "2026-11-30T07:30:45.451122+01:00",
-   "start": "2026-02-09",
-   "text": "Het ideale concept voor wie gezellig wil eten voordat ze naar Willem van Oranje – De Musical gaan, of juist lekker lang wil blijven tafelen. Geen tijdsdruk, geen haast, alleen onbezorgd genieten! Bestel onbeperkt heerlijke gerechtjes én drankjes voor een vaste prijs.",
-   "title": "Onbeperkt tafelen voor een vaste prijs bij Heinde",
-   "venue": "Heinde Delft"
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/262320086/glaze-ateljee-keramiek-glazuren": {
    "date_text": "ophalen in de studio. Wanneer Zaterdag 5 december 2026 10.00 - 12.30 uur Prijzen € 25,00 In de buurt Kaartelementen overslaan Deel dez",
    "end": null,
@@ -878,6 +868,15 @@
    "title": "Willem van Oranje - Delftse Hapjesboom bij Het Boterhuis",
    "venue": "Het Boterhuis"
   },
+  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2793326092/lp-release-ordr": {
+   "date_text": "ree is helemaal gratis! Wanneer Vrijdag 11 december 2026 20.00 - 23.59 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
+   "end": null,
+   "fetched": "2026-12-11T07:30:47.583577+01:00",
+   "start": "2026-12-11",
+   "text": "Vier op 11 december de release van Somersaults, de eerste LP van ORDR!, in het CultuurLab in Delft. Met Will O’ The Whisperer en gratis entree.",
+   "title": "ORDR! Albumrelease Somersaults – CultuurLab Delft",
+   "venue": ""
+  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2821328719/proef-de-historie-bij-delfts-brouwhuis": {
    "date_text": "",
    "end": null,
@@ -895,6 +894,15 @@
    "text": "Geniet van sfeervolle kerstmuziek bij Station Delft. Verschillende koren, zanggroepen en muzikale ensembles zorgen voor een feestelijk welkom.",
    "title": "Kerstmuziek bij Station Delft – Koren & Liveoptredens",
    "venue": ""
+  },
+  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2903403757/sjaak-bral-sjaak-bral": {
+   "date_text": "rijs inclusief drankje] Wanneer Vrijdag 11 december 2026 om 20.15 uur Prijzen Regulier € 29,50 CJP (Cultureel Jongeren Paspoort) € 27,50",
+   "end": null,
+   "fetched": "2026-12-11T07:30:47.583577+01:00",
+   "start": "2026-12-11",
+   "text": "Sjaak Bral - Sjaak Bral vrijdag 11 december Contact Theater de Veste Theater de Veste Asvest 1 2611 PK Delft Plan je route naar Sjaak Bral - Sjaak Bral Route Plan je route naar Sjaak Bral - Sjaak Bral Bel Bel: 015 - 212 13 12 Sjaak Bral - Sjaak Bral Website Bezoek de website van Sjaak Bral - Sjaak Bral Koop tickets Mijn 30e oudejaarsconference. Een unicum in de Nederlandse theatergeschiedenis en zeker ook in de geschiedenis van mijzelf. Ik heb nog nooit iets 30 jaar volgehouden. Behalve ademen. ",
+   "title": "Sjaak Bral - Sjaak Bral",
+   "venue": "Theater de Veste"
   },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2905329861/kerstmuziek-op-de-gasthuislaan": {
    "date_text": "– Popkoor Just for Fun Wanneer Dinsdag 8 december 2026 16.15 - 22.00 uur In de buurt Kaartelementen overslaan Deel deze pagina Deel de",
@@ -1094,15 +1102,6 @@
    "title": "Silent Disco tijdens Lichtjesavond in Delft",
    "venue": ""
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3570586697/plien-en-bianca-harrekidee": {
-   "date_text": "Lees minder Wanneer Uitverkocht Maandag 30 november 2026 20.15 - 21.55 uur Uitverkocht Dinsdag 1 december 2026 20.15 - 21.55 uur Prijzen",
-   "end": null,
-   "fetched": "2026-11-30T07:30:45.451122+01:00",
-   "start": "2026-11-30",
-   "text": "Plien en Bianca - Harrekidee Uitverkocht t/m 1 december Contact Theater de Veste Theater de Veste Asvest 1 2611 PK Delft Plan je route naar Plien en Bianca - Harrekidee Route Plan je route naar Plien en Bianca - Harrekidee Bel Bel: 015 - 212 13 12 Plien en Bianca - Harrekidee Website Bezoek de website van Plien en Bianca - Harrekidee Koop tickets Let op! Deze activiteit is uitverkocht. Na het overweldigende succes van vorig jaar keert het sublieme cabaretduo Plien & Bianca terug met hun programm",
-   "title": "Plien en Bianca - Harrekidee",
-   "venue": "Theater de Veste"
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3591647875/kerstdecoratie-maken-uit-oude-boeken": {
    "date_text": "gebruik centraal staan. Wanneer Vrijdag 4 december 2026 15.00 - 17.00 uur Zaterdag 12 december 2026 14.00 - 16.00 uur Prijzen Gratis In",
    "end": null,
@@ -1238,15 +1237,6 @@
    "title": "Top 2000 Live - Listen to the Music",
    "venue": "Theater de Veste"
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/687845340/expositie-stadsdoeners-doen-het-gewoon": {
-   "date_text": "verbonden Delft. Wanneer Dagelijks t/m 18 december 2026 08.30 - 17.00 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
-   "end": null,
-   "fetched": "2026-11-30T07:30:45.451122+01:00",
-   "start": "2026-12-18",
-   "text": "Ontdek de expositie Stadsdoeners in Delft. Laat je inspireren door verhalen van betrokken Delftenaren die zich inzetten voor hun stad.",
-   "title": "Stadsdoeners – Expositie over bijzondere Delftenaren",
-   "venue": ""
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/749951760/expositie-constructivisme-concreet-iii": {
    "date_text": "Elke donderdag, vrijdag en zaterdag t/m 12 december 2026 12.00 - 17.00 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
    "end": null,
@@ -1274,15 +1264,6 @@
    "title": "Feelgood filmmiddag in DOK Tanthof Delft",
    "venue": ""
   },
-  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/798124997/golgotha-een-expositie-van-arie-schippers": {
-   "date_text": "kken. Lees minder Wanneer Dagelijks t/m 16 januari 2027 10.00 - 17.00 uur Prijzen € 9,45 In de buurt Kaartelementen overslaan Deel deze",
-   "end": null,
-   "fetched": "2026-11-30T07:30:45.451122+01:00",
-   "start": "2027-01-16",
-   "text": "Ontdek Golgotha van Arie Schippers in Delft. Bewonder zes schilderijen en tekeningen in de Oude Kerk en vier andere werken bij kunstpodium 38CC.",
-   "title": "Golgotha van Arie Schippers – Tentoonstelling Delft",
-   "venue": ""
-  },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/887757655/vintage-vinyl-deejay": {
    "date_text": "er Wanneer Elke vrijdag en zaterdag t/m 31 maart 2027 19.00 - 00.00 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
    "end": null,
@@ -1291,6 +1272,15 @@
    "text": "Elke vrijdag en zaterdag live vintage vinyl in Delfts Brouwhuis! Zaterdag 4 oktober de eerste vinyl DJ van 19.00-00.00 uur. Kom je gezellig langs?",
    "title": "Vintage Vinyl Deejay In Delft",
    "venue": "Delfts Brouwhuis"
+  },
+  "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/941249455/puzzelen-bij-dok": {
+   "date_text": "menzijn centraal staan. Wanneer Vrijdag 11 december 2026 10.00 - 12.00 uur Prijzen Gratis In de buurt Kaartelementen overslaan Deel deze",
+   "end": null,
+   "fetched": "2026-12-11T07:30:47.583577+01:00",
+   "start": "2026-12-11",
+   "text": "Schuif aan voor gezellig puzzelplezier in Delft. Ontdek puzzels op verschillende niveaus en geniet samen van een warm drankje. Voor jong en oud.",
+   "title": "Gezellig Samen Puzzelen in Delft – Voor Jong en Oud",
+   "venue": ""
   },
   "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/949293790/willem-van-oranje-wandeling-verhalen-over-de-oranjes-in-delft": {
    "date_text": "",
@@ -1662,17 +1652,25 @@
    "events": 8,
    "message_id": 67,
    "news": 1
+  },
+  {
+   "date": "2026-12-11",
+   "events": 8,
+   "message_id": 68,
+   "news": 2
   }
  ],
  "known_chats": {
   "-1004340208501": "Delft News group (supergroup)"
  },
- "last_post_date": "2026-12-10",
+ "last_post_date": "2026-12-11",
  "seen": {
   "https://delta.tudelft.nl/article/13-vidibeurzen-naar-delftse-onderzoekers": "2026-10-23T08:21:25.876579+02:00",
+  "https://delta.tudelft.nl/article/38-erc-beurzen-voor-nederland-twee-daarvan-gaan-naar-de-tu-delft": "2026-12-11T07:30:47.583577+01:00",
   "https://delta.tudelft.nl/article/6-vragen-over-het-php-lek-aan-tu-cybersecurity-onderzoeker-harm-griffioen": "2026-10-22T12:48:07.748509+02:00",
   "https://delta.tudelft.nl/article/academische-vrijheid-ligt-onder-vuur-maar-vanuit-welke-hoek-de-klacht-over-linkse-universiteiten-is-stokoud": "2026-12-08T07:30:41.023284+01:00",
   "https://delta.tudelft.nl/article/ai-gedomineerde-wereld": "2026-12-09T07:30:45.953314+01:00",
+  "https://delta.tudelft.nl/article/begroting-ocw-krijgt-brede-meerderheid-in-de-kamer": "2026-12-11T07:30:47.583577+01:00",
   "https://delta.tudelft.nl/article/bejaarde-bruggen-staan-op-instorten-dit-is-er-aan-de-hand-en-zo-houden-we-ze-overeind": "2026-12-09T07:30:45.953314+01:00",
   "https://delta.tudelft.nl/article/bijna-helft-jonge-vrouwen-slachtoffer-van-seksueel-wangedrag": "2026-11-26T07:30:46.548395+01:00",
   "https://delta.tudelft.nl/article/chatgpthesis": "2026-11-25T07:30:44.805451+01:00",
@@ -1720,6 +1718,7 @@
   "https://delta.tudelft.nl/article/linkse-oppositie-kritisch-over-schrappen-renteplafond-maar-d66-steunt-minister": "2026-10-31T07:30:41.484397+01:00",
   "https://delta.tudelft.nl/article/live-levende-cellen-onderzoeken-in-3d-zo-werkt-dat": "2026-11-20T07:30:42.801778+01:00",
   "https://delta.tudelft.nl/article/lsk-trappenlopen-keert-terug-naar-ewi-inschrijving-nog-even-open": "2026-12-05T07:30:42.935235+01:00",
+  "https://delta.tudelft.nl/article/medewerkersmonitor": "2026-12-11T07:30:47.583577+01:00",
   "https://delta.tudelft.nl/article/meer-vrouwen-hoogleraar-minder-in-de-besturen-vooruitgang-niet-vanzelfsprekend-structureel": "2026-12-08T07:30:41.023284+01:00",
   "https://delta.tudelft.nl/article/ministerie-van-ocw-moet-bezuinigen-op-personeel": "2026-10-22T12:48:07.748509+02:00",
   "https://delta.tudelft.nl/article/nederlanders-doen-steeds-vaker-aan-bijscholing-maar-niet-genoeg": "2026-12-04T06:18:50.073951+01:00",
@@ -1750,6 +1749,7 @@
   "https://delta.tudelft.nl/article/schaduwwetenschappers": "2026-11-11T07:30:49.801678+01:00",
   "https://delta.tudelft.nl/article/serieuze-snackfactor": "2026-10-30T07:30:40.841940+01:00",
   "https://delta.tudelft.nl/article/sinterklaas-bezoekt-tu-delft-op-28-november": "2026-11-03T07:30:43.513635+01:00",
+  "https://delta.tudelft.nl/article/stagevergoeding-nog-steeds-geen-minimumbedrag-in-de-wet": "2026-12-11T07:30:47.583577+01:00",
   "https://delta.tudelft.nl/article/start-ups-voor-een-betere-wereld": "2026-10-31T07:30:41.484397+01:00",
   "https://delta.tudelft.nl/article/straffen-bij-wetenschapsfraude-zijn-niet-eerlijk-blijkt-uit-nieuw-proefschrift": "2026-11-19T07:30:44.110092+01:00",
   "https://delta.tudelft.nl/article/student-of-wetenschapper-kan-straks-idee-pitchen-bij-defensie": "2026-11-11T07:30:49.801678+01:00",
@@ -1787,11 +1787,14 @@
   "https://www.delft.nl/av-delft-korting-op-uw-zorgverzekering": "2026-11-27T07:30:47.090275+01:00",
   "https://www.delft.nl/balies-gemeente-dicht": "2026-10-22T12:48:07.748509+02:00",
   "https://www.delft.nl/balies-gemeente-dicht-0": "2026-11-27T07:30:47.090275+01:00",
+  "https://www.delft.nl/bezoek-een-seniorenhonk": "2026-12-11T07:30:47.583577+01:00",
   "https://www.delft.nl/bijzondere-bijstand-energiekosten-2025-0": "2026-11-04T07:30:41.096386+01:00",
   "https://www.delft.nl/brand-kerkstraat": "2026-10-22T12:48:07.748509+02:00",
   "https://www.delft.nl/burgemeester-over-de-jaarwisseling": "2026-11-20T07:30:42.801778+01:00",
   "https://www.delft.nl/dag-van-de-ondernemer": "2026-10-22T12:10:58.149191+02:00",
+  "https://www.delft.nl/de-verhalenbalie-geopend": "2026-12-11T07:30:47.583577+01:00",
   "https://www.delft.nl/deel-uw-loopervaring": "2026-10-22T12:10:58.149191+02:00",
+  "https://www.delft.nl/delft-verlicht-van-start": "2026-12-11T07:30:47.583577+01:00",
   "https://www.delft.nl/delfts-erfgoed-beter-beschermd": "2026-11-07T07:30:44.339680+01:00",
   "https://www.delft.nl/delftse-klimaatweek-2026": "2026-10-23T08:21:25.876579+02:00",
   "https://www.delft.nl/een-plek-voor-delftse-skaters": "2026-10-28T07:30:42.560930+01:00",
@@ -1805,6 +1808,7 @@
   "https://www.delft.nl/hulp-bij-geldzorgen": "2026-11-12T07:30:41.519802+01:00",
   "https://www.delft.nl/informatiebijeenkomst-asielopvang": "2026-11-13T07:30:45.307031+01:00",
   "https://www.delft.nl/inkoopactie-isolatie": "2026-10-23T08:21:25.876579+02:00",
+  "https://www.delft.nl/jongerenlintje-voor-dertien-vrijwilligers": "2026-12-11T07:30:47.583577+01:00",
   "https://www.delft.nl/koninklijke-onderscheiding-henri-werij": "2026-12-04T06:18:50.073951+01:00",
   "https://www.delft.nl/liefs-uit-delft": "2026-11-20T07:30:42.801778+01:00",
   "https://www.delft.nl/nieuw-tramspoor-papsouwselaan": "2026-10-23T08:21:25.876579+02:00",
@@ -2141,15 +2145,18 @@
   "https://www.omroepdelft.nl/delft/delft-is-jongste-gemeente-van-zuid-holland-hoogste-aandeel-0-tot-25-jarigen-van-de-provincie/": "2026-11-11T07:30:49.801678+01:00",
   "https://www.omroepdelft.nl/delft/delft-past-onterechte-bewijseisen-voor-slachtoffers-huiselijk-geweld-aan/": "2026-12-04T06:18:50.073951+01:00",
   "https://www.omroepdelft.nl/delft/delft-wil-verder-met-project-om-kwetsbare-jongeren-te-helpen-bouwen-aan-hun-toekomst-door-maandelijks-inkomen/": "2026-11-11T07:30:49.801678+01:00",
+  "https://www.omroepdelft.nl/delft/delftenaar-28-speelde-mogelijk-grote-rol-bij-opzetten-kindermisbruiksite-luna-love/": "2026-12-11T07:30:47.583577+01:00",
   "https://www.omroepdelft.nl/delft/delftenaar-opgelicht-via-smsje-bijna-3000-euro-kwijt/": "2026-10-23T13:52:05.294313+02:00",
   "https://www.omroepdelft.nl/delft/delftse-boyan-slat-wint-prijs-in-qatar-voor-opvissen-van-miljoenen-kilos-afval/": "2026-10-22T12:48:07.748509+02:00",
   "https://www.omroepdelft.nl/delft/delftse-dribbels-de-wind-in-de-zeilen/": "2026-10-27T07:30:43.075202+01:00",
   "https://www.omroepdelft.nl/delft/delftse-fvder-kayleigh-van-koppen-verlaat-partij-na-ophef-om-neonazistische-banden/": "2026-11-27T07:30:47.090275+01:00",
   "https://www.omroepdelft.nl/delft/delftse-hout/activisten-demonstreren-tegen-verkoop-foie-gras-bij-hanos-in-delft/": "2026-11-15T07:30:42.361713+01:00",
   "https://www.omroepdelft.nl/delft/delftse-hout/afval-prikken-en-daarna-een-drankje-afval-cafe-brengt-delftse-jongeren-samen/": "2026-12-07T07:30:45.431086+01:00",
+  "https://www.omroepdelft.nl/delft/delftse-hout/asielzoekerscentrum-komt-er-gemeenteraad-wil-het-menswaardig-organiseren/": "2026-12-11T07:30:47.583577+01:00",
   "https://www.omroepdelft.nl/delft/delftse-hout/autobrand-aan-tweemolentjeskade-tweede-brand-bij-delftse-hout-in-enkele-dagen/": "2026-11-20T07:30:42.801778+01:00",
   "https://www.omroepdelft.nl/delft/delftse-hout/de-fik-erin-gemeente-wil-tweede-vreugdevuur-in-delft-bij-jaarwisseling/": "2026-11-18T07:30:44.460473+01:00",
   "https://www.omroepdelft.nl/delft/delftse-hout/gemeente-geen-extra-misdaad-door-asielzoekers-wel-waakzaamheid-over-onrust-van-buiten-opvang/": "2026-10-31T07:30:41.484397+01:00",
+  "https://www.omroepdelft.nl/delft/delftse-hout/gemeenteraad-wil-afspraken-met-coa-over-werk-asielzoekers-zet-in-op-ontdekken-talenten/": "2026-12-11T07:30:47.583577+01:00",
   "https://www.omroepdelft.nl/delft/delftse-hout/graaiende-bezoekers-verpesten-het-bij-bloedbank-roze-koeken-voortaan-van-tafel/": "2026-10-27T07:30:43.075202+01:00",
   "https://www.omroepdelft.nl/delft/delftse-hout/na-aanrandingen-delftse-hout-wil-gemeenteraad-veilig-nachtnetwerk-door-delft-maar-er-kunnen-altijd-idioten-lopen/": "2026-11-06T07:30:46.773786+01:00",
   "https://www.omroepdelft.nl/delft/delftse-hout/opnieuw-een-autobrand-en-vuurwapen-bij-drugsdeal-dit-gebeurde-afgelopen-weekend-in-delft/": "2026-11-17T07:30:47.988070+01:00",
@@ -2193,6 +2200,7 @@
   "https://www.omroepdelft.nl/delft/man-veroordeeld-tot-drie-jaar-cel-voor-drugshandel-met-70-kilo-cocaine-in-delft/": "2026-11-06T07:30:46.773786+01:00",
   "https://www.omroepdelft.nl/delft/margot-schrijft-delftse-bijbel-ik-hoop-dat-mensen-er-lol-aan-beleven/": "2026-11-25T07:30:44.805451+01:00",
   "https://www.omroepdelft.nl/delft/ook-in-delft-problemen-door-wereldwijde-storing-microsoft/": "2026-11-14T07:30:44.612182+01:00",
+  "https://www.omroepdelft.nl/delft/oostpoort-stadhuis-en-het-stadswapen-antwan-uit-florida-heeft-delft-op-zijn-rug-vereeuwigd/": "2026-12-11T07:30:47.583577+01:00",
   "https://www.omroepdelft.nl/delft/orange-the-world-in-delft-mannen-en-jongens-in-actie-tegen-geweld/": "2026-11-25T07:30:44.805451+01:00",
   "https://www.omroepdelft.nl/delft/politie-waarschuwt-na-bankhelpdeskfraude-in-delft-blijf-gezond-wantrouwend/": "2026-11-13T07:30:45.307031+01:00",
   "https://www.omroepdelft.nl/delft/protestgroep-samen-fietsen-wil-acties-tegen-vrouwengeweld-doorzetten-het-borrelt-in-de-stad/": "2026-12-02T07:30:41.901789+01:00",
@@ -2200,10 +2208,12 @@
   "https://www.omroepdelft.nl/delft/recordstijging-van-kosten-voor-dsw-zorgverzekering/": "2026-10-22T12:48:07.748509+02:00",
   "https://www.omroepdelft.nl/delft/rik-23-bedenkt-pillenpopper-biedt-stukje-zelfstandigheid/": "2026-11-06T07:30:46.773786+01:00",
   "https://www.omroepdelft.nl/delft/ruiven/delft-neemt-23-jonge-asielzoekers-over-van-pijnacker-nootdorp-in-ruil-voor-23-reguliere-opvangplekken/": "2026-11-13T07:30:45.307031+01:00",
+  "https://www.omroepdelft.nl/delft/ruiven/hoogste-punt-bereikt-bij-nieuwbouw-physics-op-tu-delft-campus/": "2026-12-11T07:30:47.583577+01:00",
   "https://www.omroepdelft.nl/delft/ruiven/opnieuw-koninklijk-bezoek-bij-deltares-jordaanse-kroonprins-komt-naar-delft/": "2026-12-02T07:30:41.901789+01:00",
   "https://www.omroepdelft.nl/delft/ruiven/waar-opa-vroeger-boontjes-kweekte-speelt-hannah-nu-de-minnares-van-een-prins/": "2026-12-03T07:30:44.571175+01:00",
   "https://www.omroepdelft.nl/delft/ruiven/willem-van-oranje-krijgt-nieuw-gezicht-hoofdrolspeler-delftse-musical-stopt/": "2026-12-09T07:30:45.953314+01:00",
   "https://www.omroepdelft.nl/delft/schieoevers/aan-de-hooikade-kan-je-tijdreizen-je-fietst-voorbij-huszar-en-opeens-is-het-een-uur-later/": "2026-11-10T07:30:43.264112+01:00",
+  "https://www.omroepdelft.nl/delft/schieoevers/dertien-jonge-delftenaren-beloond-met-jongerenlintje/": "2026-12-11T07:30:47.583577+01:00",
   "https://www.omroepdelft.nl/delft/schieoevers/faillissement-voor-bedrijf-dat-duurzame-windenergie-met-vliegers-maakt/": "2026-10-30T07:30:40.841940+01:00",
   "https://www.omroepdelft.nl/delft/schieoevers/koning-opent-nieuw-hoofdkantoor-van-robin-radar-systems-in-delft/": "2026-11-13T07:30:45.307031+01:00",
   "https://www.omroepdelft.nl/delft/schieoevers/koning-willem-alexander-binnenkort-in-delft-voor-opening-hoofdkantoor-radarbedrijf/": "2026-10-29T07:30:44.573452+01:00",
@@ -2249,6 +2259,7 @@
   "https://www.omroepdelft.nl/delft/voorhof/brand-bij-kledingwinkel-in-de-hoven-passage-veel-rook-en-wateroverlast/": "2026-11-08T07:30:45.399664+01:00",
   "https://www.omroepdelft.nl/delft/voorhof/felle-balkonbrand-aart-van-der-leeuwlaan/": "2026-11-30T07:30:45.451122+01:00",
   "https://www.omroepdelft.nl/delft/voorhof/hospice-delft-heeft-na-onzekere-periode-tijdelijk-onderdak-gevonden-in-voorhof/": "2026-12-01T07:30:50.711135+01:00",
+  "https://www.omroepdelft.nl/delft/voorhof/ipse-de-bruggen-organiseert-eigen-glazen-huis-overleven-op-smoothies/": "2026-12-11T07:30:47.583577+01:00",
   "https://www.omroepdelft.nl/delft/voorhof/lichaam-vermiste-roy-41-gevonden-in-water-voorhof/": "2026-11-25T07:30:44.805451+01:00",
   "https://www.omroepdelft.nl/delft/voorhof/man-bijna-beroofd-van-laptop-tijdens-verkoopafspraak-politie-zoekt-getuigen/": "2026-12-03T07:30:44.571175+01:00",
   "https://www.omroepdelft.nl/delft/voorhof/muziek-salon-in-voorhof-brengt-55-plussers-samen-muziek-kent-geen-grenzen/": "2026-12-10T07:30:42.466378+01:00",
