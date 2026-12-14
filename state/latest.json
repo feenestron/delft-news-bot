@@ -1,205 +1,127 @@
 {
  "version": 1,
- "date": "2026-12-13",
- "title": "Делфт · воскресенье, 13 декабря",
- "published": "2026-12-13T07:30:55.445107+01:00",
- "news": [
-  {
-   "title": "С 13 декабря по воскресеньям электрички Делфт–Гаага–Дордрехт ходят каждые 15 минут",
-   "summary": "NS вдвое увеличивает число спринтеров по воскресеньям: вместо двух в час — четыре. В приложении NS с этого дня появятся номера линий.",
-   "url": "https://www.omroepdelft.nl/delft/nieuwe-dienstregeling-op-zondag-elk-kwartier-sprinters-van-delft-naar-den-haag-en-dordrecht/",
-   "source": "Omroep Delft",
-   "level": "must"
-  }
- ],
+ "date": "2026-12-14",
+ "title": "Делфт · понедельник, 14 декабря",
+ "published": "2026-12-14T07:30:48.057030+01:00",
+ "news": [],
  "maybe": [],
  "skipped": [
   {
-   "title": "Госпел-хор G-Roots: рождественский концерт в Theater de Veste",
-   "original": "G-Roots brengt kerst tot leven met soul en gospel",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111916/g-roots-brengt-kerst-tot-leven-met-soul-en-gospel",
+   "title": "RT Procleaning: специалисты по уходу за фасадами",
+   "original": "RT Procleaning: Altijd de puntjes op de i.",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111886/rt-procleaning-altijd-de-puntjes-op-de-i-",
+   "source": "Delft op Zondag",
+   "reason": "реклама компании",
+   "flagged": false,
+   "category": "ad"
+  },
+  {
+   "title": "Ателье Kleurrijk Vilt закроется в конце 2027 года",
+   "original": "Atelier Kleurrijk Vilt stopt eind 2027",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111888/atelier-kleurrijk-vilt-stopt-eind-2027",
+   "source": "Delft op Zondag",
+   "reason": "новость о малом бизнесе, закрытие только через год",
+   "flagged": false,
+   "category": "pr"
+  },
+  {
+   "title": "Вопросы к Rijksoverheid: звоните на 1400",
+   "original": "Vragen aan de Rijksoverheid? Gewoon 1400 bellen",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111894/vragen-aan-de-rijksoverheid-gewoon-1400-bellen",
+   "source": "Delft op Zondag",
+   "reason": "общая справочная информация, не про Делфт",
+   "flagged": false,
+   "category": "other"
+  },
+  {
+   "title": "Особое прощание с Midden-Delfland",
+   "original": "Een heel bijzonder afscheid van Midden-Delfland",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111911/een-heel-bijzonder-afscheid-van-midden-delfland",
+   "source": "Delft op Zondag",
+   "reason": "не в Делфте, история о людях",
+   "flagged": false,
+   "category": "not_delft"
+  },
+  {
+   "title": "Колонка Leo Quack",
+   "original": "Column: Bij nacht en ontij met Leo Quack",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111909/column-bij-nacht-en-ontij-met-leo-quack",
+   "source": "Delft op Zondag",
+   "reason": "колонка",
+   "flagged": false,
+   "category": "opinion"
+  },
+  {
+   "title": "Shopping Night в центре Делфта",
+   "original": "Delft maakt zich op voor een feestelijke Shopping Night!",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111901/delft-maakt-zich-op-voor-een-feestelijke-shopping-night-",
    "source": "Delft op Zondag",
    "reason": "анонс мероприятия не в ближайшие дни",
    "flagged": false,
    "announce": true
   },
   {
-   "title": "Redouan Charif ищет путь вверх с Wippolder",
-   "original": "Redouan Charif zoekt de weg omhoog met Wippolder",
-   "url": "https://www.delftopzondag.nl/nieuws/sport/111929/redouan-charif-zoekt-de-weg-omhoog-met-wippolder",
+   "title": "Geldzaken voor Elkaar ищет волонтёров",
+   "original": "Geldzaken voor Elkaar zoekt nieuwe vrijwilligers",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111900/geldzaken-voor-elkaar-zoekt-nieuwe-vrijwilligers",
    "source": "Delft op Zondag",
-   "reason": "спортивный клуб",
+   "reason": "набор волонтёров",
    "flagged": false,
-   "category": "club"
+   "category": "other"
   },
   {
-   "title": "Подержанные авто в Zeeuw & Zeeuw Kia Nootdorp",
-   "original": "Topoccasion? Bij Zeeuw & Zeeuw Kia Nootdorp vindt je een Topdeal!",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111887/topoccasion-bij-zeeuw-zeeuw-kia-nootdorp-vindt-je-een-topdeal-",
+   "title": "Рождественское народное пение Kerstvolkszang",
+   "original": "Kerstvolkszang voor de eerste keer zonder Gregor Bak",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111898/kerstvolkszang-voor-de-eerste-keer-zonder-gregor-bak",
    "source": "Delft op Zondag",
-   "reason": "реклама",
+   "reason": "анонс мероприятия не в ближайшие дни",
+   "flagged": false,
+   "announce": true
+  },
+  {
+   "title": "NielsenGerlach-art выставляется в De Gist",
+   "original": "NielsenGerlach-art in café-restaurant De Gist",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111932/nielsengerlach-art-in-cafe-restaurant-de-gist",
+   "source": "Delft op Zondag",
+   "reason": "анонс выставки в кафе",
+   "flagged": false,
+   "category": "pr"
+  },
+  {
+   "title": "40-я Kerstballentocht в Duurzaamheidscentrum De Papaver",
+   "original": "Kerstballentocht met zwevende metershoge, kleurrijke insecten",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111921/kerstballentocht-met-zwevende-metershoge-kleurrijke-insecten",
+   "source": "Delft op Zondag",
+   "reason": "анонс мероприятия не в ближайшие дни",
+   "flagged": false,
+   "announce": true
+  },
+  {
+   "title": "Киноактёрские занятия для подростков",
+   "original": "Filmacteren voor jongeren in Delft",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111919/filmacteren-voor-jongeren-in-delft",
+   "source": "Delft op Zondag",
+   "reason": "реклама школы",
    "flagged": false,
    "category": "ad"
   },
   {
-   "title": "Delftse Oliebollencross через две недели",
-   "original": "Het is weer tijd voor een echte Delftse traditie!",
-   "url": "https://www.delftopzondag.nl/nieuws/sport/111922/het-is-weer-tijd-voor-een-echte-delftse-traditie-",
+   "title": "Маленький контакт может многое изменить",
+   "original": "Een klein contact kan een groot verschil maken",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111918/een-klein-contact-kan-een-groot-verschil-maken",
    "source": "Delft op Zondag",
-   "reason": "анонс на дату вне периода",
-   "flagged": false,
-   "category": "other"
-  },
-  {
-   "title": "Жители Den Hoorn опасаются хаоса из-за временных классов у Het Lint",
-   "original": "Omwonenden vrezen verkeerschaos door noodlokalen bij Het Lint",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111889/omwonenden-vrezen-verkeerschaos-door-noodlokalen-bij-het-lint",
-   "source": "Delft op Zondag",
-   "reason": "Den Hoorn, жалобы жителей без решения",
-   "flagged": false,
-   "category": "other"
-  },
-  {
-   "title": "R.K. Stadsdiaconaat готовится к рождественскому ужину",
-   "original": "Het R.K. Stadsdiaconaat maakt zich op voor Kerstmaaltijdviering",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111890/het-r-k-stadsdiaconaat-maakt-zich-op-voor-kerstmaaltijdviering",
-   "source": "Delft op Zondag",
-   "reason": "подготовка, церковная организация",
-   "flagged": false,
-   "category": "other"
-  },
-  {
-   "title": "SEP снова проигрывает",
-   "original": "SEP verliest wéér en raakt verder achterop",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111930/sep-verliest-weer-en-raakt-verder-achterop",
-   "source": "Delft op Zondag",
-   "reason": "спортклуб, Роттердам",
-   "flagged": false,
-   "category": "not_delft"
-  },
-  {
-   "title": "DHL разгромил Stompwijk'92",
-   "original": "Ontketend DHL laat hekkensluiter Stompwijk’92 volledig kansloos",
-   "url": "https://www.delftopzondag.nl/nieuws/sport/111927/ontketend-dhl-laat-hekkensluiter-stompwijk92-volledig-kansloos",
-   "source": "Delft op Zondag",
-   "reason": "спортивный клуб",
-   "flagged": false,
-   "category": "club"
-  },
-  {
-   "title": "Fleur Hoek — игрок месяца",
-   "original": "Mooie erkenning voor Fleur Hoek",
-   "url": "https://www.delftopzondag.nl/nieuws/sport/111928/mooie-erkenning-voor-fleur-hoek",
-   "source": "Delft op Zondag",
-   "reason": "новости спортклуба",
-   "flagged": false,
-   "category": "club"
-  },
-  {
-   "title": "Hemd van het lijf: Ton Berkien",
-   "original": "Hemd van het lijf: Ton Berkien",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111893/hemd-van-het-lijf-ton-berkien",
-   "source": "Delft op Zondag",
-   "reason": "интервью",
+   "reason": "социальная статья",
    "flagged": false,
    "category": "feature"
-  },
-  {
-   "title": "Delvenaar in beeld: Ria (76)",
-   "original": "Delvenaar in beeld: Ria (76)",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111892/delvenaar-in-beeld-ria-76-",
-   "source": "Delft op Zondag",
-   "reason": "портрет жителя",
-   "flagged": false,
-   "category": "feature"
-  },
-  {
-   "title": "Праздничная программа Lumen: Dune: Part Three, Fleabag, Щелкунчик",
-   "original": "Праздничная программа Lumen: Dune: Part Three, Fleabag, Щелкунчик",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111913/van-dune-tot-fleabag-en-de-notenkraker-feestdagen-bij-lumen",
-   "source": "",
-   "reason": "анонс: не хватило места",
-   "flagged": false,
-   "announce": true
   }
  ],
  "skipped_events": [
   {
-   "title": "Jungle GiG #13 – Delfts Ontzet | Nederlandstalige Rock",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1987975026/optreden-van-jungle-commando",
+   "title": "Studium Generale TU Delft - Critical Mass | For Love of the World (Prelude)",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3021299116/studium-generale-tu-delft-critical-mass-for-love-of-the-world-prelude",
    "source": "In Delft",
-   "reason": "бар, местная группа",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Aandacht voor onze natuur – Meditatie in Delft",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2982051711/meditatie-aandacht-voor-onze-natuur-1",
-   "source": "In Delft",
-   "reason": "медитация, рутина",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Wintergroen – Natuurexcursie met IVN Delft",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3334033385/groen-in-de-winter",
-   "source": "In Delft",
-   "reason": "дубликат",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Theater Stof - De kleine ijsbeer (2+)",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/80872759/theater-stof-de-kleine-ijsbeer-2",
-   "source": "In Delft",
-   "reason": "детское",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Defenders op zondag in de Waag",
-   "url": "https://uitdelft.com/event/defenders-op-zondag-in-de-waag/",
-   "source": "Uit Delft",
-   "reason": "рутина, мало сведений",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "delft vertelt #43",
-   "url": "https://uitdelft.com/event/delft-vertelt-43/",
-   "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Groen in de winter",
-   "url": "https://uitdelft.com/event/groen-in-de-winter/",
-   "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Jungle GiG #13 – Historie: 13 december 2026; Delfts ontzet. (Schoon schip door Jungle Commando)",
-   "url": "https://uitdelft.com/event/jungle-gig-13-historie-13-december-2026-delfts-ontzet-schoon-schip-door-jungle-commando/",
-   "source": "Uit Delft",
-   "reason": "бар, местная группа",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Live muziek met rock coverband Base-Sick",
-   "url": "https://uitdelft.com/event/live-muziek-met-rock-coverband-base-sick/",
-   "source": "Uit Delft",
-   "reason": "бар, кавер-группа",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Taller Navideño: Cuento, manualidades, sesión de cine, villancicos.",
-   "url": "https://uitdelft.com/event/taller-navideno-cuento-manualidades-sesion-de-cine-villancicos/",
-   "source": "Uit Delft",
-   "reason": "детское, мастерская",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Taller Navideo Cuento manualidades sesin de cine villancicos.",
-   "url": "https://uitdelft.com/event/taller-navideo-cuento-manualidades-sesin-de-cine-villancicos/",
-   "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-13"
+   "reason": "отменено",
+   "date": "2026-12-14"
   },
   {
    "title": "Alzheimercafé",
@@ -212,7 +134,7 @@
    "title": "Informatiepunt Digitale Overheid (IDO)",
    "url": "https://uitdelft.com/event/informatiepunt-digitale-overheid-ido-2/",
    "source": "Uit Delft",
-   "reason": "рутина, IDO",
+   "reason": "рутинная консультация",
    "date": "2026-12-14"
   },
   {
@@ -226,35 +148,28 @@
    "title": "Birra Moretti Session | hosted by Daniel Keller",
    "url": "https://uitdelft.com/event/birra-moretti-session-hosted-by-daniel-keller/",
    "source": "Uit Delft",
-   "reason": "бар",
+   "reason": "бар, местная сессия",
    "date": "2026-12-15"
   },
   {
    "title": "Crokinole Clubcompetitie Delft",
    "url": "https://uitdelft.com/event/crokinole-clubcompetitie-delft/",
    "source": "Uit Delft",
-   "reason": "клубный турнир",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Formula Student Team Delft Design Presentation",
-   "url": "https://uitdelft.com/event/formula-student-team-delft-design-presentation/",
-   "source": "Uit Delft",
-   "reason": "внутреннее событие TU",
+   "reason": "клубная игра",
    "date": "2026-12-15"
   },
   {
    "title": "Informatiepunt Digitale Overheid (IDO)",
    "url": "https://uitdelft.com/event/informatiepunt-digitale-overheid-ido-3/",
    "source": "Uit Delft",
-   "reason": "рутина, IDO",
+   "reason": "рутинная консультация",
    "date": "2026-12-15"
   },
   {
    "title": "Jamsession @ Bebop",
    "url": "https://uitdelft.com/event/jamsession-bebop-3/",
    "source": "Uit Delft",
-   "reason": "джем-сессия в баре",
+   "reason": "джем-сейшн в баре",
    "date": "2026-12-15"
   },
   {
@@ -268,109 +183,61 @@
    "title": "Informatiepunt Digitale Overheid (IDO)",
    "url": "https://uitdelft.com/event/informatiepunt-digitale-overheid-ido-4/",
    "source": "Uit Delft",
-   "reason": "рутина, IDO",
+   "reason": "рутинная консультация",
    "date": "2026-12-16"
   },
   {
-   "title": "Kerstmarkt Lichtpuntjes",
-   "url": "https://uitdelft.com/event/kerstmarkt-lichtpuntjes/",
+   "title": "Peutervoorlezen+",
+   "url": "https://uitdelft.com/event/peutervoorlezen-3/",
    "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Jazz Concert | Antonin Jaccard",
-   "url": "https://uitdelft.com/event/jazz-concert-antonin-jaccard/",
-   "source": "Uit Delft",
-   "reason": "не хватило места в выпуске",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Dialoogtafels over discriminatie en (on)gelijkheid in Delft",
-   "url": "https://uitdelft.com/event/dialoogtafels-over-discriminatie-en-ongelijkheid-in-delft/",
-   "source": "Uit Delft",
-   "reason": "не хватило места в выпуске",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Film: Het Diner",
-   "url": "https://uitdelft.com/event/film-het-diner/",
-   "source": "Uit Delft",
-   "reason": "не хватило места в выпуске",
-   "date": "2026-12-14"
+   "reason": "детское",
+   "date": "2026-12-17"
   }
  ],
  "events": [
   {
-   "title": "Зимняя природная экскурсия IVN Delft",
-   "when": "вс 13 дек, 11:00",
-   "where": "Arboretum-Heempark",
+   "title": "De Delftse Kerst: совместное Рождество",
+   "when": "пн 14 дек, 14:00–16:00",
+   "where": "Delft",
    "price": "бесплатно",
-   "summary": "Бесплатная экскурсия по зимней зелени Arboretum-Heempark.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2702377493/groen-in-de-winter-1",
-   "date": "2026-12-13"
+   "summary": "Встреча студентов и горожан с чаем и угощениями.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1443254904/de-delftse-kerst-1",
+   "date": "2026-12-14"
   },
   {
-   "title": "Kerstmensenloop — рождественский благотворительный забег",
-   "when": "вс 13 дек, 14:00",
-   "where": "центр Делфта",
-   "price": "€17,50",
-   "summary": "Забег на 3 км по центру в пользу Fietsmaatjes и School's cool Delft.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1405111706/rotary-santa-run-1",
-   "date": "2026-12-13"
+   "title": "Диалоговые столы о дискриминации и (не)равенстве в Делфте",
+   "when": "пн 14 дек, 19:30",
+   "where": "Open Delft",
+   "price": "бесплатно",
+   "summary": "Обсуждение дискриминации и равенства в городе.",
+   "url": "https://uitdelft.com/event/dialoogtafels-over-discriminatie-en-ongelijkheid-in-delft/",
+   "date": "2026-12-14"
   },
   {
-   "title": "Киномузыка в концерте: Nieuw Kamerkoor Delft",
-   "when": "вс 13 дек, 15:00",
-   "where": "Stanislaskapel",
-   "price": "€15",
-   "summary": "Хор исполняет музыку из «Гарри Поттера», фильмов о Бонде и др.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/731258384/the-sound-of-movie",
-   "date": "2026-12-13"
+   "title": "Фильм «Het Diner»",
+   "when": "пн 14 дек, 19:30",
+   "where": "Open Delft",
+   "price": "бесплатно",
+   "summary": "Бесплатный показ фильма в библиотеке.",
+   "url": "https://uitdelft.com/event/film-het-diner/",
+   "date": "2026-12-14"
   },
   {
-   "title": "Delft Vertelt #43 — живые истории о Делфте",
-   "when": "вс 13 дек, 15:00",
-   "where": "Hal015",
-   "price": "€0–10",
-   "summary": "Вечер личных рассказов о событиях, случившихся в Делфте.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1103456112/delft-vertelt-43",
-   "date": "2026-12-13"
+   "title": "Презентация дизайна Formula Student Team Delft",
+   "when": "вт 15 дек",
+   "where": "TU Delft Auditorium Conference Center",
+   "price": "",
+   "summary": "Студенческая команда представляет дизайн нового болида.",
+   "url": "https://uitdelft.com/event/formula-student-team-delft-design-presentation/",
+   "date": "2026-12-15"
   },
   {
-   "title": "Итальянский барочный рождественский концерт, Nova Sonantia",
-   "when": "вс 13 дек, 15:30",
-   "where": "Lutherse Kerk",
-   "price": "€22,50",
-   "summary": "Ансамбль Nova Sonantia исполняет итальянскую барочную музыку.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2829405758/italiaans-kerstconcert-bij-zwaan-ensemble-nova-sonantia",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Ellen ten Damme — Medusa (try-out)",
+   "title": "Рождественский рынок Lichtpuntjes",
    "when": "ср 16 дек",
-   "where": "Hal015",
-   "price": "€0–30",
-   "summary": "Предпремьерный показ театральной программы Medusa.",
-   "url": "https://uitdelft.com/event/ellen-ten-damme-medusa-try-out/",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Рождественская ярмарка Lichtpuntjes Vrijenban Wippolder",
-   "when": "ср 16 дек, 12:00–18:00",
-   "where": "Koepoortplaats 3",
+   "where": "Koepoortplaats, Parkeerplaats Delft Centre",
    "price": "",
-   "summary": "Районная рождественская ярмарка.",
-   "url": "https://uitdelft.com/event/kerstmarkt-lichtpuntjes-vrijenban-wippolder-2026/",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Kerst met Sela — «На небе новая звезда»",
-   "when": "ср 16 дек, 20:00",
-   "where": "Oude Kerk",
-   "price": "",
-   "summary": "Рождественский концерт в Oude Kerk.",
-   "url": "https://uitdelft.com/event/kerst-met-sela-aan-de-hemel-staat-een-nieuwe-ster/",
+   "summary": "Рождественский рынок в центре города.",
+   "url": "https://uitdelft.com/event/kerstmarkt-lichtpuntjes/",
    "date": "2026-12-16"
   }
  ]
