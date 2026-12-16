@@ -1,27 +1,13 @@
 {
  "version": 1,
- "date": "2026-12-15",
- "title": "Делфт · вторник, 15 декабря",
- "published": "2026-12-15T07:30:57.690710+01:00",
+ "date": "2026-12-16",
+ "title": "Делфт · среда, 16 декабря",
+ "published": "2026-12-16T07:30:49.939857+01:00",
  "news": [
   {
-   "title": "Драка у Molslaan: угрозы ножом и оружием, мужчина упал в канал",
-   "summary": "Вечером 14 декабря полиция приехала на Molslaan по сообщению о драке, возможно с угрозами ножом и огнестрелом. Подозреваемые скрылись, найден цепной замок и мужчина, упавший в канал; полиция изучает записи камер.",
-   "url": "https://www.omroepdelft.nl/delft/binnenstad/grote-vechtpartij-bij-molslaan-man-in-water-gevallen/",
-   "source": "Omroep Delft",
-   "level": "must"
-  },
-  {
-   "title": "Santa Run в Делфте: около 850 Санта-Клаусов пробежали 3 км ради благотворительности",
-   "summary": "13 декабря в восьмом Rotary Santa Run по центру города участвовали около 850 человек. Сборы пойдут Fietsmaatjes Delft и School's Cool.",
-   "url": "https://www.omroepdelft.nl/delft/binnenstad/santa-run-2026-rennen-voor-het-goede-doel-in-delft/",
-   "source": "Omroep Delft",
-   "level": "interesting"
-  },
-  {
-   "title": "Совет одобрил план для Gillisbuurt: около 500 новых домов и школа",
-   "summary": "10 декабря гемеенте-совет утвердил план для Gillisbuurt и участка Delfia: ~500 новых квартир, школа на Beethovenlaan, реновация 600 домов. Строительство начнётся примерно в 2031 году.",
-   "url": "https://www.omroepdelft.nl/delft/buitenhof/gemeenteraad-akkoord-met-verbouwingsplannen-gillisbuurt-500-nieuwe-woningen/",
+   "title": "Половина офисного здания De Zuster на Gasthuisplaats пустует",
+   "summary": "Арендаторы винят политику гемеенте, взявшей управление в 2024 году: пропала гибкость, стартапам дорого. Гемеенте ищет новых арендаторов через маклера.",
+   "url": "https://www.omroepdelft.nl/delft/binnenstad/helft-van-kantoorpand-staat-leeg-huurders-kritisch-op-gemeente-het-is-een-donkere-bedoeling/",
    "source": "Omroep Delft",
    "level": "interesting"
   }
@@ -29,122 +15,85 @@
  "maybe": [],
  "skipped": [
   {
-   "title": "Мюзикл о Гуго Гроции пройдёт в театрах страны",
-   "original": "Nieuwe musical brengt het levensverhaal van Delvenaar Hugo de Groot naar het theater",
-   "url": "https://www.omroepdelft.nl/delft/nieuwe-musical-brengt-het-levensverhaal-van-delvenaar-hugo-de-groot-naar-het-theater/",
-   "source": "Omroep Delft",
-   "reason": "анонс мюзикла по стране, не в Делфте",
-   "flagged": false,
-   "category": "other"
-  },
-  {
-   "title": "Профсоюзы требуют повысить ставки ассистентам менеджеров TU Delft",
-   "original": "Vakbonden eisen nogmaals hogere inschaling managementassistenten",
-   "url": "https://delta.tudelft.nl/article/vakbonden-eisen-nogmaals-hogere-inschaling-managementassistenten",
+   "title": "Высшее образование и Министерство обороны: министр о «хороших отношениях»",
+   "original": "Hoger onderwijs moet ‘goede relatie’ hebben met Defensie",
+   "url": "https://delta.tudelft.nl/article/hoger-onderwijs-moet-goede-relatie-hebben-met-defensie",
    "source": "Delta (TU Delft)",
-   "reason": "внутренние дела TU Delft",
+   "reason": "национальная политика, без эффекта для Делфта",
    "flagged": false,
-   "category": "tu_internal"
+   "category": "politics"
   },
   {
-   "title": "Delftse Dribbels: итоги матчей местных футбольных клубов",
-   "original": "Delftse Dribbels: Full Speed blijft steken op remise",
-   "url": "https://www.omroepdelft.nl/delft/delftse-dribbels-full-speed-blijft-steken-op-remise/",
+   "title": "Корфболист Fortuna Ник ван дер Стен забил тысячный гол в Korfbal League",
+   "original": "Fortuna-Korfballer Nik van der Steen scoort duizendste doelpunt: ‘Enorm trots’",
+   "url": "https://www.omroepdelft.nl/sport/fortuna-korfballer-nik-van-der-steen-scoort-duizendste-doelpunt-enorm-trots/",
    "source": "Omroep Delft",
-   "reason": "спортивные клубы",
+   "reason": "новости спортивного клуба",
    "flagged": false,
    "category": "club"
   },
   {
-   "title": "Премия Delftse Ondernemerspluim вручена Van der Bouw",
-   "original": "Ambitieus, nieuwsgierig en verbindend",
-   "url": "https://www.delft.nl/ambitieus-nieuwsgierig-en-verbindend",
-   "source": "Gemeente Delft",
-   "reason": "пиар/очерк о предпринимателях",
+   "title": "Stefan Hugtenburg хочет сломать соревновательный настрой студентов",
+   "original": "Stefan Hugtenburg: ‘Ik wil de competitieve mindset van studenten doorbreken’",
+   "url": "https://delta.tudelft.nl/article/stefan-hugtenburg-ik-wil-de-competitieve-mindset-van-studenten-doorbreken",
+   "source": "Delta (TU Delft)",
+   "reason": "интервью, внутренняя жизнь TU Delft",
    "flagged": false,
-   "category": "pr"
+   "category": "tu_internal"
   },
   {
-   "title": "Предприниматели хотят оживить район Bikolaan",
-   "original": "De Bikolaan een boost geven",
-   "url": "https://www.delft.nl/de-bikolaan-een-boost-geven",
-   "source": "Gemeente Delft",
-   "reason": "очерк о человеке",
+   "title": "Prinsenhof обойдётся на миллионы дороже: гемеенте доплатит 3,5 млн",
+   "original": "Prinsenhof kost miljoenen meer dan gedacht: ‘Mag geen monument van onvermogen worden’",
+   "url": "https://www.omroepdelft.nl/delft/binnenstad/prinsenhof-kost-miljoenen-meer-dan-gedacht-mag-geen-monument-van-onvermogen-worden/",
+   "source": "Omroep Delft",
+   "reason": "та же история уже опубликована (расходы Prinsenhof)",
    "flagged": false,
-   "category": "feature"
+   "category": "already_published"
   },
   {
-   "title": "Зелёный свет планам De Nieuwe Gillis",
-   "original": "Groen licht plannen De Nieuwe Gillis",
-   "url": "https://www.delft.nl/groen-licht-plannen-de-nieuwe-gillis",
-   "source": "Gemeente Delft",
-   "reason": "дубликат",
-   "flagged": false,
-   "category": "duplicate"
-  },
-  {
-   "title": "Beroepenfeest для школьников vmbo",
-   "original": "Inspireer tijdens het Beroepenfeest",
-   "url": "https://www.delft.nl/inspireer-tijdens-het-beroepenfeest",
-   "source": "Gemeente Delft",
-   "reason": "школьное мероприятие",
+   "title": "Делфт упомянут в исследовании о малых ядерных реакторах, шанс близок к нулю",
+   "original": "Delft genoemd in onderzoek naar kleine kerncentrales, kans dat er een komt nihil",
+   "url": "https://www.omroepdelft.nl/delft/delft-genoemd-in-onderzoek-naar-kleine-kerncentrales-kans-dat-er-een-komt-nihil/",
+   "source": "Omroep Delft",
+   "reason": "ничего не решено, шансов нет",
    "flagged": false,
    "category": "other"
   },
   {
-   "title": "Розыгрыш билетов на Disney's Hexed",
-   "original": "Win kaarten voor Disney’s Hexed!",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111934/win-kaarten-voor-disneys-hexed-",
-   "source": "Delft op Zondag",
-   "reason": "розыгрыш",
+   "title": "«Радужный пляж» TU Delft помогает изучать защиту побережья",
+   "original": "Dit regenboogstrand moet Nederland helpen beschermen tegen de zee",
+   "url": "https://www.omroepdelft.nl/delft/tu-campus/dit-regenboogstrand-moet-nederland-helpen-beschermen-tegen-de-zee/",
+   "source": "Omroep Delft",
+   "reason": "научно-популярная статья",
    "flagged": false,
-   "category": "ad"
+   "category": "feature"
   },
   {
-   "title": "Президент KNAW об ИИ в науке",
-   "original": "KNAW-president: ‘Fantastisch als wetenschap kan floreren met AI, zuur als techbedrijven winst opstrijken’",
-   "url": "https://delta.tudelft.nl/article/fantastisch-als-wetenschap-kan-floreren-met-ai-zuur-als-techbedrijven-winst-opstrijken",
+   "title": "Кабинет хочет особый студенческий договор аренды, но он уже существует",
+   "original": "Kabinet wil speciaal huurcontract voor studenten, maar dat bestaat al",
+   "url": "https://delta.tudelft.nl/article/kabinet-wil-speciaal-huurcontract-voor-studenten-maar-dat-bestaat-al",
    "source": "Delta (TU Delft)",
-   "reason": "интервью",
+   "reason": "национальная политика/аналитика",
    "flagged": false,
-   "category": "opinion"
+   "category": "politics"
+  },
+  {
+   "title": "Гендерно нейтральный туалет на факультете аэрокосмической техники",
+   "original": "Genderneutraal toilet",
+   "url": "https://delta.tudelft.nl/article/genderneutraal-toilet",
+   "source": "Delta (TU Delft)",
+   "reason": "колонка TU Delft",
+   "flagged": false,
+   "category": "tu_internal"
   }
  ],
  "skipped_events": [
   {
-   "title": "Birra Moretti Session | hosted by Daniel Keller",
-   "url": "https://uitdelft.com/event/birra-moretti-session-hosted-by-daniel-keller/",
-   "source": "Uit Delft",
-   "reason": "бар, местная группа",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Crokinole Clubcompetitie Delft",
-   "url": "https://uitdelft.com/event/crokinole-clubcompetitie-delft/",
-   "source": "Uit Delft",
-   "reason": "клубное соревнование, рутина",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Informatiepunt Digitale Overheid (IDO)",
-   "url": "https://uitdelft.com/event/informatiepunt-digitale-overheid-ido-3/",
-   "source": "Uit Delft",
-   "reason": "регулярная консультация",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Jamsession @ Bebop",
-   "url": "https://uitdelft.com/event/jamsession-bebop-3/",
-   "source": "Uit Delft",
-   "reason": "джем-сейшн в баре",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Peutervoorlezen+",
-   "url": "https://uitdelft.com/event/peutervoorlezen-2/",
-   "source": "Uit Delft",
-   "reason": "детское",
-   "date": "2026-12-15"
+   "title": "De Delftse Kerst 2026 – Samen Kerst Vieren in Delft",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/4017571528/de-delftse-kerst-3",
+   "source": "In Delft",
+   "reason": "встреча для студентов, небольшое событие",
+   "date": "2026-12-16"
   },
   {
    "title": "Informatiepunt Digitale Overheid (IDO)",
@@ -171,82 +120,166 @@
    "title": "Latin in the City- Cultuurlab",
    "url": "https://uitdelft.com/event/latin-in-the-city-cultuurlab-2/",
    "source": "Uit Delft",
-   "reason": "дубликат",
+   "reason": "мало сведений, клубное событие",
    "date": "2026-12-18"
+  },
+  {
+   "title": "Vroeg Pieken",
+   "url": "https://uitdelft.com/event/vroeg-pieken/",
+   "source": "Uit Delft",
+   "reason": "мало сведений",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "ΔΙΠΛΑ ΔΙΠΛΑ live music",
+   "url": "https://uitdelft.com/event/%ce%b4%ce%b9%cf%80%ce%bb%ce%b1-%ce%b4%ce%b9%cf%80%ce%bb%ce%b1-live-music/",
+   "source": "Uit Delft",
+   "reason": "бар, местная группа",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "30•40•50+ Dancing Party Delft",
+   "url": "https://uitdelft.com/event/304050-dancing-party-delft-2/",
+   "source": "Uit Delft",
+   "reason": "танцевальная вечеринка, дубликат",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "30•40•50+ Dancing Party Delft – Kerst Ed…",
+   "url": "https://uitdelft.com/event/304050-dancing-party-delft-kerst-ed/",
+   "source": "Uit Delft",
+   "reason": "дубликат",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Dansschool Wesseling – Kerstbal 1",
+   "url": "https://uitdelft.com/event/dansschool-wesseling-kerstbal-1/",
+   "source": "Uit Delft",
+   "reason": "школа танцев, закрытый бал",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "De Avonden van de V – Aymar Torres",
+   "url": "https://uitdelft.com/event/de-avonden-van-de-v-aymar-torres/",
+   "source": "Uit Delft",
+   "reason": "кафе, местный артист",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Eindejaars workshop en borrel",
+   "url": "https://uitdelft.com/event/eindejaars-workshop-en-borrel/",
+   "source": "Uit Delft",
+   "reason": "мастерская и борrel, мелкое",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Kerstmarkt Onafhankelijk Delft",
+   "url": "https://uitdelft.com/event/kerstmarkt-onafhankelijk-delft/",
+   "source": "Uit Delft",
+   "reason": "дубликат",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "The Wanderer in Schipluiden",
+   "url": "https://uitdelft.com/event/the-wanderer-in-schipluiden/",
+   "source": "Uit Delft",
+   "reason": "не в Делфте (Schipluiden)",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Wigilijne Spotkanie z Cacao",
+   "url": "https://uitdelft.com/event/wigilijne-spotkanie-z-cacao/",
+   "source": "Uit Delft",
+   "reason": "не в Делфте (Rijswijk)",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Kerstconcert",
+   "url": "https://uitdelft.com/event/kerstconcert-2/",
+   "source": "Uit Delft",
+   "reason": "не хватило места в выпуске",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "‘Little Smiles’ Charity Dinner Dance",
+   "url": "https://uitdelft.com/event/little-smiles-charity-dinner-dance/",
+   "source": "Uit Delft",
+   "reason": "не хватило места в выпуске",
+   "date": "2026-12-19"
   }
  ],
  "events": [
   {
-   "title": "Выставка Stadsdoeners о неординарных делфтцах",
-   "when": "до 18 дек.",
-   "where": "Delft",
+   "title": "Рождественская ярмарка Lichtpuntjes Vrijenban Wippolder",
+   "when": "ср 16 дек, 12:00–18:00",
+   "where": "Vrijenban / Wippolder",
    "price": "бесплатно",
-   "summary": "Выставка о жителях Делфта, которые активно работают на благо города; ежедневно 8:30–17:00.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/687845340/expositie-stadsdoeners-doen-het-gewoon",
-   "date": "2026-12-15"
+   "summary": "Районная рождественская ярмарка: подарки, зимние лакомства.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3406525975/kerstmarkt-3",
+   "date": "2026-12-16"
   },
   {
-   "title": "De Delftse Kerst — совместное Рождество со студентами и горожанами",
-   "when": "вт 15 дек, 13:30",
-   "where": "",
-   "price": "",
-   "summary": "Рождественская встреча студентов и жителей: чай, угощения, общение.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2070091704/de-delftse-kerst-bethlehemkerk",
-   "date": "2026-12-15"
+   "title": "Filmdiner: A Talent for Murder",
+   "when": "ср 16 дек, 17:00",
+   "where": "Delft (Flow x Lumen)",
+   "price": "€34,50",
+   "summary": "Ужин в сочетании с показом фильма Антона Корбейна A Talent for Murder.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3212988256/filmhuis-lumen-x-flow-foodbar-present-filmdiner-met-a-talent-for-murder",
+   "date": "2026-12-16"
   },
   {
-   "title": "Marcel Hensema — Eldorado",
-   "when": "вт 15 дек, 20:15",
+   "title": "Het Nationale Theater — Meeuw",
+   "when": "ср 16 дек, 20:15",
    "where": "Theater de Veste",
    "price": "€24,50",
-   "summary": "Выступление Marcel Hensema в Theater de Veste.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3940312091/marcel-hensema-eldorado",
-   "date": "2026-12-15"
+   "summary": "Спектакль Het Nationale Theater «Чайка» (Meeuw) в большом зале.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3272764730/het-nationale-theater-meeuw",
+   "date": "2026-12-16"
   },
   {
-   "title": "Delft Light Run: silent disco run по освещённому Делфту",
-   "when": "пт 18 дек",
+   "title": "Ellen ten Damme — Medusa (try-out)",
+   "when": "ср 16 дек, 20:30",
+   "where": "Hal015",
+   "price": "",
+   "summary": "Предпремьерный показ новой музыкальной программы Ellen ten Damme с авторскими песнями.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/918706150/ellen-ten-damme-medusa-try-out",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Classical Christmas Candlelight: классическая рождественская музыка при свечах",
+   "when": "сб 19 дек",
+   "where": "Nieuwe Kerk",
+   "price": "",
+   "summary": "Концерт классической рождественской музыки в исторической Nieuwe Kerk.",
+   "url": "https://uitdelft.com/event/a-classical-christmas-candlelight-experience-in-delft-saturday-19th-december/",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Рождественская ярмарка на Markt",
+   "when": "сб 19 дек",
    "where": "Markt",
    "price": "",
-   "summary": "Забег с silent disco по украшенному огнями центру города.",
-   "url": "https://uitdelft.com/event/delft-light-run-silent-disco-run-door-het-verlichte-delft/",
-   "date": "2026-12-18"
+   "summary": "Markt превращается в зимнюю сказку с рождественской атмосферой.",
+   "url": "https://uitdelft.com/event/kerstmarkt/",
+   "date": "2026-12-19"
   },
   {
-   "title": "Воркшоп на тему «покой»",
-   "when": "пт 18 дек, 19:00–21:00",
-   "where": "Delft",
-   "price": "",
-   "summary": "Воркшоп о том, что значит покой и как привнести его в свою жизнь.",
-   "url": "https://www.delftopzondag.nl/agenda/2026/12/18/workshop-thema-rust-111709",
-   "date": "2026-12-18"
+   "title": "Shared Dining в De Wapenkamer, Hotel Arsenaal",
+   "when": "сб 19 дек, 18:00–21:00",
+   "where": "Hotel Arsenaal, De Wapenkamer",
+   "price": "€49,50",
+   "summary": "Ужин в формате shared dining с историческими рассказами.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3112360058/surprise-shared-diner",
+   "date": "2026-12-19"
   },
   {
-   "title": "Рождественская оратория (Weihnachtsoratorium)",
-   "when": "пт 18 дек, 20:00",
-   "where": "Nieuwe Kerk, Markt 80",
-   "price": "",
-   "summary": "Концерт рождественской оратории в Nieuwe Kerk.",
-   "url": "https://uitdelft.com/event/weihnachtsoratorium-2026/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Latin in the City",
-   "when": "пт 18 дек, 20:00",
-   "where": "Cultuurlab",
-   "price": "",
-   "summary": "Вечер латиноамериканской музыки и танцев в Cultuurlab.",
-   "url": "https://uitdelft.com/event/latin-in-the-city/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Большая новогодняя викторина 2026",
-   "when": "пт 18 дек, 20:15",
+   "title": "Oh, Holy Night | G-Roots",
+   "when": "сб 19 дек, 20:15",
    "where": "Theater de Veste",
-   "price": "€25,50",
-   "summary": "Традиционная предновогодняя квиз-программа в театре.",
-   "url": "https://uitdelft.com/event/de-grote-oudejaars-kwis-2026/",
-   "date": "2026-12-18"
+   "price": "",
+   "summary": "Рождественская концертная программа G-Roots в Theater de Veste.",
+   "url": "https://uitdelft.com/event/oh-holy-night-g-roots/",
+   "date": "2026-12-19"
   }
  ]
 }
