@@ -1,0 +1,402 @@
+{
+ "version": 1,
+ "date": "2026-12-17",
+ "title": "Делфт · четверг, 17 декабря",
+ "published": "2026-12-17T07:30:46.668861+01:00",
+ "news": [
+  {
+   "title": "Делфт с июля 2027 года должен принять 406 просителей убежища",
+   "summary": "Министр по вопросам убежища 16 декабря объявил решение: Делфт примет 351 обычного просителя убежища и 55 несовершеннолетних без сопровождения. Это соответствует требованиям Spreidingswet; соседним Гааге и Westland нужно делать больше.",
+   "url": "https://www.omroepdelft.nl/delft/minister-tevreden-over-asielplannen-delft-buurgemeenten-den-haag-en-westland-moeten-meer-doen/",
+   "source": "Omroep Delft",
+   "level": "must"
+  },
+  {
+   "title": "Гемеенте Делфта изменит часы работы на Рождество и Новый год",
+   "summary": "В праздничные дни график работы гемеенте будет другим. Точные часы смотрите на сайте гемеенте.",
+   "url": "https://www.delft.nl/andere-openingstijden-gemeente",
+   "source": "Gemeente Delft",
+   "level": "must"
+  },
+  {
+   "title": "Задержаны двое подозреваемых по делу об угрозах оружием на Molslaan",
+   "summary": "Двое подозреваемых в драке на Molslaan 14 декабря задержаны в одном из домов с помощью полицейской собаки Amigo. Позже в тот же вечер они, по данным полиции, участвовали в другом инциденте с угрозой огнестрелом.",
+   "url": "https://www.omroepdelft.nl/delft/met-hulp-van-politiehond-amigo-twee-verdachten-aangehouden-na-bedreiging-met-vuurwapen-molslaan/",
+   "source": "Omroep Delft",
+   "level": "interesting"
+  }
+ ],
+ "maybe": [],
+ "skipped": [
+  {
+   "title": "Выставка Voices of Future Health в Huis van Delft: экзоскелет Project March",
+   "original": "Zorg van morgen in Huis van Delft: ‘Mensen met dwarslaesie moeten geliefden knuffel kunnen geven’",
+   "url": "https://www.omroepdelft.nl/delft/binnenstad/zorg-van-morgen-in-huis-van-delft-mensen-met-dwarslaesie-moeten-geliefden-knuffel-kunnen-geven/",
+   "source": "Omroep Delft",
+   "reason": "анонс выставки",
+   "flagged": false,
+   "category": "other"
+  },
+  {
+   "title": "TU Delft: ограниченное расследование о передаче данных полиции",
+   "original": "Vanwege privacy beperkte TU onderzoek naar delen persoonsgegevens met politie",
+   "url": "https://delta.tudelft.nl/article/vanwege-privacy-beperkte-tu-onderzoek-naar-delen-persoonsgegevens-met-politie",
+   "source": "Delta (TU Delft)",
+   "reason": "внутренняя жизнь TU Delft",
+   "flagged": false,
+   "category": "tu_internal"
+  },
+  {
+   "title": "Подозреваемый признался в стрельбе, погибли подросток из ISK Delft и ещё один",
+   "original": "Verdachte bekent schieten bij dood van 16-jarige Mohammad, leerling van ISK Delft",
+   "url": "https://www.omroepdelft.nl/delft/voorhof/verdachte-bekent-schieten-bij-dood-van-16-jarige-mohammad-leerling-van-isk-delft/",
+   "source": "Omroep Delft",
+   "reason": "событие в Амстердаме",
+   "flagged": false,
+   "category": "not_delft"
+  },
+  {
+   "title": "Выставка Shahaila Winklaar в stadskantoor: голландские шедевры и карибское наследие",
+   "original": "Expositie Shahaila Winklaar",
+   "url": "https://www.delft.nl/expositie-shahaila-winklaar",
+   "source": "Gemeente Delft",
+   "reason": "анонс мероприятия не в ближайшие дни",
+   "flagged": false,
+   "announce": true
+  },
+  {
+   "title": "Проекты по безопасности в Делфте после велопротеста против насилия над женщинами",
+   "original": "‘We willen het veiligheidsgevoel én de veiligheid in Delft in kaart brengen’",
+   "url": "https://delta.tudelft.nl/article/we-willen-het-veiligheidsgevoel-en-de-veiligheid-in-delft-in-kaart-brengen",
+   "source": "Delta (TU Delft)",
+   "reason": "интервью",
+   "flagged": false,
+   "category": "feature"
+  },
+  {
+   "title": "Зоопарк рептилий Serpo откроется в Рейсвейке в начале 2027",
+   "original": "Reptielendierentuin Serpo na 11 jaar wachten bijna weer open: ‘Heeft waanzinnig lang geduurd’",
+   "url": "https://www.omroepdelft.nl/rijswijk/reptielendierentuin-serpo-na-11-jaar-wachten-weer-open-heeft-waanzinnig-lang-geduurd/",
+   "source": "Omroep Delft",
+   "reason": "не в Делфте",
+   "flagged": false,
+   "category": "not_delft"
+  },
+  {
+   "title": "Piero Colonna доказал существование волны разрежения",
+   "original": "Na 20 jaar ploeteren bewijst Piero Colonna: de rarefactieschokgolf bestaat echt",
+   "url": "https://delta.tudelft.nl/article/na-20-jaar-jagen-bewijst-piero-colonna-de-rarefactieschokgolf-bestaat-echt",
+   "source": "Delta (TU Delft)",
+   "reason": "научно-популярная статья",
+   "flagged": false,
+   "category": "tu_internal"
+  }
+ ],
+ "skipped_events": [
+  {
+   "title": "Theaterlezen",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1903897143/theaterlezen",
+   "source": "In Delft",
+   "reason": "регулярный кружок",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Kerstviering Buurthuis Voorhof Delft 2026",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3751968424/kerstviering-in-de-herman-gorterhof",
+   "source": "In Delft",
+   "reason": "местный рождественский праздник в бурthuis",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "A Little Gray Wolf Will Come",
+   "url": "https://uitdelft.com/event/a-little-gray-wolf-will-come/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Dune: Part Three",
+   "url": "https://uitdelft.com/event/dune-part-three/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Fatherland",
+   "url": "https://uitdelft.com/event/fatherland/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Fjord",
+   "url": "https://uitdelft.com/event/fjord/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Foret Ivre",
+   "url": "https://uitdelft.com/event/foret-ivre/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Kerstviering Maranatha | Bethlehemkerk",
+   "url": "https://uitdelft.com/event/kerstviering-maranatha-bethlehemkerk/",
+   "source": "Uit Delft",
+   "reason": "обычная церковная служба",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Kerstviering Mozaiek | Hofkerk",
+   "url": "https://uitdelft.com/event/kerstviering-mozaiek-hofkerk/",
+   "source": "Uit Delft",
+   "reason": "обычная церковная служба",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "La Vie d’une Femme",
+   "url": "https://uitdelft.com/event/la-vie-dune-femme/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Minotaur",
+   "url": "https://uitdelft.com/event/minotaur/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Mouse",
+   "url": "https://uitdelft.com/event/mouse/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Peutervoorlezen+",
+   "url": "https://uitdelft.com/event/peutervoorlezen-3/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Puzzelen bij Dok",
+   "url": "https://uitdelft.com/event/puzzelen-bij-dok/",
+   "source": "Uit Delft",
+   "reason": "регулярный кружок",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+   "url": "https://uitdelft.com/event/spreekuur-jongeren-informatie-punt-jip/",
+   "source": "Uit Delft",
+   "reason": "регулярная консультация",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Taalhuis",
+   "url": "https://uitdelft.com/event/taalhuis/",
+   "source": "Uit Delft",
+   "reason": "регулярные занятия",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "The Debut",
+   "url": "https://uitdelft.com/event/the-debut/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "The Diary of a Chambermaid",
+   "url": "https://uitdelft.com/event/the-diary-of-a-chambermaid/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Theaterlezen",
+   "url": "https://uitdelft.com/event/theaterlezen/",
+   "source": "Uit Delft",
+   "reason": "регулярный кружок",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Tin Castle",
+   "url": "https://uitdelft.com/event/tin-castle/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Violette",
+   "url": "https://uitdelft.com/event/violette/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Anochi Krioyo",
+   "url": "https://uitdelft.com/event/anochi-krioyo/",
+   "source": "Uit Delft",
+   "reason": "мало сведений",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Informatiepunt Digitale Overheid (IDO)",
+   "url": "https://uitdelft.com/event/informatiepunt-digitale-overheid-ido-5/",
+   "source": "Uit Delft",
+   "reason": "регулярная консультация",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Latin in the City- Cultuurlab",
+   "url": "https://uitdelft.com/event/latin-in-the-city-cultuurlab-2/",
+   "source": "Uit Delft",
+   "reason": "мало сведений",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Stilte Uurtje",
+   "url": "https://uitdelft.com/event/stilte-uurtje/",
+   "source": "Uit Delft",
+   "reason": "регулярное занятие",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Taalhuis",
+   "url": "https://uitdelft.com/event/taalhuis-2/",
+   "source": "Uit Delft",
+   "reason": "регулярные занятия",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "YOGA NIDRA IN A SLING",
+   "url": "https://uitdelft.com/event/yoga-nidra-in-a-sling/",
+   "source": "Uit Delft",
+   "reason": "студийное занятие",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "ΔΙΠΛΑ ΔΙΠΛΑ live music",
+   "url": "https://uitdelft.com/event/%ce%b4%ce%b9%cf%80%ce%bb%ce%b1-%ce%b4%ce%b9%cf%80%ce%bb%ce%b1-live-music/",
+   "source": "Uit Delft",
+   "reason": "бар, местная группа",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "🎄 BACHATA WONDERLAND · CHRISTMAS EDITION",
+   "url": "https://uitdelft.com/event/%f0%9f%8e%84-bachata-wonderland-%c2%b7-christmas-edition/",
+   "source": "Uit Delft",
+   "reason": "не в Делфте",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Dansschool Wesseling – Kerstbal 1",
+   "url": "https://uitdelft.com/event/dansschool-wesseling-kerstbal-1/",
+   "source": "Uit Delft",
+   "reason": "школа танцев, закрытый бал",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Eindejaars workshop en borrel",
+   "url": "https://uitdelft.com/event/eindejaars-workshop-en-borrel/",
+   "source": "Uit Delft",
+   "reason": "мастерская школы",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "The Wanderer in Schipluiden",
+   "url": "https://uitdelft.com/event/the-wanderer-in-schipluiden/",
+   "source": "Uit Delft",
+   "reason": "не в Делфте",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Wigilijne Spotkanie z Cacao",
+   "url": "https://uitdelft.com/event/wigilijne-spotkanie-z-cacao/",
+   "source": "Uit Delft",
+   "reason": "не в Делфте",
+   "date": "2026-12-19"
+  }
+ ],
+ "events": [
+  {
+   "title": "Queer Leesclub: книжный клуб",
+   "when": "чт 17 дек, 19:30",
+   "where": "Open Delft",
+   "price": "",
+   "summary": "Книжный клуб в Open Delft, организованный совместно с DOK и DWH.",
+   "url": "https://uitdelft.com/event/queer-leesclub-in-open-nl/",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "The Ruggeds — Adrenaline",
+   "when": "чт 17 дек, 20:15",
+   "where": "Theater de Veste",
+   "price": "€27,50",
+   "summary": "Концерт нидерландской группы The Ruggeds в Theater de Veste.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2748703967/the-ruggeds-oddly-satisfying",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Incendies — Focus on Denis Villeneuve",
+   "when": "чт 17 дек, 21:15",
+   "where": "Filmhuis Lumen, зал 1",
+   "price": "",
+   "summary": "Показ фильма Дени Вильнёва в рамках тематической программы Focus on Denis Villeneuve.",
+   "url": "https://uitdelft.com/event/incendies-focus-on-denis-villeneuve/",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "MetalThraxx: Treacher + Crucifex",
+   "when": "пт 18 дек",
+   "where": "WPC Nederland 3",
+   "price": "",
+   "summary": "Метал-концерт с группами Treacher и Crucifex.",
+   "url": "https://uitdelft.com/event/metalthraxx-treacher-crucifex-wpc-nederland-3/",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Vroeg Pieken",
+   "when": "пт 18 – сб 19 дек, 19:30",
+   "where": "Steck",
+   "price": "",
+   "summary": "Вечерняя программа в Steck в течение двух дней.",
+   "url": "https://uitdelft.com/event/vroeg-pieken/",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Рождественский рынок Onafhankelijk Delft",
+   "when": "сб 19 дек",
+   "where": "Markt",
+   "price": "",
+   "summary": "Рождественский рынок на главной площади Делфта.",
+   "url": "https://uitdelft.com/event/kerstmarkt-onafhankelijk-delft/",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "30•40•50+ Dancing Party Delft — Kerst Edition",
+   "when": "сб 19 дек",
+   "where": "Partycentrum De Schaapskooi",
+   "price": "",
+   "summary": "Рождественская танцевальная вечеринка для взрослых 30+.",
+   "url": "https://uitdelft.com/event/304050-dancing-party-delft-kerst-ed/",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "‘Little Smiles’ Charity Dinner Dance",
+   "when": "сб 19 дек",
+   "where": "Event Plaza",
+   "price": "",
+   "summary": "Благотворительный ужин с танцами.",
+   "url": "https://uitdelft.com/event/little-smiles-charity-dinner-dance/",
+   "date": "2026-12-19"
+  }
+ ]
+}
