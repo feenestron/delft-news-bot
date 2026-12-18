@@ -1,0 +1,434 @@
+{
+ "version": 1,
+ "date": "2026-12-18",
+ "title": "Делфт · пятница, 18 декабря",
+ "published": "2026-12-18T07:30:54.742073+01:00",
+ "news": [
+  {
+   "title": "С февраля 2027 в Voorhof-Oost вводится платная парковка",
+   "summary": "Платная парковка будет действовать с понедельника по субботу с 12:00 до 24:00. Парковаться можно только по разрешению, через приложение или в паркомате.",
+   "url": "https://www.delft.nl/betaald-parkeren-voorhof-oost",
+   "source": "Gemeente Delft",
+   "level": "must"
+  },
+  {
+   "title": "Авария на A13: трасса между Делфтом и Роттердамом перекрыта в сторону Роттердама",
+   "summary": "17 декабря в аварии участвовали несколько машин, движение в сторону Роттердама полностью закрыто, пробка около 4 км. Данные о пострадавших не были известны.",
+   "url": "https://www.omroepdelft.nl/verkeer/flinke-aanrijding-op-a13-snelweg-richting-rotterdam-volledig-afgesloten/",
+   "source": "Omroep Delft",
+   "level": "must"
+  },
+  {
+   "title": "Тело человека найдено в воде у Schieweg",
+   "summary": "17 декабря около 08:45 прохожий заметил тело в воде у Schieweg (Schieoevers). Часть дороги была перекрыта полицией для расследования, личность и причины неизвестны.",
+   "url": "https://www.omroepdelft.nl/delft/schieoevers/overleden-persoon-aangetroffen-in-water-bij-schieoevers/",
+   "source": "Omroep Delft",
+   "level": "must"
+  },
+  {
+   "title": "В 2027 году в одном из районов Делфта проверят работу района при отключении электричества",
+   "summary": "Stedin и гемеенте в июне 2027 проведут эксперимент в районе на 100–400 домохозяйств: смогут ли свет и отопление работать на местной электроэнергии. Какой район выбран, объявят в январе.",
+   "url": "https://www.omroepdelft.nl/delft/delft-test-in-2027-hoe-buurt-op-eigen-houtje-een-stroomstoring-kan-doorstaan/",
+   "source": "Omroep Delft",
+   "level": "interesting"
+  },
+  {
+   "title": "Автомобиль выехал с парковки и оказался на скамейках у Reinier de Graaf Gasthuis",
+   "summary": "17 декабря утром машина выехала с парковочного места, переехала ограждение и частично оказалась на скамейке у входа в больницу. Никто не пострадал.",
+   "url": "https://www.omroepdelft.nl/delft/buitenhof/auto-schiet-uit-parkeervak-en-belandt-op-zitbankjes-voor-reinier-de-graaf-gasthuis/",
+   "source": "Omroep Delft",
+   "level": "interesting"
+  },
+  {
+   "title": "Action на Papsouwselaan весной 2027 переедет в новое помещение в De Hoven",
+   "summary": "Магазин переедет в чуть большее здание в крытой части торгового центра, рядом с terStal и напротив MultiVlaai. Что будет на старом месте, пока неизвестно.",
+   "url": "https://www.omroepdelft.nl/delft/voorhof/action-verhuist-naar-gloednieuw-pand-in-overdekte-deel-winkelcentrum-de-hoven/",
+   "source": "Omroep Delft",
+   "level": "interesting"
+  }
+ ],
+ "maybe": [],
+ "skipped": [
+  {
+   "title": "Хакеры, предположительно государственные, взломали лабораторию TU Delft",
+   "original": "‘Vermoedelijke’ buitenlandse mogendheid hackt TU en maakt onderzoeksdata buit",
+   "url": "https://delta.tudelft.nl/article/vermoedelijke-statelijke-actor-hackt-tu-en-maakt-onderzoeksdata-buit",
+   "source": "Delta (TU Delft)",
+   "reason": "внутреннее дело TU Delft",
+   "flagged": false,
+   "category": "tu_internal"
+  },
+  {
+   "title": "Мельница De Roos: 100 лет со дня спасения от сноса",
+   "original": "Molen de Roos precies honderd jaar geleden gered: ‘Geen museum, maar een fabriek’",
+   "url": "https://www.omroepdelft.nl/delft/binnenstad/molen-de-roos-precies-honderd-jaar-geleden-gered-geen-museum-maar-een-fabriek/",
+   "source": "Omroep Delft",
+   "reason": "историческая заметка, юбилей",
+   "flagged": false,
+   "category": "feature"
+  },
+  {
+   "title": "Как течёт песок: эксперимент исследователей TU",
+   "original": "Hoe stroomt zand? Op een bontgekleurd miniatuurstrand zoeken TU-onderzoekers het antwoord",
+   "url": "https://delta.tudelft.nl/article/hoe-stroomt-zand-op-een-kleurrijk-nepstrand-in-de-loods-van-deltares-zoeken-tu-onderzoekers-het-antwoord",
+   "source": "Delta (TU Delft)",
+   "reason": "научно-популярная статья",
+   "flagged": false,
+   "category": "feature"
+  },
+  {
+   "title": "Взлом Turnitin: украдены данные 833 студентов и сотрудников TU",
+   "original": "Hack Turnitin: gegevens 833 TU-studenten en medewerkers buitgemaakt",
+   "url": "https://delta.tudelft.nl/article/hack-turnitin-gegevens-833-tu-studenten-en-medewerkers-buitgemaakt",
+   "source": "Delta (TU Delft)",
+   "reason": "внутреннее дело TU Delft",
+   "flagged": false,
+   "category": "tu_internal"
+  },
+  {
+   "title": "В Польше арестован водитель, насмерть сбивший делфтца Darren",
+   "original": "Man die Darren (23) uit Delft doodreed, is gearresteerd in Pools hotel",
+   "url": "https://www.omroepdelft.nl/delft/man-die-darren-23-uit-delft-doodreed-gearresteerd-in-pools-hotel/",
+   "source": "Omroep Delft",
+   "reason": "ДТП и арест не в Делфте",
+   "flagged": false,
+   "category": "not_delft"
+  },
+  {
+   "title": "Эксперимент при длительном отключении электричества",
+   "original": "Experiment langdurige stroomuitval",
+   "url": "https://www.delft.nl/experiment-langdurige-stroomuitval",
+   "source": "Gemeente Delft",
+   "reason": "дубликат",
+   "flagged": false,
+   "category": "duplicate"
+  },
+  {
+   "title": "Итоги Stadsgesprek с молодёжью",
+   "original": "Terugblik Stadsgesprek met jongeren",
+   "url": "https://www.delft.nl/terugblik-stadsgesprek-met-jongeren",
+   "source": "Gemeente Delft",
+   "reason": "отчёт о встрече, нет решений",
+   "flagged": false,
+   "category": "other"
+  },
+  {
+   "title": "Колонка о криминализации академиков",
+   "original": "Academici criminaliseren",
+   "url": "https://delta.tudelft.nl/article/academici-criminaliseren",
+   "source": "Delta (TU Delft)",
+   "reason": "колонка",
+   "flagged": false,
+   "category": "opinion"
+  },
+  {
+   "title": "Любимые песни делфтцев в Top 2000",
+   "original": "Dit zijn de favorieten van Delft bij de Top 2000 van 2026",
+   "url": "https://www.omroepdelft.nl/delft/dit-zijn-de-favorieten-van-delft-bij-de-top-2000-van-2026/",
+   "source": "Omroep Delft",
+   "reason": "развлекательная статистика",
+   "flagged": false,
+   "category": "other"
+  }
+ ],
+ "skipped_events": [
+  {
+   "title": "Vroeg Pieken Delft – Vroeg dansen op je favoriete hits",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1676856791/vroeg-pieken-6",
+   "source": "In Delft",
+   "reason": "вечеринка, не выделяется",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Schrijfworkshop De scène – Gean Ockels",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1907735467/schrijfworkshop-de-scene",
+   "source": "In Delft",
+   "reason": "небольшой мастер-класс",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Workshop Rust & Creativiteit – Maak een Moodboard",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2494504099/workshop-rust-in-de-stad",
+   "source": "In Delft",
+   "reason": "небольшой платный воркшоп",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "The Afterglow Edition – Pilates & Mocktails Delft",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/360650351/pilates-mocktails-the-afterglow-edition",
+   "source": "In Delft",
+   "reason": "студийный платный вечер",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Anochi Krioyo",
+   "url": "https://uitdelft.com/event/anochi-krioyo/",
+   "source": "Uit Delft",
+   "reason": "мало сведений",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Informatiepunt Digitale Overheid (IDO)",
+   "url": "https://uitdelft.com/event/informatiepunt-digitale-overheid-ido-5/",
+   "source": "Uit Delft",
+   "reason": "регулярная консультация",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Latin in the City- Cultuurlab",
+   "url": "https://uitdelft.com/event/latin-in-the-city-cultuurlab-2/",
+   "source": "Uit Delft",
+   "reason": "дубликат",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Stilte Uurtje",
+   "url": "https://uitdelft.com/event/stilte-uurtje/",
+   "source": "Uit Delft",
+   "reason": "рутина, местная встреча",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Taalhuis",
+   "url": "https://uitdelft.com/event/taalhuis-2/",
+   "source": "Uit Delft",
+   "reason": "регулярные занятия",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "YOGA NIDRA IN A SLING",
+   "url": "https://uitdelft.com/event/yoga-nidra-in-a-sling/",
+   "source": "Uit Delft",
+   "reason": "небольшое занятие",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "ΔΙΠΛΑ ΔΙΠΛΑ live music",
+   "url": "https://uitdelft.com/event/%ce%b4%ce%b9%cf%80%ce%bb%ce%b1-%ce%b4%ce%b9%cf%80%ce%bb%ce%b1-live-music/",
+   "source": "Uit Delft",
+   "reason": "бар, местная группа",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "🎄 BACHATA WONDERLAND · CHRISTMAS EDITION",
+   "url": "https://uitdelft.com/event/%f0%9f%8e%84-bachata-wonderland-%c2%b7-christmas-edition/",
+   "source": "Uit Delft",
+   "reason": "не в Делфте",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "CoderDojo Dok Tanthof",
+   "url": "https://uitdelft.com/event/coderdojo-dok-tanthof/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "CoderDojo in Open december",
+   "url": "https://uitdelft.com/event/coderdojo-in-open-december/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Dansschool Wesseling – Kerstbal 1",
+   "url": "https://uitdelft.com/event/dansschool-wesseling-kerstbal-1/",
+   "source": "Uit Delft",
+   "reason": "танцшкола, мало сведений",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "De Avonden van de V – Aymar Torres",
+   "url": "https://uitdelft.com/event/de-avonden-van-de-v-aymar-torres/",
+   "source": "Uit Delft",
+   "reason": "бар, местная группа",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Eindejaars workshop en borrel",
+   "url": "https://uitdelft.com/event/eindejaars-workshop-en-borrel/",
+   "source": "Uit Delft",
+   "reason": "небольшой воркшоп",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "The Wanderer in Schipluiden",
+   "url": "https://uitdelft.com/event/the-wanderer-in-schipluiden/",
+   "source": "Uit Delft",
+   "reason": "не в Делфте",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Wigilijne Spotkanie z Cacao",
+   "url": "https://uitdelft.com/event/wigilijne-spotkanie-z-cacao/",
+   "source": "Uit Delft",
+   "reason": "не в Делфте",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Jazz Concert | ISO Trio",
+   "url": "https://uitdelft.com/event/jazz-concert-iso-trio/",
+   "source": "Uit Delft",
+   "reason": "дубликат",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Live Muziek met Dream Flight to Antarctica",
+   "url": "https://uitdelft.com/event/live-muziek-met-dream-flight-to-antarctica/",
+   "source": "Uit Delft",
+   "reason": "бар, местная группа",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Rocky Ritmo Gang",
+   "url": "https://uitdelft.com/event/rocky-ritmo-gang/",
+   "source": "Uit Delft",
+   "reason": "бар, местная группа",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Sunday Sounds- Out of The box Christmas edition",
+   "url": "https://uitdelft.com/event/sunday-sounds-out-of-the-box-christmas-edition-2/",
+   "source": "Uit Delft",
+   "reason": "бар, местная группа",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Sunday Sounds- Out of The box /Christmas edition",
+   "url": "https://uitdelft.com/event/sunday-sounds-out-of-the-box-christmas-edition/",
+   "source": "Uit Delft",
+   "reason": "дубликат",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Talentory",
+   "url": "https://uitdelft.com/event/talentory/",
+   "source": "Uit Delft",
+   "reason": "мало сведений",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Kerst Escaperoom",
+   "url": "https://uitdelft.com/event/kerst-escaperoom/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "[On-site] Advanced Space Exploration 1-day Course at YES!Delft",
+   "url": "https://uitdelft.com/event/on-site-advanced-space-exploration-1-day-course-at-yesdelft/",
+   "source": "Uit Delft",
+   "reason": "профессиональный курс",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Peutervoorlezen met de Boekstart Coach Tanthof",
+   "url": "https://uitdelft.com/event/peutervoorlezen-met-de-boekstart-coach-tanthof/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "30•40•50+ Dancing Party Delft",
+   "url": "https://uitdelft.com/event/304050-dancing-party-delft-2/",
+   "source": "Uit Delft",
+   "reason": "не хватило места в выпуске",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Kerstconcert",
+   "url": "https://uitdelft.com/event/kerstconcert-2/",
+   "source": "Uit Delft",
+   "reason": "не хватило места в выпуске",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Lessons and Carols | Oud-Katholieke Kerk",
+   "url": "https://uitdelft.com/event/lessons-and-carols-oud-katholieke-kerk/",
+   "source": "Uit Delft",
+   "reason": "не хватило места в выпуске",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Concert | ISO Trio | Gratis entree/Free entrance",
+   "url": "https://uitdelft.com/event/concert-iso-trio-gratis-entree-free-entrance/",
+   "source": "Uit Delft",
+   "reason": "не хватило места в выпуске",
+   "date": "2026-12-20"
+  }
+ ],
+ "events": [
+  {
+   "title": "Shopping Night и конкурс витрин",
+   "when": "пт 18 дек, 17:00–21:00",
+   "where": "центр Делфта",
+   "price": "",
+   "summary": "Вечерний шопинг перед праздниками в центре, можно голосовать за лучшую витрину.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2329537019/shopping-night-etalagewedstrijd-delft",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Delft Light Run: бег с silent disco",
+   "when": "пт 18 дек, 17:00–22:00",
+   "where": "центр Делфта и Delftse Hout",
+   "price": "",
+   "summary": "Маршрут по центру и Delftse Hout в светящихся наушниках silent disco, впереди диджей с живым сетом.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3458912728/delft-light-run",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Рождественский концерт Tourdion Delft",
+   "when": "пт 18 дек, 17:00 и 19:30",
+   "where": "Lutherse Kerk",
+   "price": "бесплатно",
+   "summary": "Камерный хор Tourdion, барочный ансамбль Archipel и дети школы Widar; вход свободный, пожертвования после.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3798615554/o-kerstnacht-familiekerstconcert-van-tourdion-bij-zwaan",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Бах: Рождественская оратория",
+   "when": "пт 18 дек, 20:00",
+   "where": "Nieuwe Kerk",
+   "price": "€53",
+   "summary": "Bachkoor Holland и B'Rock Orchestra исполняют Weihnachtsoratorium Баха.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/53822514/weihnachtsoratorium-door-bachkoor-holland",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Latin Dance Night: сальса и бачата",
+   "when": "пт 18 дек, 20:00",
+   "where": "Cultuurlab Delft",
+   "price": "€8,50 до 20:00, потом €12,50",
+   "summary": "Латиноамериканские танцы: сальса, бачата, меренге и кизомба для начинающих и опытных.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1342621026/latin-in-the-city-9",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Рождественская музыкальная пабквиз",
+   "when": "пт 18 дек, 20:00–23:00",
+   "where": "HAL015",
+   "price": "",
+   "summary": "Музыкальная викторина о рождественских хитах от Wham! до André Hazes.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3294237963/kerst-pub-quiz",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Rob Urgert и Joep van Deudekom: Grote Oudejaars Kwis 2026",
+   "when": "пт 18 дек, 20:15",
+   "where": "Theater de Veste",
+   "price": "€27,50 (CJP €25,50)",
+   "summary": "Большая новогодняя викторина с Робом Урхертом и Йопом ван Дёдекомом.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/62898478/rob-urgert-joep-van-deudekom-de-grote-oudejaars-kwis-2026",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Воскресный утренний концерт: Daniel Rowland, Maja Bogdanovic, Anna Fedorova",
+   "when": "вс 20 дек, 11:30",
+   "where": "Theater de Veste",
+   "price": "",
+   "summary": "Камерный концерт классической музыки в Theater de Veste.",
+   "url": "https://uitdelft.com/event/zondagochtendconcert-daniel-rowland-maja-bogdanovic-anna-fedorova/",
+   "date": "2026-12-20"
+  }
+ ]
+}
