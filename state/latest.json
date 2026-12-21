@@ -1,202 +1,102 @@
 {
  "version": 1,
- "date": "2026-12-20",
- "title": "Делфт · воскресенье, 20 декабря",
- "published": "2026-12-20T07:30:54.846268+01:00",
- "news": [],
+ "date": "2026-12-21",
+ "title": "Делфт · понедельник, 21 декабря",
+ "published": "2026-12-21T07:30:51.889050+01:00",
+ "news": [
+  {
+   "title": "Рождественского трамвая Sky Radio в Делфте в этом году не будет",
+   "summary": "Любимый многими жителями рождественский трамвай Sky Radio в этом году в Делфте не проедет.",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111950/de-kersttram-van-sky-radio",
+   "source": "Delft op Zondag",
+   "level": "interesting"
+  }
+ ],
  "maybe": [],
  "skipped": [
   {
-   "title": "Fortuna сыграла вничью во Фрисландии",
-   "original": "Fortuna komt in Friesland niet verder dan een gelijkspel",
-   "url": "https://www.delftopzondag.nl/nieuws/sport/111942/fortuna-komt-in-friesland-niet-verder-dan-een-gelijkspel",
+   "title": "Flatstyle возвращается на Markt",
+   "original": "Flatstyle Delft keert in januari 2027 terug op de Markt!",
+   "url": "https://www.delftopzondag.nl/nieuws/sport/111954/flatstyle-delft-keert-in-januari-2027-terug-op-de-markt-",
    "source": "Delft op Zondag",
-   "reason": "спортивный клуб",
+   "reason": "анонс мероприятия не в ближайшие дни",
    "flagged": false,
-   "category": "club"
+   "announce": true
   },
   {
-   "title": "SeniorWeb Delft: итоги года",
-   "original": "SeniorWeb Delft: terugblik en vooruitblik",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111983/seniorweb-delft-terugblik-en-vooruitblik",
+   "title": "Совет перейти на зимние шины до Нового года",
+   "original": "“Stap voor nieuwjaar over op winterbanden”",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111938/-stap-voor-nieuwjaar-over-op-winterbanden-",
    "source": "Delft op Zondag",
-   "reason": "новости ассоциации",
+   "reason": "общий совет, не новость",
    "flagged": false,
-   "category": "club"
+   "category": "other"
   },
   {
-   "title": "Рассылка Odensehuis De Linde",
-   "original": "Nieuwsbrief januari – Odensehuis De Linde Delft",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111982/nieuwsbrief-januari-odensehuis-de-linde-delft",
+   "title": "Boulderцентр Delfts Bleau дольше открыт на каникулах",
+   "original": "Bouldercentrum Delfts Bleau extra lang open tijdens de kerstvakantie",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111939/bouldercentrum-delfts-bleau-extra-lang-open-tijdens-de-kerstv",
    "source": "Delft op Zondag",
-   "reason": "рассылка организации",
+   "reason": "реклама заведения",
    "flagged": false,
-   "category": "club"
+   "category": "pr"
   },
   {
-   "title": "TU Delft готовит тендер на обслуживание кампуса",
-   "original": "TU Delft bereidt aanbesteding voor campusgebouwen voor",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111981/tu-delft-bereidt-aanbesteding-voor-campusgebouwen-voor",
-   "source": "Delft op Zondag",
-   "reason": "внутренние дела TU Delft",
-   "flagged": false,
-   "category": "tu_internal"
-  },
-  {
-   "title": "Midden-Delfland подписала жилищные соглашения на 2027 год",
-   "original": "Gemeente Midden-Delfland tekent prestatieafspraken wonen 2027",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111980/gemeente-midden-delfland-tekent-prestatieafspraken-wonen-2027",
-   "source": "Delft op Zondag",
-   "reason": "не в Делфте",
-   "flagged": false,
-   "category": "not_delft"
-  },
-  {
-   "title": "Björnd Makelaardij помогает найти жильё после развода",
-   "original": "Een nieuw thuis na een scheiding? Björnd Makelaardij helpt je op weg",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111979/een-nieuw-thuis-na-een-scheiding-bjornd-makelaardij-helpt-je-",
+   "title": "Скидки Zeeuw & Zeeuw в последнее воскресенье года",
+   "original": "Scherpe deals bij Zeeuw & Zeeuw op de laatste zondag van 2026!",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111987/scherpe-deals-bij-zeeuw-zeeuw-op-de-laatste-zondag-van-2026-",
    "source": "Delft op Zondag",
    "reason": "реклама",
    "flagged": false,
    "category": "ad"
   },
   {
-   "title": "Storebox DOS Delft на Spoorsingel",
-   "original": "Storebox DOS Delft: praktische ruimte, gewoon om de hoek",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111978/storebox-dos-delft-praktische-ruimte-gewoon-om-de-hoek",
+   "title": "Делфт исследует, как район переживёт долгое отключение электричества",
+   "original": "Delft onderzoekt hoe een wijk blijft draaien tijdens grote stroomuitval",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111955/delft-onderzoekt-hoe-een-wijk-blijft-draaien-tijdens-grote-st",
    "source": "Delft op Zondag",
-   "reason": "реклама",
+   "reason": "уже публиковали",
    "flagged": false,
-   "category": "ad"
+   "category": "already_published"
   },
   {
-   "title": "Развод: Novum Mediation Delft",
-   "original": "Scheiden regel je samen",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111977/scheiden-regel-je-samen",
+   "title": "Делфт исследует, как район переживёт долгое отключение электричества",
+   "original": "Delft onderzoekt hoe een wijk blijft draaien tijdens grote stroomuitval",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111955/delft-onderzoekt-hoe-een-wijk-blijft-draaien-tijdens-grote-stroomuitval",
    "source": "Delft op Zondag",
-   "reason": "реклама",
+   "reason": "дубликат",
    "flagged": false,
-   "category": "ad"
+   "category": "duplicate"
   },
   {
-   "title": "Бесплатная оценка монет, марок и украшений",
-   "original": "Gratis taxatie van uw munten, postzegels, gouden en zilveren sieraden, kunst, antiek etc.",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111976/gratis-taxatie-van-uw-munten-postzegels-gouden-en-zilveren-si",
+   "title": "Диджей Qmusic подарил De Jessehof новое пианино",
+   "original": "Qmusic-DJ Joost Swinkels verrast De Jessehof met nieuwe piano",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111948/qmusic-dj-joost-swinkels-verrast-de-jessehof-met-nieuwe-piano",
    "source": "Delft op Zondag",
-   "reason": "реклама",
-   "flagged": false,
-   "category": "ad"
-  },
-  {
-   "title": "Развод: что если дом нельзя выкупить",
-   "original": "Scheiden: wat als het huis niet overgenomen kan worden?",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111975/scheiden-wat-als-het-huis-niet-overgenomen-kan-worden-",
-   "source": "Delft op Zondag",
-   "reason": "рекламная статья",
-   "flagged": false,
-   "category": "ad"
-  },
-  {
-   "title": "Первый в стране клуб кроки­ноля находится в Делфте",
-   "original": "’s Lands eerste crokinoleclub bevindt zich in Delft: ‘Gezelligheid kent geen verliezers’",
-   "url": "https://www.omroepdelft.nl/delft/vrijenban/s-lands-eerste-crokinoleclub-bevindt-zich-in-delft-gezelligheid-kent-geen-verliezers/",
-   "source": "Omroep Delft",
-   "reason": "очерк о клубе",
+   "reason": "добрая история, не городское событие",
    "flagged": false,
    "category": "feature"
   },
   {
-   "title": "Итоги 2026 года от редакции Delta",
-   "original": "Jaaroverzicht 2026: deze verhalen kiest de redactie",
-   "url": "https://delta.tudelft.nl/article/jaaroverzicht-2026-deze-verhalen-kiest-de-redactie",
-   "source": "Delta (TU Delft)",
-   "reason": "обзор редакции TU Delft",
-   "flagged": false,
-   "category": "tu_internal"
-  },
-  {
-   "title": "Dubbel Delft 19/12",
-   "original": "Dubbel Delft 19/12",
-   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111965/dubbel-delft-19-12",
+   "title": "Автошкола Yello и RODI",
+   "original": "Verkeersschool Yello voelt zich al meer dan 20 jaar thuis bij RODI!",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111973/verkeersschool-yello-voelt-zich-al-meer-dan-20-jaar-thuis-bij",
    "source": "Delft op Zondag",
-   "reason": "фоторубрика",
+   "reason": "реклама",
    "flagged": false,
-   "category": "feature"
+   "category": "pr"
   },
   {
-   "title": "Владелец супермаркета Plus на Tanthoflaan хочет помогать району",
-   "original": "Westafette: supermarkteigenaar Akhshid Zia wil echt iets betekenen voor de buurt",
-   "url": "https://www.omroepdelft.nl/delft/tanthof-west/westafette-supermarkteigenaar-akhshid-zia-wil-echt-iets-betekenen-voor-de-buurt/",
-   "source": "Omroep Delft",
-   "reason": "портрет, очерк",
+   "title": "Больница Reinier de Graaf получила топ-клиническое признание",
+   "original": "Reinier de Graaf ziekenhuis ontvangt topklinische erkenning",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111966/reinier-de-graaf-ziekenhuis-ontvangt-topklinische-erkenning",
+   "source": "Delft op Zondag",
+   "reason": "пресс-релиз организации",
    "flagged": false,
-   "category": "feature"
+   "category": "pr"
   }
  ],
  "skipped_events": [
-  {
-   "title": "Kerst op Kinderboerderij Tanthof – Delft",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1483924350/kerst-op-de-boerderij",
-   "source": "In Delft",
-   "reason": "детское",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Christmas Edition Jazz on Sunday Brunch",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2038677793/jazz-on-sunday-brunch-christmas-edition-bij-van-der-valk-hotel-delft-a4",
-   "source": "In Delft",
-   "reason": "платный бранч в заведении",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Kinderkersttrein en Kerstman – Kerst in Delft",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3630203781/kinderkerstmiddag",
-   "source": "In Delft",
-   "reason": "детское",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Jazz Concert | ISO Trio",
-   "url": "https://uitdelft.com/event/jazz-concert-iso-trio/",
-   "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Live Muziek met Dream Flight to Antarctica",
-   "url": "https://uitdelft.com/event/live-muziek-met-dream-flight-to-antarctica/",
-   "source": "Uit Delft",
-   "reason": "бар, местная группа",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Rocky Ritmo Gang",
-   "url": "https://uitdelft.com/event/rocky-ritmo-gang/",
-   "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Sunday Sounds- Out of The box Christmas edition",
-   "url": "https://uitdelft.com/event/sunday-sounds-out-of-the-box-christmas-edition-2/",
-   "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Sunday Sounds- Out of The box /Christmas edition",
-   "url": "https://uitdelft.com/event/sunday-sounds-out-of-the-box-christmas-edition/",
-   "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Talentory",
-   "url": "https://uitdelft.com/event/talentory/",
-   "source": "Uit Delft",
-   "reason": "дубликат",
-   "date": "2026-12-20"
-  },
   {
    "title": "Kerst Escaperoom",
    "url": "https://uitdelft.com/event/kerst-escaperoom/",
@@ -215,21 +115,14 @@
    "title": "Creatief Atelier",
    "url": "https://uitdelft.com/event/creatief-atelier/",
    "source": "Uit Delft",
-   "reason": "рутина, кружок",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Jamsession @ Bebop",
-   "url": "https://uitdelft.com/event/jamsession-bebop-4/",
-   "source": "Uit Delft",
-   "reason": "джем-сейшн в баре",
+   "reason": "регулярный кружок",
    "date": "2026-12-22"
   },
   {
    "title": "Kerst Karaoke",
    "url": "https://uitdelft.com/event/kerst-karaoke/",
    "source": "Uit Delft",
-   "reason": "рутина в библиотеке",
+   "reason": "библиотечная мелочь, семейное",
    "date": "2026-12-22"
   },
   {
@@ -259,80 +152,42 @@
    "source": "Uit Delft",
    "reason": "детское",
    "date": "2026-12-23"
+  },
+  {
+   "title": "Peutervoorlezen+",
+   "url": "https://uitdelft.com/event/peutervoorlezen-5/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-24"
   }
  ],
  "events": [
   {
-   "title": "Воскресный утренний концерт: Daniel Rowland, Maja Bogdanovic и Anna Fedorova",
-   "when": "вс 20 дек, 11:30",
-   "where": "Theater de Veste",
-   "price": "€23,50",
-   "summary": "Камерный воскресный концерт с тремя известными музыкантами.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2763530438/daniel-rowland-maja-bogdanovic-anna-fedorova-zondagochtendconcert",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Рождественский концерт вокального ансамбля No Quartet",
-   "when": "вс 20 дек, 14:00",
-   "where": "‘T Woudt (церковь Woudtse kerk)",
-   "price": "",
-   "summary": "Рождественский концерт вокального ансамбля No Quartet от Stichting Vrienden van de Woudtse kerk.",
-   "url": "https://www.delftopzondag.nl/agenda/2026/12/20/kerstconcert-in-t-woudt-met-no-quartet-op-zondagmiddag-20-december-111883",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Talentory — творческий рынок квир-мастеров",
-   "when": "вс 20 дек, 14:00–18:00",
-   "where": "Cultuurlab",
+   "title": "Бесплатный каток на Van Foreestplein",
+   "when": "пн 21 – ср 23 дек",
+   "where": "Van Foreestplein, Kuijperwijk",
    "price": "бесплатно",
-   "summary": "Рынок иллюстраций, керамики, украшений и изделий ручной работы.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3315105596/talentory-creatieve-markt-1",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Рождественский матине Rocky Ritmo Gang",
-   "when": "вс 20 дек, 15:00",
-   "where": "Café De Waag",
-   "price": "бесплатно",
-   "summary": "Блюз- и рок-классика 70–80-х в исполнении Rocky Ritmo Gang.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2356561877/rocky-ritmo-gang-live",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Out of the Box — рок-н-ролльный рождественский концерт",
-   "when": "вс 20 дек, 15:30",
-   "where": "Koepoortplaats 3",
-   "price": "бесплатно",
-   "summary": "Бесплатный концерт рок-н-ролла в рождественской атмосфере (Sunday Sounds).",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/577295138/sunday-sounds-christmas-edition",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Джазовый концерт ISO Trio",
-   "when": "вс 20 дек, 15:30",
-   "where": "Jazzcafé Bebop",
-   "price": "бесплатно",
-   "summary": "Живой джаз в Jazzcafé Bebop, вход свободный.",
-   "url": "https://uitdelft.com/event/concert-iso-trio-gratis-entree-free-entrance/",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Frozen Foreest",
-   "when": "21–23 дек",
-   "where": "Van Foreestplein",
-   "price": "",
-   "summary": "Зимнее мероприятие на площади Van Foreestplein в течение трёх дней.",
-   "url": "https://uitdelft.com/event/frozen-foreest/",
+   "summary": "С 21 по 23 декабря на площади Van Foreestplein в районе Kuijperwijk будет работать каток, вход свободный.",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/111952/vanaf-volgende-week-schaatsen-op-het-van-foreestplein-in-delft",
    "date": "2026-12-21"
   },
   {
-   "title": "Однодневный курс Advanced Space Exploration",
-   "when": "пн 21 дек",
-   "where": "YES!Delft",
-   "price": "",
-   "summary": "Очный однодневный курс по освоению космоса.",
-   "url": "https://uitdelft.com/event/on-site-advanced-space-exploration-1-day-course-at-yesdelft/",
+   "title": "Blue Christmas в Nieuwe Kerk",
+   "when": "пн 21 дек, 19:00",
+   "where": "Nieuwe Kerk",
+   "price": "бесплатно",
+   "summary": "Сдержанный вечер с музыкой, историями и тишиной для тех, кто переживает утрату и грусть в праздники.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3198655866/delft-blue-christmas-in-de-nieuwe-kerk",
    "date": "2026-12-21"
+  },
+  {
+   "title": "Джем-сейшн в Bebop",
+   "when": "вт 22 дек",
+   "where": "Jazz Café De Bebop",
+   "price": "",
+   "summary": "Открытая джазовая джем-сессия в джаз-кафе.",
+   "url": "https://uitdelft.com/event/jamsession-bebop-4/",
+   "date": "2026-12-22"
   }
  ]
 }
