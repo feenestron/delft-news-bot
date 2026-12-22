@@ -1,0 +1,114 @@
+{
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Делфт · вторник, 22 декабря",
+ "published": "2026-12-22T07:31:13.748132+01:00",
+ "news": [
+  {
+   "title": "112-обзор выходных: упавший велосипедист, сгоревший скутер, «машина в воде» оказалась фонариком",
+   "summary": "18 декабря на Gerard van Loonstraat велосипедист получил травмы при падении и был доставлен в больницу. В воскресенье на Engelsestraat полностью сгорел скутер; в Den Hoorn сообщение о машине в воде оказалось ложной тревогой — это был фонарик.",
+   "url": "https://www.omroepdelft.nl/delft/112-weekendoverzicht-fietser-gewond-na-val-scooterbrand-en-voertuig-te-water-blijkt-lampion/",
+   "source": "Omroep Delft",
+   "level": "must"
+  },
+  {
+   "title": "Собачий выгул De Roedel должен покинуть поле на Jan de Oudeweg до мая 2027",
+   "summary": "Гемеенте решила изменить назначение травяного поля на Jan de Oudeweg в Wippolder, поэтому служба выгула собак De Roedel с мая 2027 года не сможет им пользоваться. Владелица ищет новое место.",
+   "url": "https://www.omroepdelft.nl/delft/hondenuitlaatdienst-de-roedel-moet-definitief-weg-maar-krijgt-uitstel-tot-mei-2027/",
+   "source": "Omroep Delft",
+   "level": "interesting"
+  }
+ ],
+ "maybe": [],
+ "skipped": [
+  {
+   "title": "Автомобилист после апелляции получил 120 часов работ за аварию на Wateringseweg",
+   "original": "Automobilist mag na hoger beroep blijven rijden na zwaar ongeluk met bromfietser op Wateringseweg",
+   "url": "https://www.omroepdelft.nl/delft/automobilist-mag-na-hoger-beroep-blijven-rijden-na-zwaar-ongeluk-met-bromfietser-op-wateringseweg/",
+   "source": "Omroep Delft",
+   "reason": "судебное решение по частному делу, без влияния на жителей",
+   "flagged": false,
+   "category": "other"
+  },
+  {
+   "title": "Студент Том (18) живёт в крошечной комнате с видом на Markt",
+   "original": "Tom (18) woont in heel kleine kamer, maar met uitzicht om jaloers op te zijn",
+   "url": "https://www.omroepdelft.nl/delft/binnenstad/tom-18-woont-in-heel-kleine-kamer-maar-met-uitzicht-om-jaloers-op-te-zijn/",
+   "source": "Omroep Delft",
+   "reason": "очерк о людях",
+   "flagged": false,
+   "category": "feature"
+  }
+ ],
+ "skipped_events": [
+  {
+   "title": "Techniekstudio: Experimenteren met Kunst",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1506979226/techniekstudio-experimenteren-met-kunst",
+   "source": "In Delft",
+   "reason": "детское",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Creatief Atelier",
+   "url": "https://uitdelft.com/event/creatief-atelier/",
+   "source": "Uit Delft",
+   "reason": "рутина, мастерская в библиотеке",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Peutervoorlezen+",
+   "url": "https://uitdelft.com/event/peutervoorlezen-4/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Boekstart Ochtend",
+   "url": "https://uitdelft.com/event/boekstart-ochtend/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Peutervoorlezen met de Boekstart Coach",
+   "url": "https://uitdelft.com/event/peutervoorlezen-met-de-boekstart-coach/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Winterse Kinderfilms",
+   "url": "https://uitdelft.com/event/winterse-kinderfilms/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Peutervoorlezen+",
+   "url": "https://uitdelft.com/event/peutervoorlezen-5/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-24"
+  }
+ ],
+ "events": [
+  {
+   "title": "Рождественское караоке",
+   "when": "вт 22 дек, 15:00",
+   "where": "Dok Tanthof",
+   "price": "",
+   "summary": "Рождественское караоке в библиотеке Dok Tanthof.",
+   "url": "https://uitdelft.com/event/kerst-karaoke/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Вечерняя медитация по вторникам: покой и mindfulness",
+   "when": "по вторникам, 19:30–21:00, до 26 янв.",
+   "where": "Delft",
+   "price": "€25",
+   "summary": "Еженедельные вечерние занятия медитацией и mindfulness в небольшой группе, с 22 декабря по 26 января.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3376879041/wekelijkse-meditatie-tuesday-chill",
+   "date": "2026-12-22"
+  }
+ ]
+}
