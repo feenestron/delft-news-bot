@@ -1,0 +1,114 @@
+{
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Делфт · среда, 23 декабря",
+ "published": "2026-12-23T07:30:57.033808+01:00",
+ "news": [
+  {
+   "title": "Трамвай 1 снова ходит как обычно, но в феврале 2027 будет объезд",
+   "summary": "С 21 декабря работы на Papsouwselaan завершены, трамвай 1 идёт напрямую к Westlandsweg и Krakeelpolderweg. В феврале 2027 из-за ремонта путей и остановок будет объезд через Delftweg в Рейсвейке; детали HTM пока не объявила.",
+   "url": "https://www.omroepdelft.nl/delft/voorhof/werkzaamheden-tram-1-voor-nu-afgerond-vanaf-februari-2027-tijdelijke-omleiding/",
+   "source": "Omroep Delft",
+   "level": "must"
+  },
+  {
+   "title": "Ещё одно столкновение на N470 у Kruithuisplein: один пострадавший",
+   "summary": "22 декабря около 12:30 на N470 у Kruithuisplein столкнулись легковушка и фургон, один человек ранен. Причина аварии неизвестна.",
+   "url": "https://www.omroepdelft.nl/verkeer/weer-een-botsing-op-n470-een-persoon-raakte-gewond/",
+   "source": "Omroep Delft",
+   "level": "must"
+  },
+  {
+   "title": "Муниципальные «огненные наборы» Vuurtje met je Buurtje раскуплены",
+   "summary": "Гемеенте больше не принимает заявки на безопасные наборы для фейерверка «Vuurtje met je Buurtje» — из-за большого спроса они закончились.",
+   "url": "https://www.omroepdelft.nl/delft/vuurtje-met-je-buurtje-gemeentelijke-vuurpakketten-uitverkocht/",
+   "source": "Omroep Delft",
+   "level": "interesting"
+  },
+  {
+   "title": "Засушливое лето обойдётся Делфту в сумму до 2 млн евро",
+   "summary": "Гемеенте оценивает ущерб от засухи 2026 года в 500 тыс.–2 млн евро: пострадали в основном молодые деревья и растения, а также мостовые и канализация. Будут изучать удержание дождевой воды.",
+   "url": "https://www.omroepdelft.nl/delft/droge-zomer-kan-delft-tot-2-miljoen-euro-kosten-vooral-jonge-bomen-en-planten-de-pineut/",
+   "source": "Omroep Delft",
+   "level": "interesting"
+  }
+ ],
+ "maybe": [],
+ "skipped": [
+  {
+   "title": "Делфтские музыканты Stips и van Dijk получили премию за вклад в музыку",
+   "original": "Delftse muzikanten Robert Jan Stips en Michel van Dijk winnen oeuvreprijs: ‘Ik heb altijd mijn eigen ding gedaan’",
+   "url": "https://www.omroepdelft.nl/delft/delftse-muzikanten-robert-jan-stips-en-michel-van-dijk-winnen-oeuvreprijs-ik-heb-altijd-mijn-eigen-ding-gedaan/",
+   "source": "Omroep Delft",
+   "reason": "награда вручена в Рейсвейке, не новость города",
+   "flagged": false,
+   "category": "not_delft"
+  },
+  {
+   "title": "Фотоотчёт о вручении Lifetime Achievement Oeuvre Awards",
+   "original": "Door de lens van Koos: uitreiking Lifetime Achievement Oeuvre Awards",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/112005/door-de-lens-van-koos-uitreiking-lifetime-achievement-oeuvre-",
+   "source": "Delft op Zondag",
+   "reason": "не в Делфте, фоторепортаж",
+   "flagged": false,
+   "category": "not_delft"
+  },
+  {
+   "title": "Фотоотчёт о вручении Lifetime Achievement Oeuvre Awards",
+   "original": "Door de lens van Koos: uitreiking Lifetime Achievement Oeuvre Awards",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/112005/door-de-lens-van-koos-uitreiking-lifetime-achievement-oeuvre-awards",
+   "source": "Delft op Zondag",
+   "reason": "дубликат",
+   "flagged": false,
+   "category": "duplicate"
+  }
+ ],
+ "skipped_events": [
+  {
+   "title": "Maas theater en dans & Acteursgroep WUNDERBAUM - EN NOU GAAN WE EVEN HELEMAAL UIT ONZE PLAAT (een topshow) (6+)",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1253458410/maas-theater-en-dans-huisje-boompje-beestje-6",
+   "source": "In Delft",
+   "reason": "детское (6+)",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Boekstart Ochtend",
+   "url": "https://uitdelft.com/event/boekstart-ochtend/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Peutervoorlezen met de Boekstart Coach",
+   "url": "https://uitdelft.com/event/peutervoorlezen-met-de-boekstart-coach/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Winterse Kinderfilms",
+   "url": "https://uitdelft.com/event/winterse-kinderfilms/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Peutervoorlezen+",
+   "url": "https://uitdelft.com/event/peutervoorlezen-5/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-24"
+  }
+ ],
+ "events": [
+  {
+   "title": "Зимняя ярмарка Fantastisch Frozen Foreest на Van Foreestplein",
+   "when": "до 23 дек.",
+   "where": "Van Foreestplein, Voordijkshoorn",
+   "price": "",
+   "summary": "Каток, мастер-классы и палатки; приходят Микки Маус и Эльза.",
+   "url": "https://www.omroepdelft.nl/delft/voordijkshoorn/delftse-kerstmarkt-frozen-foreest-terug-in-de-voordijkshoorn/",
+   "date": "2026-12-23"
+  }
+ ]
+}

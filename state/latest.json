@@ -1,20 +1,34 @@
 {
  "version": 1,
- "date": "2026-12-22",
- "title": "Делфт · вторник, 22 декабря",
- "published": "2026-12-22T07:31:13.748132+01:00",
+ "date": "2026-12-23",
+ "title": "Делфт · среда, 23 декабря",
+ "published": "2026-12-23T07:30:57.033808+01:00",
  "news": [
   {
-   "title": "112-обзор выходных: упавший велосипедист, сгоревший скутер, «машина в воде» оказалась фонариком",
-   "summary": "18 декабря на Gerard van Loonstraat велосипедист получил травмы при падении и был доставлен в больницу. В воскресенье на Engelsestraat полностью сгорел скутер; в Den Hoorn сообщение о машине в воде оказалось ложной тревогой — это был фонарик.",
-   "url": "https://www.omroepdelft.nl/delft/112-weekendoverzicht-fietser-gewond-na-val-scooterbrand-en-voertuig-te-water-blijkt-lampion/",
+   "title": "Трамвай 1 снова ходит как обычно, но в феврале 2027 будет объезд",
+   "summary": "С 21 декабря работы на Papsouwselaan завершены, трамвай 1 идёт напрямую к Westlandsweg и Krakeelpolderweg. В феврале 2027 из-за ремонта путей и остановок будет объезд через Delftweg в Рейсвейке; детали HTM пока не объявила.",
+   "url": "https://www.omroepdelft.nl/delft/voorhof/werkzaamheden-tram-1-voor-nu-afgerond-vanaf-februari-2027-tijdelijke-omleiding/",
    "source": "Omroep Delft",
    "level": "must"
   },
   {
-   "title": "Собачий выгул De Roedel должен покинуть поле на Jan de Oudeweg до мая 2027",
-   "summary": "Гемеенте решила изменить назначение травяного поля на Jan de Oudeweg в Wippolder, поэтому служба выгула собак De Roedel с мая 2027 года не сможет им пользоваться. Владелица ищет новое место.",
-   "url": "https://www.omroepdelft.nl/delft/hondenuitlaatdienst-de-roedel-moet-definitief-weg-maar-krijgt-uitstel-tot-mei-2027/",
+   "title": "Ещё одно столкновение на N470 у Kruithuisplein: один пострадавший",
+   "summary": "22 декабря около 12:30 на N470 у Kruithuisplein столкнулись легковушка и фургон, один человек ранен. Причина аварии неизвестна.",
+   "url": "https://www.omroepdelft.nl/verkeer/weer-een-botsing-op-n470-een-persoon-raakte-gewond/",
+   "source": "Omroep Delft",
+   "level": "must"
+  },
+  {
+   "title": "Муниципальные «огненные наборы» Vuurtje met je Buurtje раскуплены",
+   "summary": "Гемеенте больше не принимает заявки на безопасные наборы для фейерверка «Vuurtje met je Buurtje» — из-за большого спроса они закончились.",
+   "url": "https://www.omroepdelft.nl/delft/vuurtje-met-je-buurtje-gemeentelijke-vuurpakketten-uitverkocht/",
+   "source": "Omroep Delft",
+   "level": "interesting"
+  },
+  {
+   "title": "Засушливое лето обойдётся Делфту в сумму до 2 млн евро",
+   "summary": "Гемеенте оценивает ущерб от засухи 2026 года в 500 тыс.–2 млн евро: пострадали в основном молодые деревья и растения, а также мостовые и канализация. Будут изучать удержание дождевой воды.",
+   "url": "https://www.omroepdelft.nl/delft/droge-zomer-kan-delft-tot-2-miljoen-euro-kosten-vooral-jonge-bomen-en-planten-de-pineut/",
    "source": "Omroep Delft",
    "level": "interesting"
   }
@@ -22,45 +36,40 @@
  "maybe": [],
  "skipped": [
   {
-   "title": "Автомобилист после апелляции получил 120 часов работ за аварию на Wateringseweg",
-   "original": "Automobilist mag na hoger beroep blijven rijden na zwaar ongeluk met bromfietser op Wateringseweg",
-   "url": "https://www.omroepdelft.nl/delft/automobilist-mag-na-hoger-beroep-blijven-rijden-na-zwaar-ongeluk-met-bromfietser-op-wateringseweg/",
+   "title": "Делфтские музыканты Stips и van Dijk получили премию за вклад в музыку",
+   "original": "Delftse muzikanten Robert Jan Stips en Michel van Dijk winnen oeuvreprijs: ‘Ik heb altijd mijn eigen ding gedaan’",
+   "url": "https://www.omroepdelft.nl/delft/delftse-muzikanten-robert-jan-stips-en-michel-van-dijk-winnen-oeuvreprijs-ik-heb-altijd-mijn-eigen-ding-gedaan/",
    "source": "Omroep Delft",
-   "reason": "судебное решение по частному делу, без влияния на жителей",
+   "reason": "награда вручена в Рейсвейке, не новость города",
    "flagged": false,
-   "category": "other"
+   "category": "not_delft"
   },
   {
-   "title": "Студент Том (18) живёт в крошечной комнате с видом на Markt",
-   "original": "Tom (18) woont in heel kleine kamer, maar met uitzicht om jaloers op te zijn",
-   "url": "https://www.omroepdelft.nl/delft/binnenstad/tom-18-woont-in-heel-kleine-kamer-maar-met-uitzicht-om-jaloers-op-te-zijn/",
-   "source": "Omroep Delft",
-   "reason": "очерк о людях",
+   "title": "Фотоотчёт о вручении Lifetime Achievement Oeuvre Awards",
+   "original": "Door de lens van Koos: uitreiking Lifetime Achievement Oeuvre Awards",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/112005/door-de-lens-van-koos-uitreiking-lifetime-achievement-oeuvre-",
+   "source": "Delft op Zondag",
+   "reason": "не в Делфте, фоторепортаж",
    "flagged": false,
-   "category": "feature"
+   "category": "not_delft"
+  },
+  {
+   "title": "Фотоотчёт о вручении Lifetime Achievement Oeuvre Awards",
+   "original": "Door de lens van Koos: uitreiking Lifetime Achievement Oeuvre Awards",
+   "url": "https://www.delftopzondag.nl/nieuws/algemeen/112005/door-de-lens-van-koos-uitreiking-lifetime-achievement-oeuvre-awards",
+   "source": "Delft op Zondag",
+   "reason": "дубликат",
+   "flagged": false,
+   "category": "duplicate"
   }
  ],
  "skipped_events": [
   {
-   "title": "Techniekstudio: Experimenteren met Kunst",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1506979226/techniekstudio-experimenteren-met-kunst",
+   "title": "Maas theater en dans & Acteursgroep WUNDERBAUM - EN NOU GAAN WE EVEN HELEMAAL UIT ONZE PLAAT (een topshow) (6+)",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1253458410/maas-theater-en-dans-huisje-boompje-beestje-6",
    "source": "In Delft",
-   "reason": "детское",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Creatief Atelier",
-   "url": "https://uitdelft.com/event/creatief-atelier/",
-   "source": "Uit Delft",
-   "reason": "рутина, мастерская в библиотеке",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Peutervoorlezen+",
-   "url": "https://uitdelft.com/event/peutervoorlezen-4/",
-   "source": "Uit Delft",
-   "reason": "детское",
-   "date": "2026-12-22"
+   "reason": "детское (6+)",
+   "date": "2026-12-23"
   },
   {
    "title": "Boekstart Ochtend",
@@ -93,22 +102,13 @@
  ],
  "events": [
   {
-   "title": "Рождественское караоке",
-   "when": "вт 22 дек, 15:00",
-   "where": "Dok Tanthof",
+   "title": "Зимняя ярмарка Fantastisch Frozen Foreest на Van Foreestplein",
+   "when": "до 23 дек.",
+   "where": "Van Foreestplein, Voordijkshoorn",
    "price": "",
-   "summary": "Рождественское караоке в библиотеке Dok Tanthof.",
-   "url": "https://uitdelft.com/event/kerst-karaoke/",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Вечерняя медитация по вторникам: покой и mindfulness",
-   "when": "по вторникам, 19:30–21:00, до 26 янв.",
-   "where": "Delft",
-   "price": "€25",
-   "summary": "Еженедельные вечерние занятия медитацией и mindfulness в небольшой группе, с 22 декабря по 26 января.",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3376879041/wekelijkse-meditatie-tuesday-chill",
-   "date": "2026-12-22"
+   "summary": "Каток, мастер-классы и палатки; приходят Микки Маус и Эльза.",
+   "url": "https://www.omroepdelft.nl/delft/voordijkshoorn/delftse-kerstmarkt-frozen-foreest-terug-in-de-voordijkshoorn/",
+   "date": "2026-12-23"
   }
  ]
 }
