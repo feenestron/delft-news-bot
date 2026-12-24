@@ -1,0 +1,289 @@
+{
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "Делфт · четверг, 24 декабря",
+ "published": "2026-12-24T07:30:52.184304+01:00",
+ "news": [
+  {
+   "title": "Рождественские ёлки: сдача с 28 декабря по 15 января",
+   "summary": "Ёлку можно сдать с понедельника 28 декабря по пятницу 15 января. Также 2 января её можно сдать в двух разных пунктах.",
+   "url": "https://www.delft.nl/kerstboom-aanbieden-inleveren",
+   "source": "Gemeente Delft",
+   "level": "must"
+  },
+  {
+   "title": "Праздничные часы работы гемеенте, DOK и milieustraat в Делфте",
+   "summary": "Stadskantoor закрыт 25 декабря и 1 января; 24 и 31 декабря гемеенте закрывается в 15:00, с 4 января работает с 08:30. Субботний рынок 26 декабря отменён. DOK и milieustraat на Voltaweg закрыты 25, 26 декабря и 1 января; 31 декабря milieustraat открыта 08:00–16:00.",
+   "url": "https://www.omroepdelft.nl/delft/gewijzigde-openingstijden-delftse-organisaties-tijdens-de-feestdagen/",
+   "source": "Omroep Delft",
+   "level": "must"
+  }
+ ],
+ "maybe": [],
+ "skipped": [
+  {
+   "title": "Делфтец задержан после преследования и взрыва у дома бывшей девушки",
+   "original": "Van voetballer in de tropen naar bajesklant: Delftse Nino zit vast na stalking en explosie bij ex-vriendin",
+   "url": "https://www.omroepdelft.nl/delft/van-voetballer-in-de-tropen-naar-bajesklant-delftse-nino-zit-vast-na-stalking-en-explosie-bij-ex-vriendin/",
+   "source": "Omroep Delft",
+   "reason": "криминальная история/телепрограмма, не влияет на быт",
+   "flagged": false,
+   "category": "other"
+  },
+  {
+   "title": "Шлем Макса Ферстаппена в магазине Heinen Delfts Blauw",
+   "original": "Delfts blauwe helm van Max Verstappen tijdelijk te zien in Delftse winkel",
+   "url": "https://www.omroepdelft.nl/delft/binnenstad/delfts-blauwe-helm-van-max-verstappen-tijdelijk-te-zien-in-delftse-winkel/",
+   "source": "Omroep Delft",
+   "reason": "реклама магазина/экспозиция",
+   "flagged": false,
+   "category": "pr"
+  },
+  {
+   "title": "Обсуждение с жителями о play, встречах и спорте в публичном пространстве",
+   "original": "Bewegen, spelen en ontmoeten",
+   "url": "https://www.delft.nl/bewegen-spelen-en-ontmoeten",
+   "source": "Gemeente Delft",
+   "reason": "итоги встречи без решения",
+   "flagged": false,
+   "category": "other"
+  },
+  {
+   "title": "Национальные дни чтения в DOK",
+   "original": "Nationale Voorleesdagen bij DOK",
+   "url": "https://www.delft.nl/nationale-voorleesdagen-bij-dok",
+   "source": "Gemeente Delft",
+   "reason": "детское мероприятие, анонс на январь",
+   "flagged": false,
+   "category": "other"
+  },
+  {
+   "title": "DOK заняла второе место среди библиотек",
+   "original": "Tweede plaats voor DOK",
+   "url": "https://www.delft.nl/tweede-plaats-voor-dok",
+   "source": "Gemeente Delft",
+   "reason": "уже публиковалось",
+   "flagged": false,
+   "category": "already_published"
+  }
+ ],
+ "skipped_events": [
+  {
+   "title": "Techniekstudio TU Delft Science Centre",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2411119769/techniekstudio-delft-programmeren-van-robots",
+   "source": "In Delft",
+   "reason": "детское",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Het Kerstverhaal – Kindervoorstelling Nieuwe Kerk Delft",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2557507166/kinder-kerstnachtdienst",
+   "source": "In Delft",
+   "reason": "детское",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "A Talent for Murder",
+   "url": "https://uitdelft.com/event/a-talent-for-murder/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Camembert (Family Quiz)",
+   "url": "https://uitdelft.com/event/camembert-family-quiz/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
+   "url": "https://uitdelft.com/event/dikkie-dik-3-dikkie-dik-krijgt-bezoek-3/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Dune: Part Three",
+   "url": "https://uitdelft.com/event/dune-part-three/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Everybody Digs Bill Evans",
+   "url": "https://uitdelft.com/event/everybody-digs-bill-evans/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Everybody to Kenmure Street",
+   "url": "https://uitdelft.com/event/everybody-to-kenmure-street/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Fjord",
+   "url": "https://uitdelft.com/event/fjord/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Kinderkerstnachtdienst | Nieuwe Kerk",
+   "url": "https://uitdelft.com/event/kinderkerstnachtdienst-nieuwe-kerk/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "La Vie d’une Femme",
+   "url": "https://uitdelft.com/event/la-vie-dune-femme/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Peutervoorlezen+",
+   "url": "https://uitdelft.com/event/peutervoorlezen-5/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "The Debut",
+   "url": "https://uitdelft.com/event/the-debut/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "The Holdovers",
+   "url": "https://uitdelft.com/event/the-holdovers/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Tin Castle",
+   "url": "https://uitdelft.com/event/tin-castle/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Tokyo Godfathers",
+   "url": "https://uitdelft.com/event/tokyo-godfathers/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Tristan Forever",
+   "url": "https://uitdelft.com/event/tristan-forever/",
+   "source": "Uit Delft",
+   "reason": "обычный сеанс кино",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Kinderkerstfeest | Marcuskerk",
+   "url": "https://uitdelft.com/event/kinderkerstfeest-marcuskerk/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Dansschool Wesseling – Kerstbal 2",
+   "url": "https://uitdelft.com/event/dansschool-wesseling-kerstbal-2/",
+   "source": "Uit Delft",
+   "reason": "школа танцев, закрытое мероприятие",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Live Muziek met Miss Chardonnay & Mr. Peperoni",
+   "url": "https://uitdelft.com/event/live-muziek-met-miss-chardonnay-mr-peperoni/",
+   "source": "Uit Delft",
+   "reason": "бар, местная группа",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Nightcall in de Tuinderij",
+   "url": "https://uitdelft.com/event/nightcall-in-de-tuinderij/",
+   "source": "Uit Delft",
+   "reason": "мало сведений, клубное событие",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Pippi en de piraten",
+   "url": "https://uitdelft.com/event/pippi-en-de-piraten/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Valium – BNDVLM",
+   "url": "https://uitdelft.com/event/valium-bndvlm/",
+   "source": "Uit Delft",
+   "reason": "клубное событие, мало сведений",
+   "date": "2026-12-27"
+  }
+ ],
+ "events": [
+  {
+   "title": "It’s a Wonderful Life — рождественская классика",
+   "when": "чт 24 дек, 15:40",
+   "where": "Filmhuis Lumen, Zaal 3",
+   "price": "",
+   "summary": "Показ рождественской киноклассики в Filmhuis Lumen.",
+   "url": "https://uitdelft.com/event/its-a-wonderful-life-kerstklassieker/",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Рождественская ночная служба в Nieuwe Kerk",
+   "when": "чт 24 дек, 22:00",
+   "where": "Nieuwe Kerk, Markt 80",
+   "price": "бесплатно",
+   "summary": "Рождественская служба с рассказом о Рождестве, выступлением хора Rejoice и совместным пением известных песен.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/2333836236/kerstnachtdienst-in-de-nieuwe-kerk-1",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Рождественский день открытых дверей в Vierhovenkerk",
+   "when": "сб 26 дек, 15:00–19:00",
+   "where": "Vierhovenkerk",
+   "price": "",
+   "summary": "Рождественская «Kerstinloop» — можно зайти в церковь в течение вечера.",
+   "url": "https://uitdelft.com/event/kerstinloop-vierhovenkerk/",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Top 2000 Café Quiz",
+   "when": "вс 27 дек",
+   "where": "Cultuurlab",
+   "price": "",
+   "summary": "Музыкальная викторина по мотивам Top 2000.",
+   "url": "https://uitdelft.com/event/top-2000-cafe-quiz-delft-2026-editie/",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Oliebollencross Delft 2026",
+   "when": "вс 27 дек, 10:45–12:45",
+   "where": "Делфт",
+   "price": "€3",
+   "summary": "Традиционный кросс по холмистой и грязной трассе, после финиша — олибол (пончик).",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1052114305/delftse-oliebollencross",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Willem van Oranje — мюзикл",
+   "when": "вс 27 дек, 13:30",
+   "where": "Theater de Veste, Vesteplein 1",
+   "price": "€45",
+   "summary": "Мюзикл о Вильгельме Оранском в постановке Prinsentheater Delft.",
+   "url": "https://uitdelft.com/event/willem-van-oranje-de-musical/",
+   "date": "2026-12-27"
+  }
+ ]
+}
