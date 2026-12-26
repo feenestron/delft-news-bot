@@ -1,67 +1,49 @@
 {
  "version": 1,
- "date": "2026-12-25",
- "title": "Делфт · пятница, 25 декабря",
- "published": "2026-12-25T07:30:50.689298+01:00",
+ "date": "2026-12-26",
+ "title": "Делфт · суббота, 26 декабря",
+ "published": "2026-12-26T07:30:52.370950+01:00",
  "news": [
   {
-   "title": "Пробки на Ypenburgse Poort из-за рождественской суеты у оптовика Hanos",
-   "summary": "Водители с Kleveringweg обязаны въезжать в тупиковую Brasserskade, из-за чего на Ypenburgse Poort образуются большие пробки. Гемеенте советует заложить дополнительное время; Hanos выставил регулировщиков.",
-   "url": "https://www.omroepdelft.nl/verkeer/drukte-bij-groothandel-zorgt-voor-verkeersinfarct-twee-uur-over-gedaan/",
+   "title": "Поезда около Делфта остановились из-за пожара в Voorburg, ремонт займёт дни",
+   "summary": "Пожар на трансформаторной подстанции в Voorburg остановил поезда между Delft, Delft Campus и Schiedam Centrum, ходили автобусы. К 18:00 движение возобновили, но ProRail говорит, что ремонт займёт несколько дней.",
+   "url": "https://www.omroepdelft.nl/delft/treinverkeer-ligt-stil-door-brand-in-voorburg-herstel-duurt-mogelijk-meerdere-dagen/",
    "source": "Omroep Delft",
    "level": "must"
   },
   {
-   "title": "Vidomes заклеил вход в Debussyflat в Buitenhof из-за беспорядков",
-   "summary": "Корпорация Vidomes заклеила стеклянный вход в доме, чтобы снизить беспокойство и небезопасность; мера действует минимум до 1 января 2027. Многие жильцы чувствуют себя менее безопасно, проблемы и у пользователей regiotaxi.",
-   "url": "https://www.omroepdelft.nl/delft/buitenhof/bewoners-debussyflat-sceptisch-over-dichtgeplakte-ingang-nu-zie-ik-juist-niet-wat-er-gebeurt/",
+   "title": "Столкновение на Westlandseweg в Voorhof: машина перевернулась",
+   "summary": "25 декабря около 16:45 столкнулись две машины, одна перевернулась; один человек ранен, в больницу не поехал. Дорогу временно перекрывали, полиция выясняет причину.",
+   "url": "https://www.omroepdelft.nl/delft/voorhof/auto-over-de-kop-na-ongeval-op-de-westlandseweg/",
    "source": "Omroep Delft",
-   "level": "interesting"
+   "level": "must"
+  },
+  {
+   "title": "Поджог фургона на Teding van Berkhoutlaan в Voordijkshoorn",
+   "summary": "25 декабря на Teding van Berkhoutlaan предположительно подожгли припаркованный фургон. Пожарные быстро потушили огонь, полиция ищет причину.",
+   "url": "https://www.omroepdelft.nl/delft/voordijkshoorn/geparkeerd-bedrijfsbusje-vermoedelijk-in-brand-gestoken-in-voordijkshoorn/",
+   "source": "Omroep Delft",
+   "level": "must"
   }
  ],
  "maybe": [],
  "skipped": [
   {
-   "title": "Бактерия-людоед разрушила жизнь Мирко: десять лет спустя у него нет своего жилья",
-   "original": "Vleesetende bacterie verwoestte Mirko’s leven, tien jaar later heeft hij nog altijd geen eigen huis",
-   "url": "https://www.omroepdelft.nl/delft/vleesetende-bacterie-verwoestte-mirkos-leven-tien-jaar-later-heeft-hij-nog-altijd-geen-eigen-huis/",
+   "title": "Рождественские украшения Делфта: от снеговиков до ёлок",
+   "original": "Delft in kerstsfeer: van levensgrote sneeuwpoppen tot verlichte kerstbomen",
+   "url": "https://www.omroepdelft.nl/delft/buitenhof/delft-in-kerstsfeer-van-levensgrote-sneeuwpoppen-tot-verlichte-kerstbomen/",
    "source": "Omroep Delft",
-   "reason": "история о человеке",
+   "reason": "подборка фото, не новость",
    "flagged": false,
    "category": "feature"
-  },
-  {
-   "title": "Filmhuis Lumen покажет фильмы Клинта Иствуда в январе",
-   "original": "Filmhuis Lumen brengt ode aan overleden acteur en regisseur Clint Eastwood",
-   "url": "https://www.omroepdelft.nl/delft/binnenstad/filmhuis-lumen-brengt-ode-aan-overleden-acteur-en-regisseur-clint-eastwood/",
-   "source": "Omroep Delft",
-   "reason": "анонс кинопоказов",
-   "flagged": false,
-   "category": "other"
-  },
-  {
-   "title": "Второе ДТП за два дня на Kruithuisplein: фургон и легковушка",
-   "original": "Tweede ongeval in twee dagen op Kruithuisplein: bestelbus en auto botsen tegen elkaar",
-   "url": "https://www.omroepdelft.nl/delft/ruiven/tweede-ongeval-in-twee-dagen-op-kruithuisplein-bestelbus-en-auto-botsen-tegen-elkaar/",
-   "source": "Omroep Delft",
-   "reason": "тема уже публиковалась, нового мало",
-   "flagged": false,
-   "category": "already_published"
   }
  ],
  "skipped_events": [
   {
-   "title": "Kinderkerstfeest Delft – Op zoek naar het kerstwonder",
-   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/3501956269/kinderkerstfeest-op-eerste-kerstdag",
-   "source": "In Delft",
-   "reason": "детское/церковная служба",
-   "date": "2026-12-25"
-  },
-  {
    "title": "Kinderkerstfeest | Marcuskerk",
    "url": "https://uitdelft.com/event/kinderkerstfeest-marcuskerk/",
    "source": "Uit Delft",
-   "reason": "детское, церковное",
+   "reason": "детское",
    "date": "2026-12-26"
   },
   {
@@ -77,53 +59,61 @@
    "source": "Uit Delft",
    "reason": "детское",
    "date": "2026-12-27"
+  },
+  {
+   "title": "Birra Moretti Session",
+   "url": "https://uitdelft.com/event/birra-moretti-session-2/",
+   "source": "Uit Delft",
+   "reason": "бар, джаз-кафе",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Creatief Atelier",
+   "url": "https://uitdelft.com/event/creatief-atelier/",
+   "source": "Uit Delft",
+   "reason": "регулярная мастерская",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Jamsession @ Bebop",
+   "url": "https://uitdelft.com/event/jamsession-bebop-5/",
+   "source": "Uit Delft",
+   "reason": "джем-сейшн в баре",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Peutervoorlezen+",
+   "url": "https://uitdelft.com/event/peutervoorlezen-6/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Pubquiz Cultuurlab",
+   "url": "https://uitdelft.com/event/pubquiz-cultuurlab-2/",
+   "source": "Uit Delft",
+   "reason": "паб-квиз, рутина",
+   "date": "2026-12-29"
   }
  ],
  "events": [
   {
-   "title": "Зимний квест Kerstballentocht в De Delftse Hout",
-   "when": "до 3 янв. 2027",
-   "where": "De Delftse Hout",
-   "price": "",
-   "summary": "К 40-му разу Duurzaamheidscentrum De Papaver организует зимний квест с поиском рождественских шаров.",
-   "url": "https://www.delft.nl/winterse-speurtocht",
-   "date": "2026-12-25"
+   "title": "Праздничный рождественский ланч с живой музыкой и фокусником",
+   "when": "сб 26 дек, 11:30–15:00",
+   "where": "",
+   "price": "€45",
+   "summary": "Рождественский ланч с живой музыкой певицы Danischa и фокусником за столом.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1071165058/kerst-brunch",
+   "date": "2026-12-26"
   },
   {
-   "title": "Рождественский бал Dansschool Wesseling (Kerstbal 2)",
-   "when": "вс 27 дек",
-   "where": "Buitenwatersloot 327",
-   "price": "",
-   "summary": "Танцевальный рождественский бал школы танцев Wesseling.",
-   "url": "https://uitdelft.com/event/dansschool-wesseling-kerstbal-2/",
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Nightcall in de Tuinderij",
-   "when": "вс 27 дек",
-   "where": "De Tuinderij",
-   "price": "",
-   "summary": "Вечернее событие в De Tuinderij; подробностей в данных нет.",
-   "url": "https://uitdelft.com/event/nightcall-in-de-tuinderij/",
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Valium – BNDVLM",
-   "when": "вс 27 дек, 15:00–18:00",
-   "where": "De Waag",
-   "price": "",
-   "summary": "Воскресное мероприятие в De Waag с 15:00 до 18:00.",
-   "url": "https://uitdelft.com/event/valium-bndvlm/",
-   "date": "2026-12-27"
-  },
-  {
-   "title": "«Je krijgt er zoveel voor terug!»",
-   "when": "пн 28 дек",
+   "title": "Willem van Oranje – мюзикл",
+   "when": "вт 29 дек, 19:30",
    "where": "Theater de Veste, Vesteplein 1",
-   "price": "",
-   "summary": "Мероприятие в Theater de Veste; подробностей в данных нет.",
-   "url": "https://uitdelft.com/event/je-krijgt-er-zoveel-voor-terug-delft/",
-   "date": "2026-12-28"
+   "price": "€45",
+   "summary": "Мюзикл о Вильгельме Оранском в главном театре города.",
+   "url": "https://uitdelft.com/event/willem-van-oranje-de-musical-2/",
+   "date": "2026-12-29"
   }
  ]
 }

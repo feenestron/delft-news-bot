@@ -1,0 +1,119 @@
+{
+ "version": 1,
+ "date": "2026-12-26",
+ "title": "Делфт · суббота, 26 декабря",
+ "published": "2026-12-26T07:30:52.370950+01:00",
+ "news": [
+  {
+   "title": "Поезда около Делфта остановились из-за пожара в Voorburg, ремонт займёт дни",
+   "summary": "Пожар на трансформаторной подстанции в Voorburg остановил поезда между Delft, Delft Campus и Schiedam Centrum, ходили автобусы. К 18:00 движение возобновили, но ProRail говорит, что ремонт займёт несколько дней.",
+   "url": "https://www.omroepdelft.nl/delft/treinverkeer-ligt-stil-door-brand-in-voorburg-herstel-duurt-mogelijk-meerdere-dagen/",
+   "source": "Omroep Delft",
+   "level": "must"
+  },
+  {
+   "title": "Столкновение на Westlandseweg в Voorhof: машина перевернулась",
+   "summary": "25 декабря около 16:45 столкнулись две машины, одна перевернулась; один человек ранен, в больницу не поехал. Дорогу временно перекрывали, полиция выясняет причину.",
+   "url": "https://www.omroepdelft.nl/delft/voorhof/auto-over-de-kop-na-ongeval-op-de-westlandseweg/",
+   "source": "Omroep Delft",
+   "level": "must"
+  },
+  {
+   "title": "Поджог фургона на Teding van Berkhoutlaan в Voordijkshoorn",
+   "summary": "25 декабря на Teding van Berkhoutlaan предположительно подожгли припаркованный фургон. Пожарные быстро потушили огонь, полиция ищет причину.",
+   "url": "https://www.omroepdelft.nl/delft/voordijkshoorn/geparkeerd-bedrijfsbusje-vermoedelijk-in-brand-gestoken-in-voordijkshoorn/",
+   "source": "Omroep Delft",
+   "level": "must"
+  }
+ ],
+ "maybe": [],
+ "skipped": [
+  {
+   "title": "Рождественские украшения Делфта: от снеговиков до ёлок",
+   "original": "Delft in kerstsfeer: van levensgrote sneeuwpoppen tot verlichte kerstbomen",
+   "url": "https://www.omroepdelft.nl/delft/buitenhof/delft-in-kerstsfeer-van-levensgrote-sneeuwpoppen-tot-verlichte-kerstbomen/",
+   "source": "Omroep Delft",
+   "reason": "подборка фото, не новость",
+   "flagged": false,
+   "category": "feature"
+  }
+ ],
+ "skipped_events": [
+  {
+   "title": "Kinderkerstfeest | Marcuskerk",
+   "url": "https://uitdelft.com/event/kinderkerstfeest-marcuskerk/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Live Muziek met Miss Chardonnay & Mr. Peperoni",
+   "url": "https://uitdelft.com/event/live-muziek-met-miss-chardonnay-mr-peperoni/",
+   "source": "Uit Delft",
+   "reason": "бар, местная группа",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Pippi en de piraten",
+   "url": "https://uitdelft.com/event/pippi-en-de-piraten/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Birra Moretti Session",
+   "url": "https://uitdelft.com/event/birra-moretti-session-2/",
+   "source": "Uit Delft",
+   "reason": "бар, джаз-кафе",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Creatief Atelier",
+   "url": "https://uitdelft.com/event/creatief-atelier/",
+   "source": "Uit Delft",
+   "reason": "регулярная мастерская",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Jamsession @ Bebop",
+   "url": "https://uitdelft.com/event/jamsession-bebop-5/",
+   "source": "Uit Delft",
+   "reason": "джем-сейшн в баре",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Peutervoorlezen+",
+   "url": "https://uitdelft.com/event/peutervoorlezen-6/",
+   "source": "Uit Delft",
+   "reason": "детское",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Pubquiz Cultuurlab",
+   "url": "https://uitdelft.com/event/pubquiz-cultuurlab-2/",
+   "source": "Uit Delft",
+   "reason": "паб-квиз, рутина",
+   "date": "2026-12-29"
+  }
+ ],
+ "events": [
+  {
+   "title": "Праздничный рождественский ланч с живой музыкой и фокусником",
+   "when": "сб 26 дек, 11:30–15:00",
+   "where": "",
+   "price": "€45",
+   "summary": "Рождественский ланч с живой музыкой певицы Danischa и фокусником за столом.",
+   "url": "https://www.indelft.nl/nl/uitagenda/uitagenda-delft/1071165058/kerst-brunch",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Willem van Oranje – мюзикл",
+   "when": "вт 29 дек, 19:30",
+   "where": "Theater de Veste, Vesteplein 1",
+   "price": "€45",
+   "summary": "Мюзикл о Вильгельме Оранском в главном театре города.",
+   "url": "https://uitdelft.com/event/willem-van-oranje-de-musical-2/",
+   "date": "2026-12-29"
+  }
+ ]
+}
